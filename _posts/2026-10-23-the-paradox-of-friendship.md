@@ -2,10 +2,10 @@
 title: "The Irony of Friendship"
 date: 2026-10-23 10:30:00 +1100
 
-categories: [Misc]
+categories: [Reflective]
 tags: [friends,friendship,irony,paradox,social-commentary]
 image:
-    path: "https://r2blog.com/wp-content/uploads/2010/07/m-c-eschers-drawing-hands.jpg"
+    path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFimzew8wYG17EC6vQixlNcR3vebDFaatnw8uUUQsa7PL2HPmkGKyKLis&s=10"
 ---
 
 What does it take to make a good friend? 
@@ -24,7 +24,7 @@ And then Richard slowly began (paraphased): "In life there are very few times yo
 
 ## Reflecting on My Own Experiences
 
-And for a while this was the model I maintained. Until now, after reexamining it with my additional life experience. Right now my closest friends are the ones I made in school. My next closest friends I made playing sports, badminton, that I started in year 8 at the age of 13. My next closest friends I made at [work/uni (one group)](https://mukundks2004.github.io/BetweenBooks/posts/the-idea-cadetship/). And, somewhat separate from these three groups, is the friend network I made at [my own summer school in Pecs](https://mukundks2004.github.io/BetweenBooks/posts/open-letter-to-pecs-summer-school/). They're separate because, while I want to think of the pecsi guys as close friends, the nature of our friendships was very honeymoon-esque and maintaining them now has some... logistical difficulties. I can never invite any of them to a birthday party or offer to help them move houses.
+And for a while this was the model I maintained. Until now, after reexamining it with my additional life experience. Right now my closest friends are the ones I made in school. My next closest friends I made playing sports, badminton, that I started in year 8 at the age of 13. My next closest friends I made at [work/uni (one group)](https://mukunds.blog/posts/the-idea-cadetship/). And, somewhat separate from these three groups, is the friend network I made at [my own summer school in Pecs](https://mukunds.blog/posts/open-letter-to-pecs-summer-school/). They're separate because, while I want to think of the pecsi guys as close friends, the nature of our friendships was very honeymoon-esque and maintaining them now has some... logistical difficulties. I can never invite any of them to a birthday party or offer to help them move houses.
 
 But that aside, what do all of these categories of friends have in common?
 
