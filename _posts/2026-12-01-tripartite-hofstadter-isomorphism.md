@@ -3,7 +3,7 @@ title: A Dual-Tripartite Hoftsadter Isomorphism
 date: 2026-12-01 00:00:00 +1100
 
 categories: [Reflective]
-tags: [isomorphism,geb,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis]
+tags: [isomorphism,geb,godel-escher-bach,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis]
 image:
     path: "https://miro.medium.com/v2/1*ibTyRdWsGUMZ66LnLWATaA.jpeg"
 ---
