@@ -1,6 +1,6 @@
 ---
 title: A Dual-Tripartite Hoftsadter Isomorphism
-date: 2026-11-27 00:00:00 +1100
+date: 2026-12-01 00:00:00 +1100
 
 categories: [Reflective]
 tags: [isomorphism,geb,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis]
