@@ -19,6 +19,7 @@ package-lock.json
 .vscode/*
 !.vscode/extensions.json
 !.vscode/tasks.json
+!.vscode/settings.json
 
 # Misc
 _sass/vendors
