@@ -47,4 +47,4 @@ Staff notation is the *Ego*. It is rational, and logical, and calculable. You ca
 
 Dance is the *Superego*. The Superego is more complex than the Id or Ego, but one way to define it is as the judge that enforces ideals. To me, dancing is built around ideals. Because while music is something I consume, and sheet music is something I can interact with minimally, a dance is something I produce. And in producing it I have to adhere to rules that constrain the dance in the dimensions of rhythm and speed and emotion and character.
 
-Hofstadter argues that isomorphisms are important because humans internalise meaning through analogies. After I made this connection between these two parts of myself, I felt as though a truth had been uncovered. The same structure that relates how I perceive and interpret music applies to how I perceive and interpret the world.
+Hofstadter argues that isomorphisms are important because humans internalise meaning through analogies. This is definitely a highly relevant analogy. The same construction that relates how I perceive and interpret music applies to how I perceive and interpret the world.
