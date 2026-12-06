@@ -5,7 +5,7 @@ date: 2025-09-02 17:00:00 +1000
 categories: [Technical]
 tags: [maths,hott,computer-science,programming,dsa,dijkstra,time-complexity,optimization]
 image:
-    path: https://img.mukunds.blog/a-hypothetical-new-mathematical-field/pJgGwFS.png
+    path: https://img.mukunds.blog/a-hypothetical-new-mathematical-field/jwXisYO.jpeg
 ---
 
 For the longest time have wanted to invent my own math. The way this typically goes is someone works their way to the edge of human knowledge through the years of research and study, and finally pushes that boundary back slightly by earning a PhD. In a small fraction of these cases, the existing tools are insufficient to establish the thesis in a meaningful way. And so new tools must be created.
@@ -25,8 +25,6 @@ For $$m$$ edges and $$n$$ vertices, instead of Dijkstra's $$O(m + n * log(n))$$,
 Here is a simpler example of an algorithm to optimize, with a definitive answer. Say you have a nonempty unsorted list of positive integers. The task: to identify and return the largest integer in the list, using list operations. What is the most optimal (in terms of time complexity) solution? In this case, there is no way to find the largest element apart from iterating through the list linearly and keeping the maximum number saved in memory. Although I can write less efficient algorithms with redundant steps, like comparing every element to every other element and then doing a binary elimination. The linear search will never be beaten; it is the algorithmic equivalent of a straight line. The question we are interested in is "what is required to prove this?" and more broadly "how can this be derived?"
 
 Unfortunately, it is a trivial consequence of Rice's theorem, which tells us that any non-trivial semantic property of a Turing Machine is undecidable, that no algorithm can ever tell if another algorithm is optimal. A more in depth explanation can be found [in this post](https://mathoverflow.net/questions/381795/algorithmically-decide-if-an-algorithm-has-optimal-time-complexity). It seems a shame that such a promising, novel posit is quashed so mercilessly before it even got the chance to be explored. Let us pretend that the argument we just made were not the case and provide it this chance anyway. This is how I would go about exploring the problem.
-
-![dijkstra](https://img.mukunds.blog/a-hypothetical-new-mathematical-field/jwXisYO.jpeg)
 
 ## Basics of Optimization
 

@@ -5,7 +5,7 @@ date: 2025-01-31 13:30:00 +1100
 categories: [Books Film and Music]
 tags: [maths,review,set-theory,book,halmos,pedagogy,sets,logic]
 image:
-    path: https://img.mukunds.blog/halmos-set-theory-a-review/pvqXHVA.png
+    path: https://img.mukunds.blog/halmos-set-theory-a-review/abstract.jpg
 ---
 
 Recently my grandparents visited from overseas, and they brought with them a treasure trove of literary and mathematical wonders. The thinnest and most approachable of these was the humble but classic *Set Theory* by Paul R Halmos.

@@ -5,7 +5,7 @@ date: 2024-12-18 17:00:00 +1100
 categories: [University]
 tags: [subjects,university,ranking,review,programming,maths,sql,python,java,networks,linux,software,algorithms,computers,dotnet,interaction-design,business-requirements-modelling,database,application-development,uts,computer-science,degree]
 image:
-    path: https://img.mukunds.blog/ranking-my-subjects/sutdy.jpg
+    path: https://img.mukunds.blog/ranking-my-subjects/study.jpg
 ---
 
 A characteristic feature of being an IDeA cadet is the fact that the subjects you choose to study are for the most part limited. Coming to the end of my second year, I have had the opportunity to make roughly ONE choice between studying stats or comp sci this summer. This has dramatically boosted my ability to rank these subjects impartially. I hope that someone who finds themselves reading this at a time they have to make a difficult decision has that decision made easier.
