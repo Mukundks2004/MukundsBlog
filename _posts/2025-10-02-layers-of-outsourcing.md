@@ -5,7 +5,7 @@ date: 2025-10-02 18:00:00 +1000
 categories: [Technical]
 tags: [copilot,programming,llm,chat-gpt,shower-thought]
 image:
-    path: https://img.mukunds.blog/layers-of-outsourcing/1712330807336.png
+    path: https://img.mukunds.blog/layers-of-outsourcing/automation.jpg
 ---
 
 So there's layers to outsourcing code right.

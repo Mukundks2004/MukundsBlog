@@ -5,7 +5,7 @@ date: 2025-04-11 16:00:00 +1000
 categories: [Reflective]
 tags: [society,culture,society-and-culture,sydney,maccas]
 image:
-    path: https://img.mukunds.blog/being-a-living-part-of-sydney/JIEsXvb.png
+    path: https://img.mukunds.blog/being-a-living-part-of-sydney/sydney.jpg
 ---
 
 > We are as much the universe as a neutron star, or a black hole, or a nebula
