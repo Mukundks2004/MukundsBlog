@@ -36,7 +36,7 @@ $$C([0, 1])$$, which is the set of all continuous functions on the interval $$[0
 
 What’s to stop us from taking a similar approach with algorithms, such as Dijkstra’s?
 
-![optimization](https://img.mukunds.blog/a-hypothetical-new-mathematical-field/R8Q9Rv8.png)
+![optimization](https://img.mukunds.blog/a-hypothetical-new-mathematical-field/soap.jpg)
 
 ## My Proposition- Algorithmic Type Theory
 
