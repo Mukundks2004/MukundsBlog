@@ -5,7 +5,7 @@ date: 2025-09-27 19:00:00 +1000
 categories: [University]
 tags: [university,uts,review,idea]
 image:
-    path: https://drupal.uts.edu.au/sites/default/files/styles/full_width_xxlarge_1x/public/2023-06/FEIT-banner-cadetships-4000px.jpg?itok=LGlJ2P2H
+    path: https://img.mukunds.blog/the-idea-cadetship/FEIT-banner-cadetships-4000px.jpg
 ---
 
 I've been putting off writing this particular article for too long. The idea of writing about the cadetship is what inspired me to create this entire blog in the first place. And right now I'm not in the mood to do any research or deep thinking, but I do want to put some words on a page. This article is a positive review of my degree, the [UTS IDeA cadetship](https://www.uts.edu.au/for-students/admissions-entry/entry-schemes/engineering-and-information-technology-cadetship), that I am currently in the 3rd year of. The degree is one of kind in Australia and I was a part of the first intake starting in Feb 2023, scheduled to graduate in Nov 2026. Opinions on this non-traditional course of study are highly polarized. I have met both strong proponents of the degree and people that oppose it and are openly critical of it. Let me lay out all the facts before making my recommendation, as someone that knows the ins and outs of the degree better than almost anyone else.
@@ -21,7 +21,7 @@ Cadetships are almost exclusively available in the fields of Accounting/Finance 
 
 ## Earn a Salary While You Study
 
-![salary](https://www.deskera.com/blog/content/images/2021/04/featured-image-8.jpg)
+![salary](https://img.mukunds.blog/the-idea-cadetship/featured-image-8.jpg)
 
 The key selling point for cadetships is you get paid while you study. This can be a huge enabler for young people. It can help them move out at 18, potentially relocating from different states/rural areas to Sydney, or just make them more independent. For students that remain with their family, a majority of that money can be invested or go into savings, giving them a leg up financially, or even allowing them to invest in real estate at a young age. While every company offers different base rates, mine was 60k + 18k in shares that vest after graduation. My company does an annual salary review after which total package value which goes up by ~20% depending on performance (this changes year by year anyway so no use quoting precise figures). The reason for this massive jump is that the 60k is quite a low base rate for SWEs. While it is justified by the fact the company is initially investing more in the student than it is getting back, the pay raises are largely to compensate for this. The goal is to reach a competitive SWE salary by graduation after which the pay raises will go down in size.
 
@@ -63,7 +63,7 @@ As a final bonus, a few select subjects such as *Introduction to Software Develo
 
 ## Custom Timetable
 
-![Clock](https://www.premierclocks.com/cdn/shop/articles/Desk_Clock_Premier_Clocks_1600x.png?v=1757745155)
+![Clock](https://img.mukunds.blog/the-idea-cadetship/Desk_Clock_Premier_Clocks_1600x.png)
 
 Adding to the previous point, IDeA cadets also have exclusive classes made available to suit our timetable. Our recommended workload is 2 subjects a semester (spring and autumn), one in winter (sometimes) and one in summer, which adding in the credited subjects works out to 6 subjects a year. This is 3/4 of a full-time study load and as such it takes 4/3 the duration of a standard degree. Practically no subjects are offered in winter and very few are offered in summer, mostly the mathsy ones. IDeA creates offerings during these times to support us cadets meeting our study schedule. For example, creating a class for Application Development in .NET in winter last year (a class not normally offered at this time) or Advanced Algorithms this summer (also not normally offered at this time). UTS is also very accommodating regarding timetables within subjects, often adding extra evening labs for popular subjects after work if the offered times are not great, or enrolling cadets in subjects whose classes are full if we can justify it as a 'work requirement'.
 
@@ -77,7 +77,7 @@ The academic assistance has long since ceased but employees with backgrounds in 
 
 ## The Power Of Unity
 
-![Friends](https://images.pexels.com/photos/853168/pexels-photo-853168.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
+![Friends](https://img.mukunds.blog/the-idea-cadetship/pexels-photo-853168.jpeg)
 
 At the time of writing I have, except for one subject, exclusively gotten HDs and cruised through my degree while still learning plenty. My cadet friends have had similar experiences. The *only* reason this is possible is because there are so many of us that took classes together for years, having only stopped recently. We progressed through our degree as a unit, both the broader group of cadets that worked at my company and my tight knit group of 9 or so friends. Much like school, I have a reason to interact with these people frequently and we're all kind of similar in terms of interests. For months we would hang out at the office together, get lunch daily and entertain each other during work functions and events. Now we've grown less dependent on each other but still talk to each other multiple times a week in person and we hang out at uni and outside work. These days I hear more and more about the loneliness epidemic and how hard it is to find a group of uni friends. Not only do I have one thanks to IDeA (we would never have become such good friends if we weren't stuck in the same place) but I am confident even if we might not work together in the future we will remain friends. Here are some other ways being part of a group has helped me:
 
