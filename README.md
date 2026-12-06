@@ -26,7 +26,7 @@ Prerequisites:
 
 #### Setup
 
-1. Open VS Code
+1. Open VS Code. You will be prompted to install 'Dev Containers' if you don't already have it.
 1. `Ctrl + Shift + P` and run `Dev Containers: Clone Repository in Container Volume...`
 1. Search for `Mukundks2004/MukundsBlog`
 1. Select branch `main`
@@ -99,7 +99,7 @@ code .
 
 1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md`, so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
+1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
 
    ```yaml
    ---
