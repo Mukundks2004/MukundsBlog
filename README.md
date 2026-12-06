@@ -2,13 +2,16 @@
 
 ## What is 'Mukund's Blog'?
 
-Mukund's Blog is a personal blog. Roughly once a month I publish a new blog post. Topics include uni, coding, and book reviews. The blog is powered by the [Jekyll SSG](https://jekyllrb.com/) which means that articles are written as [mardown files](https://www.markdownguide.org/) and the corresponding website is generated automatically.
+Mukund's Blog is a personal blog. Roughly once a month, I publish a new blog post to it. Topics include uni, coding, and book reviews. The blog is powered by the [Jekyll SSG](https://jekyllrb.com/), which means that articles are written as [mardown files](https://www.markdownguide.org/) and the corresponding website is generated automatically. It uses the [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy).
 
 You can access the blog [here](https://mukunds.blog/).
 
+At the time of writing, it looks like this:
+![Page](https://img.mukunds.blog/readme/blog-page.png)
+
 ## Getting Started
 
-Getting started takes only 5 - 10 minutes. You can run the blog on both windows and linux.
+Getting started takes only 5 - 10 minutes. You can run the blog on both Windows and Linux.
 
 ### Dev Containers
 
@@ -17,30 +20,34 @@ This it the recommended method of running the blog locally. If you are a develop
 Prerequisites:
 
 - Git
-  - Authenticated to GitHub if you plan on contributing
+  - Authenticated to GitHub if you plan on contributing.
 - Docker
-- VS code
+- VS Code
 
-Inside VS Code:
+#### Setup
 
 1. Open VS Code
 1. `Ctrl + Shift + P` and run `Dev Containers: Clone Repository in Container Volume...`
-1. Search for `Mukundsks2004/MukundsBlog`
+1. Search for `Mukundks2004/MukundsBlog`
 1. Select branch `main`
-1. Wait for the build. The first time it pulls a 2.5 Gb image and installs required gems, which may take a few minutes. The bottom left corner will display a blue tab reading `Dev Container: Blog`
+1. Wait for the build. The first time it pulls a 2.5 GB image and installs required gems, which may take a few minutes. The bottom left corner will display a blue tab reading `Dev Container: Blog`
 1. Confirm `git config user.name` and `git config user.email` are correct
 
 ![Progress](https://img.mukunds.blog/readme/dev-container-progress.png)
 
 ![Success](https://img.mukunds.blog/readme/dev-container-success.png)
 
-To serve the site:
+To end the session, just close VS Code. By default this shuts down the container.
+
+To continue your work, instead of recloning just open VS Code, select `File` -> `Open Recent` -> `{your container}`. This reuses volumes from the previous session.
+
+#### To Serve the Site
 
 1. `Ctrl + Shift + P` and select `Tasks: Run Task`
 1. Select `Run Jekyll Server`
 1. Access the site at `http://localhost:4000`
 
-To build the site:
+#### To Build the Site
 
 1. `Ctrl + Shift + P` and select `Tasks: Run Task`
 1. Select `Build Jekyll Site`. This is the equivalent of a production build (what gets deployed) and includes a `htmlproofer` check.
@@ -52,7 +59,7 @@ You don't need Dev Containers to run this blog. This method is recommended if yo
 Prerequisites:
 
 - Git
-  - Authenticated to GitHub if you plan on contributing
+  - Authenticated to GitHub if you plan on contributing.
 - Ruby 3.3 or newer. This should include bundle.
 
 Confirm requisites are met with:
@@ -68,7 +75,7 @@ C:\Users\mks>bundle -v
 Bundler version 2.6.9
 ```
 
-Clone the repo:
+#### Setup
 
 ```sh
 git clone git@github.com:Mukundks2004/MukundsBlog.git
@@ -80,19 +87,19 @@ bundle install
 code .
 ```
 
-To serve the site:
+#### To Serve the Site
 
 - `./tools/run.sh`
 
-To build the site:
+#### To Build the Site
 
 - `./tools/test.sh`
 
 ## Contributing
 
-1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. Add is for adding a post, edit is for editing a post, admin is for other non-post changes, and dependabot is for version changes. Other branches cannot be pushed to remote.
+1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md`, so jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
+1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md`, so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
 
    ```yaml
    ---
@@ -120,6 +127,6 @@ Deployments are manual. To deploy:
 
 ## Hosting Images
 
-If you want images in your blog, or other binary files, **do not commit them to source code even if they are small**. Instead, upload them to the R2 bucket located at `https://img.mukunds.blog/`.
+If you want images in your post, or other binary files, **do not commit them to source code even if they are small**. Instead, upload them to the R2 bucket located at `https://img.mukunds.blog/`.
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
