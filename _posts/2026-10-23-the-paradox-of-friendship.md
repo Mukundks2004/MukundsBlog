@@ -5,7 +5,7 @@ date: 2026-10-20 1:30:00 +1100
 categories: [Reflective]
 tags: [friends,friendship,irony,paradox,social-commentary]
 image:
-    path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFimzew8wYG17EC6vQixlNcR3vebDFaatnw8uUUQsa7PL2HPmkGKyKLis&s=10"
+    path: "https://img.mukunds.blog/the-paradox-of-friendship/image.jpg"
 ---
 
 What does it take to make a good friend? 
@@ -74,6 +74,6 @@ Whether you agree with the irony or not, you must concede that you need to meet 
 
 If the theory turns out to be accurate and more times than not these friendships reach their expiry, so be it. Tis better to have loved and lost than never to have loved at all.
 
-![Friends](https://images.squarespace-cdn.com/content/v1/537cad0be4b02cb9fe04985f/1430588288517-OK1QZNNSTDOSWAL19SQU/Friends.jpg)
+![Friends](https://img.mukunds.blog/the-paradox-of-friendship/Friends.jpg)
 
 [^footnote3]: There was a hole in this discussion, which is my high school friend group. My closest friend group is one that is not united by an ongoing activity since we graduated in 2022. Well, it is complicated. I think everyone is entitled to one "exception" friend group because we are social creatures and need one friend group to survive. I think the case where a group of people collectively have no social presence and end up meeting can circumvent the whole argument I made and become a friend group. Put in non-diplomatic terms, because they are all equally desperate. Someone could join an existing friend group the same way. Also, my school group overlaps with my uni group, and I am closer to the few of them that I see at uni. So it's a bit too messy to try to explain this one out.

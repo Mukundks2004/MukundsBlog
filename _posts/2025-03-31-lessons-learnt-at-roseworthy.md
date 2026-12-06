@@ -5,7 +5,7 @@ date: 2025-03-31 14:20:00 +1030
 categories: [University]
 tags: [robotics,university,rover,adelaide,short-story,reflection,recount,chat-gpt]
 image:
-    path: https://imgur.com/SQkULwx.png
+    path: https://img.mukunds.blog/lessons-learnt-at-roseworthy/SQkULwx.png
 ---
 
 I've always been an engineer. In spirit, if not in practice. Mid 2024 I had the chance to adjudicate a high school robotics competition as part of an outreach program my company was doing. The passion and technical depth of the challenge, even at the high school level, is what finally pushed me over the edge and in August I joined the UTS Rover Team. Here I sit in Adelaide airport on March 31st 2025, having just finished competing at the Australian Rover Challenge. I want to write down, for my and my team's sake, lessons learntand takeaways from the last 8 days. In all areas, technical, non technical, high level, low level, all of it. Hopefully I come back to this next year better than ever before.
@@ -16,7 +16,7 @@ Popularised in Douglas Hostadter's masterpiece, *Godel, Escher, Bach* (a topic f
 
 The electrical lead and one of the more talented mechatronics students stayed up overnight soldering and heat shrinking and crimping the arm's electronics on the night before day 1, and I was so excited to see the finished product. I could understand the team's morose expressions, even when they explained to me the manipulator was a lost cause. Come morning, the wiring was complete! Why was it then, that the mood in the room did not improve? None of the team expected it to work. From experience, they knew that something was bound to go wrong since it was untested and lo and behold, something did. In our hurried assembly and absence of testing we did not notice that the manipulator, unless powered and actively braking, would swing around with a lot of inertia when the rover moved. During the first task the arm heaved over as the rover descended downhill and we lost balance and toppled. Due to a cascade of problems that were comms and control related we secured a total of 4.5/100 for that task.
 
-![Us Doing Repairs](https://imgur.com/wb9r5Ua.png)
+![Us Doing Repairs](https://img.mukunds.blog/lessons-learnt-at-roseworthy/wb9r5Ua.png)
 
 ## Unbelievable Freedom and Fun
 

@@ -5,7 +5,7 @@ date: 2025-10-02 18:00:00 +1000
 categories: [Technical]
 tags: [copilot,programming,llm,chat-gpt,shower-thought]
 image:
-    path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMXNc3F0s31hu0AiaOLA4zf0TVAMFQzR8fP-NV8TU4ZfrxZLdiWzz5Kvq6&s=10"
+    path: https://img.mukunds.blog/layers-of-outsourcing/automation.png
 ---
 
 So there's layers to outsourcing code right.
@@ -14,7 +14,7 @@ Programmers have been stealing code since there was code to steal. Why reinvent 
 
 Here is my opinion as a junior developer that learnt how to program before gen AI and started working with code professionally alongside the gen AI boom. There are layers to outsourcing your code and the higher you go the more productive you are in the short term and the more debt you gather in the long term.
 
-![Pyramid Representing Hierarchy](https://nemtss.unl.edu/wp-content/uploads/2022/05/Pyramid_3-D_T2.png)
+![Pyramid Representing Hierarchy](https://img.mukunds.blog/layers-of-outsourcing/Pyramid_3-D_T2.png)
 
 ## The Ground
 
@@ -22,7 +22,7 @@ Beneath the pyramid there is ground. Writing code yourself involves conceptualis
 
 ## The Bottom Layer
 
-![Stack Overflow Answer](https://i.sstatic.net/fqNYt.png)
+![Stack Overflow Answer](https://img.mukunds.blog/layers-of-outsourcing/fqNYt.png)
 
 At the bottom layer of the outsourcing pyramid is pulling prewritten bespoke code snippets from stack overflow, or other Q&A sites/forums. Working at this tier is more or less completely benign, in that it counts as coding independently and you are completely in control. In virtually any serious application development scenario (in fact any coding scenario outside competitive programming) using these sites is allowed. It is basically a slightly faster way to read the documentation directly. A large portion of the time [documentation will include similar code snippets as illustrations](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-9.0). 
 
@@ -38,7 +38,7 @@ As a result of working within this tier, you might not be able to explain why yo
 
 ## Danger Zone: Pasting Generated Code
 
-![copy-paste image](https://physicians.dukehealth.org/sites/default/files/article/copying-and-pasting-ehrs-300x188.jpg)
+![copy-paste image](https://img.mukunds.blog/layers-of-outsourcing/copying-and-pasting-ehrs-300x188.jpg)
 
 The next level is copy-pasting generated code. This is an unpopular opinion but I believe there is still some degree of technical thinking at this level because you can selectively copy and you have to think about where to put it. But this is dangerous territory and where I draw the line, out of principle. At this stage the granularity of control is reduced from line-by-line to chunk-by-chunk.
 
@@ -50,7 +50,7 @@ Nobody wants to operate at this tier. I have made a conscious effort to steer cl
 
 ## The Pinnacle
 
-![Image of copilot vs code](https://learn.microsoft.com/en-us/visualstudio/ide/media/vs-2022/copilot-agent-mode/copilot-agent-dropdown.png?view=vs-2017&viewFallbackFrom=vs-2022)
+![Image of copilot vs code](https://img.mukunds.blog/layers-of-outsourcing/copilot-agent-dropdown.png)
 
 At the very apex of the pyramid is a technique I tried for the first time this morning, which is the VS Code copilot extension. This extension is an LLM widget that sits on the side of the IDE. But unlike chat-gpt, copilot reads directly from your workspace and actively replaces the code for you. The changes it makes can be huge, in my small social media app implementing a feature such as being able to upload images to posts is implementable in a single prompt and changes 10 files and tests. I have seen instances of copilot changing 1000s of files. Reviewing copilot's changes is sometimes more effort than implementing the changes yourself[^footnote].
 

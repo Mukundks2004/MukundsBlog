@@ -3,9 +3,33 @@ title: Ranking My Subjects
 date: 2024-12-18 17:00:00 +1100
 
 categories: [University]
-tags: [subjects,university,ranking,review,programming,maths,sql,python,java,networks,linux,software,algorithms,computers,dotnet,interaction-design,business-requirements-modelling,database,application-development,uts,computer-science,degree]
+tags:
+  [
+    subjects,
+    university,
+    ranking,
+    review,
+    programming,
+    maths,
+    sql,
+    python,
+    java,
+    networks,
+    linux,
+    software,
+    algorithms,
+    computers,
+    dotnet,
+    interaction-design,
+    business-requirements-modelling,
+    database,
+    application-development,
+    uts,
+    computer-science,
+    degree,
+  ]
 image:
-    path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqy0f4jRmtKLwq7seoYN5eNPLYsBWRvs302b_gPHn7SI4MHGNvnxTvHmY&s=10"
+  path: https://img.mukunds.blog/ranking-my-subjects/sutdy.jpg
 ---
 
 A characteristic feature of being an IDeA cadet is the fact that the subjects you choose to study are for the most part limited. Coming to the end of my second year, I have had the opportunity to make roughly ONE choice between studying stats or comp sci this summer. This has dramatically boosted my ability to rank these subjects impartially. I hope that someone who finds themselves reading this at a time they have to make a difficult decision has that decision made easier.
@@ -50,7 +74,7 @@ I also enjoyed how rigorous the subject was. I actually learnt next to nothing f
 
 The subject went through .NET 101, from the very basics of variables and logical flow to more complex features such as pointer manipulation with `unsafe`, how asynchronous programming works under the hood, and the strengths and failings of the type inference system.
 
-If I hadn't invested so much time in .NET, I would have called the subject invaluable. Still, I truly recommend this subject to any aspiring .NET devs. Set your sights high with the assignments! I originally intended to make an entire block-based programming language like *Scratch*, but not wanting to put the burden on my team, I opted for a much simpler homework assistance tool. I implemented cool features like ability to parse mathematical expressions for validity, format latex for them on-the-fly and display it in WPF, and dynamically inspect DLLs for logic that was then plugged into a calculator app as a custom function.
+If I hadn't invested so much time in .NET, I would have called the subject invaluable. Still, I truly recommend this subject to any aspiring .NET devs. Set your sights high with the assignments! I originally intended to make an entire block-based programming language like _Scratch_, but not wanting to put the burden on my team, I opted for a much simpler homework assistance tool. I implemented cool features like ability to parse mathematical expressions for validity, format latex for them on-the-fly and display it in WPF, and dynamically inspect DLLs for logic that was then plugged into a calculator app as a custom function.
 
 ## 3. Database Fundamentals
 
@@ -68,12 +92,13 @@ The assessments were kind of what you would expect. One was theoretical and had 
 
 **Three Things: Virtual Memory, The Internet, Unix Scripting**
 
-I'm putting this subject so high because of its *potential* to be super valuable to students based on their background. This subject just covered so many different things that it gives students a footing to choose what they want to do in their degree. For this reason I would recommend taking it EARLY. Similar to networking, it just puts all the right words in your head for you to go away and learn *for real*. The course included content from these areas:
+I'm putting this subject so high because of its _potential_ to be super valuable to students based on their background. This subject just covered so many different things that it gives students a footing to choose what they want to do in their degree. For this reason I would recommend taking it EARLY. Similar to networking, it just puts all the right words in your head for you to go away and learn _for real_. The course included content from these areas:
+
 - Computer hardware, how memory physically works
 - Operating systems, the kernel, file systems + storage
-    - Linux and how to use it, this history of linux, linux scripting
+  - Linux and how to use it, this history of linux, linux scripting
 - The web, the internet, protocols, and email
-    - Programming in HTML and CSS plus basic aesthetics, accessibility
+  - Programming in HTML and CSS plus basic aesthetics, accessibility
 - Logic -> binary and truth tables
 
 Man, what a diverse combination! It really gives you a good feel for various computer-adjacent fields, including networking, linux, computer engineering, frontend design (sort of), and math (not really). It had an exam, which was actually fun to study for and sit! The exam was a skills test and was based around our ability to use linux commands to complete tasks like performing matches on files and copying the results to all other files that have a certain extension and whose names contain a given substring. There were some small canvas quizzes and an assignment where we had to design and build a webpage (rookie stuff I know. [Here's](https://mukundks2004.github.io/WebSysWebsite/) mine anyway). All in all, a great subject in terms of how much you will enjoy it. We also went out for pancakes after class, which I remember fondly.
@@ -88,7 +113,7 @@ We went over things like stakeholders and design and the engineering process, wh
 
 Also, we totally partied in class. Aside from the 10 minute break in which we would sprint to central station to get drinks and sprint back (first semester, wanted to be on time) we had epic parties after class. Class finished at 9pm on a Tuesday and honestly who- apart from us- would stick around for that? So the class filtered out leaving us the entire floor at the top of building 2.
 
-![Room in building 2](https://imgur.com/LtNSbQZ.png)
+![Room in building 2](https://img.mukunds.blog/ranking-my-subjects/LtNSbQZ.png)
 
 The single room was split across 2 levels, surrounded by screens that would drop down on command. We (my team) would dim the lights, turn the music up and use the 8 or so mics spread around the room to do awesome 6 person simul karaoke. With food, drinks, and a free Wednesday morning, it was a pretty awesome first sem class.
 
@@ -98,7 +123,7 @@ The single room was split across 2 levels, surrounded by screens that would drop
 
 What do I remember about DSA? That it was significantly easier than I expected.
 
-DSA is a programming class conducted in C++/Cpp. This language has a steeper learning curve than the alternative, C, as there are more tools at your disposal such as classes and smart pointers that you have to learn. C is the more common choice and I prefer it as the emphasis should be on teaching algorithms and data structures themselves instead of OO and Cpp. We went through exactly two data structures: heaps and linked lists, both of which were simple. In fact we had *taught* the implementation of linked lists in C to cadets just days prior so the only new content was heaps and I picked it up so easily. I remember my friend challenging me to do the linked list assignment in a single train ride home, and while I couldn't do it I wasn't far off. The only algorithm I remember learning was Dijkstra's (if you can only teach one it is not a bad choice, but why only one?) and I'm not actually sure how we applied it to anything since we didn't do much with graphs. We also did the hare and tortoise algorithm for cycle detection in linked lists, but that was trivial.
+DSA is a programming class conducted in C++/Cpp. This language has a steeper learning curve than the alternative, C, as there are more tools at your disposal such as classes and smart pointers that you have to learn. C is the more common choice and I prefer it as the emphasis should be on teaching algorithms and data structures themselves instead of OO and Cpp. We went through exactly two data structures: heaps and linked lists, both of which were simple. In fact we had _taught_ the implementation of linked lists in C to cadets just days prior so the only new content was heaps and I picked it up so easily. I remember my friend challenging me to do the linked list assignment in a single train ride home, and while I couldn't do it I wasn't far off. The only algorithm I remember learning was Dijkstra's (if you can only teach one it is not a bad choice, but why only one?) and I'm not actually sure how we applied it to anything since we didn't do much with graphs. We also did the hare and tortoise algorithm for cycle detection in linked lists, but that was trivial.
 
 The concepts we were tested on in weekly quizzes (were there weekly quizzes? I think there were) were things like the ref feature using `&` and time complexity, along with some technical questions about how certain algorithms worked. It was all multiple choice. DSA was the first subject I attended at uni where I legitimately did not attend a single class nor watched a single lecture. My friend told me early on that while the teacher tried to make classes engaging, he didn't learn much. That was when I decided it wasn't worth the time- so unfortunately I can't evaluate the tutor. The lecturer was the real deal though, his name was Troy and the way he split up the content was so nice, easy to understand, in bite sized chunks and grouped by subject by week. He was super active on Ed and gave out extensions frequently.
 
@@ -136,7 +161,7 @@ No. As I explained to my friends, I'm not grading the field itself but the subje
 
 The professor constantly alluding to more complex ideas and proofs but refraining from going into detail and the tutor who was pedantic about the things he had been told to be pedantic about and nothing else made an uncomfortable pair. Every quiz he marked he was looking for a use of induction that would forget the base case, without even bothering to think about how semantic descriptions of sets are not rigourous.
 
-I loved a few things about the subject. Firstly that it forced us to attend as we had quizzes every second week. Secondly that it rewarded a good *understanding* since we had to demonstrate working on the board. It would be better if it had required proofs in front of the tutor instead of just writing a single line on the board and pretending to think hard to get the attendence marks. Thirdly, that the tasks were non trivial. We did have to use our brains. I thought they were easy in the moment, coming straight from Extension 2 maths, but in retrospect it was one of the the hardest technical assessments we ever got[^footnote].
+I loved a few things about the subject. Firstly that it forced us to attend as we had quizzes every second week. Secondly that it rewarded a good _understanding_ since we had to demonstrate working on the board. It would be better if it had required proofs in front of the tutor instead of just writing a single line on the board and pretending to think hard to get the attendence marks. Thirdly, that the tasks were non trivial. We did have to use our brains. I thought they were easy in the moment, coming straight from Extension 2 maths, but in retrospect it was one of the the hardest technical assessments we ever got[^footnote].
 
 [^footnote]: I think it was second hardest overall. The hardest being the programming II bonus quizzes which were just hard leetcode questions.
 
@@ -182,7 +207,7 @@ Well for starters I had a bad time. Taking the subject in sem 1 and being too du
 
 UTS for some ridiculous reason does not have DB Funds as a prereq for this subject where half the terminology is derived from relational databases. Terms like "primary key" and "ERD" were tossed around with no context. Honestly no clue why I didn't just ask. In retrospect, I should have been a better learner and I feel bad that I wasn't proactive in learning. Please always ask. Also, I have never ever had a situation where content has been assumed that was legitimately not covered. I see and hear people complain about it, and I see stuff like this:
 
-![This never happens](https://imgur.com/o0ULwuK.png)
+![This never happens](https://img.mukunds.blog/ranking-my-subjects/o0ULwuK.png)
 
 posted everywhere although I have experienced it NEVER. It usually goes the opposite ways- vectors for example were taught to me in HS in Advanced Math, Ext I and Ext II Math, Phys, Chem, and Engineering. It was never assumed. In uni we've been over basic programming concepts like variables and control flow in Prog 1, 2, DSA and .NET. This has gotta be the single exception to the rule. Although maybe it had something to do with IDeA cadetship interfering with prereqs, it shouldn't be allowed to happen.
 
@@ -202,7 +227,7 @@ In this class, students waste time as the PhD who can barely string together a g
 
 The lectures were equally painful to sit through. The lecturer was unenthused and constantly took breaks from the content which is painfully common sense to talk about his latest modern art project. In his defense, I would also do anything I could to avoid explaining for the 18th fucking time what the Nielsen Heuristics are.
 
-The assessments are marked so incredibly harshly. Two of my friends who have no problems writing reports or otherwise engaging in non-developer activities barely passed this subject with 60s. I remember their warnings to us as they received their grades to take it more seriously than they did. But it is hard to! Between exams with drawing components, canva posters, and possibly the worst university assignment I have done to date[^footnote2], taking this subject seriously requires *so much more work* that I'd rather just do the minimum and take a low pass. Keep in mind, unlike technical subjects, merely completing the task is no guarantee you'll be getting decent marks (in prog based subjects all you need to do is press run and get green ticks to get a 100%). Here, marks are judged by the *quality of the report*, which is just a way to say the report will be copied and pasted into an LLM and your grade will be randomized. The assessments will make you paranoid about things you didnt believe it was possible to be paranoid about, like how big an image is when you put it on a poster.
+The assessments are marked so incredibly harshly. Two of my friends who have no problems writing reports or otherwise engaging in non-developer activities barely passed this subject with 60s. I remember their warnings to us as they received their grades to take it more seriously than they did. But it is hard to! Between exams with drawing components, canva posters, and possibly the worst university assignment I have done to date[^footnote2], taking this subject seriously requires _so much more work_ that I'd rather just do the minimum and take a low pass. Keep in mind, unlike technical subjects, merely completing the task is no guarantee you'll be getting decent marks (in prog based subjects all you need to do is press run and get green ticks to get a 100%). Here, marks are judged by the _quality of the report_, which is just a way to say the report will be copied and pasted into an LLM and your grade will be randomized. The assessments will make you paranoid about things you didnt believe it was possible to be paranoid about, like how big an image is when you put it on a poster.
 
 [^footnote2]: a massive report, a storyboard, 10 figma wireframe screens on a paper prototype, a 5 minute video of a user interacting with the app, a lengthy analysis of the interactiveness, and a redrawing of the prototype. 30%.
 

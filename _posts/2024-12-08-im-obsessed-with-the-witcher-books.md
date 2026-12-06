@@ -5,7 +5,7 @@ date: 2024-12-08 14:00:00 +1100
 categories: [Books Film and Music]
 tags: [witcher,review,book,geralt-of-rivia,sapkowski]
 image:
-    path: https://i.postimg.cc/zBVKHyK2/witcher-background.webp
+    path: https://img.mukunds.blog/im-obsessed-with-the-witcher-books/witcher-background.webp
 ---
 
 > Major spoilers ahead.
