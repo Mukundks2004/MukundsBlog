@@ -5,7 +5,7 @@ date: 2026-11-28 12:00:00 +1100
 categories: [Reflective]
 tags: [running,ritual,friends,friendships,friendship,roi]
 image:
-    path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGVysxymLNxHgpJYt3TNoE7kQ_xLxnyMXbze2suXCQRWlYkdVKcVo50lA&s=10"
+    path: "https://img.mukunds.blog/keep-your-rituals/image.jpg"
 ---
 
 I've had many habits and lifestyle changes rise and fall. Like casual bouldering with my school friends once every 2 weeks or so. Or blogging- when I first started blogging, it was a weekly endeavour. I even started playing board games at one point, on Fridays with friends from uni.

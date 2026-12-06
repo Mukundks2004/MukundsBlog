@@ -5,7 +5,7 @@ date: 2025-04-11 16:00:00 +1000
 categories: [Reflective]
 tags: [society,culture,society-and-culture,sydney,maccas]
 image:
-    path: https://imgur.com/JIEsXvb.png
+    path: https://img.mukunds.blog/being-a-living-part-of-sydney/JIEsXvb.png
 ---
 
 > We are as much the universe as a neutron star, or a black hole, or a nebula
@@ -28,7 +28,7 @@ The THM is small and approachable, so it allows people to come together to creat
 
 It is by being employed at this cultural institution that an insignificant, nameless teen can interact with so many people from all suburbs of Sydney and contribute to and truly be a part of Sydney's living heritage. To be one of the small team that has the honour of serving the community.
 
-![Central tunnel](https://imgur.com/B9RJ1BB.png)
+![Central tunnel](https://img.mukunds.blog/being-a-living-part-of-sydney/B9RJ1BB.png)
 
 Another example is busking in the Central to Ultimo tunnel. That tunnel (which I just learnt is called the Devonshire Street Tunnel) is universally known by all Sydneysiders. We've all walked there, probably run through there at some point in a hurry, probably seen someone we knew there going the other way. Especially UTS students. I don't mean to idealise or romanticise homelessness, but singing to the public in that tunnel is to me the same as an overworked, underpaid teen doing the night shift at the THM. They're contributing to the shared experience of a place we've all been to and had not just exciting, but mundane experiences at.
 
