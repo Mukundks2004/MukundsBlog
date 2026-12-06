@@ -1,0 +1,23 @@
+# We can only merge a PR if the title starts with 'Admin: ', 'Add: ' or 'Edit: '
+
+name: "PR Title"
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions: {}
+
+jobs:
+  check-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require "Admin:", "Add:" or "Edit:" prefix
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if [[ "$TITLE" =~ ^(Admin|Add|Edit):\ .+ ]]; then
+            echo "OK: $TITLE"
+          else
+            echo "::error title=Invalid PR title::PR title must start with 'Admin: ', 'Add: ' or 'Edit: ' (got: $TITLE)"
+            exit 1
+          fi
