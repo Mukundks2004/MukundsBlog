@@ -2,7 +2,7 @@
 
 ## What is 'Mukund's Blog'?
 
-Mukund's Blog is a personal blog. Roughly once a month, I publish a new blog post to it. Topics include uni, coding, and book reviews. The blog is powered by the [Jekyll SSG](https://jekyllrb.com/), which means that articles are written as [mardown files](https://www.markdownguide.org/) and the corresponding website is generated automatically. It uses the [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy).
+Mukund's Blog is my personal blog. Roughly once a month, I publish a new blog post to it. Topics include uni, coding, and book reviews. The blog is powered by the [Jekyll SSG](https://jekyllrb.com/), which means that articles are written as [markdown files](https://www.markdownguide.org/) and the corresponding website is generated automatically. It uses the [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy).
 
 You can access the blog [here](https://mukunds.blog/).
 
