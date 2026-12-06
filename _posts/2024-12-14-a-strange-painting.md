@@ -5,10 +5,12 @@ date: 2024-12-14 23:00:00 +1100
 categories: [Reflective]
 tags: [philosophy,ramble,tree,painting,eerie,reflection,xkcd]
 image:
-    path: https://imgur.com/DvFAPZi.jpeg
+    path: https://img.mukunds.blog/a-strange-painting/apocalypse.jpg
 ---
 
 Most paintings don't make me feel anything, but this one did. Let me talk a little bit about why.
+
+![Nightmare Tree](https://img.mukunds.blog/a-strange-painting/DvFAPZi.jpeg)
 
 I found this painting on Reddit. It was an entry in a collection of works by a Polish artist whose name I forgot. But I could never forget this. The collection wasn't all that unusual. I'm not sure if the genre has a name but it is characterized by lots of reds, a surrealist failure of verisimilitude, and a general dystopian vibe. There are never any people and it's always dark and scary. War or war imagery makes a frequent appearance. If we're lucky we are treated to some cosmic horror. If I'm able to so simply define such a huge class of art that the collection falls within, why is this picture special?
 
@@ -34,11 +36,11 @@ It's scary, make no mistake. I don't see a freedom in such an existence, and the
 
 It almost reminds me of the post-apocalyptic wasteland that salad fingers roams.
 
-![Salad fingers](https://imgur.com/ZQTSW3e.png)
+![Salad fingers](https://img.mukunds.blog/a-strange-painting/ZQTSW3e.png)
 
 It equally reminds me of a scene in *The Witcher*, a particular world that Ciri jumps through where the sky is fire and hellish and the ground is hard and dusty. And the world is sterile and empty, so Ciri can do nothing in it but leave. Which is only one thing (and somehow also everything) more than what we can do.
 
-![Rocks](https://imgur.com/y3qHuCA.png)
+![Rocks](https://img.mukunds.blog/a-strange-painting/y3qHuCA.png)
 
 Or the landscape from this classic xkcd strip. From rocks on a plane, the universe we live in simulated bit by bit. The rows blur past to compute a single step.
 

@@ -5,7 +5,7 @@ date: 2024-12-18 17:00:00 +1100
 categories: [University]
 tags: [subjects,university,ranking,review,programming,maths,sql,python,java,networks,linux,software,algorithms,computers,dotnet,interaction-design,business-requirements-modelling,database,application-development,uts,computer-science,degree]
 image:
-    path: https://i.postimg.cc/26MvQCxk/studying-background.webp
+    path: https://img.mukunds.blog/ranking-my-subjects/study.jpg
 ---
 
 A characteristic feature of being an IDeA cadet is the fact that the subjects you choose to study are for the most part limited. Coming to the end of my second year, I have had the opportunity to make roughly ONE choice between studying stats or comp sci this summer. This has dramatically boosted my ability to rank these subjects impartially. I hope that someone who finds themselves reading this at a time they have to make a difficult decision has that decision made easier.
@@ -13,6 +13,7 @@ A characteristic feature of being an IDeA cadet is the fact that the subjects yo
 ## The Critera
 
 Rankings will be based on one thing, how much I enjoyed the subject. It is ultimately a nebulous and subjective metric but I will reveal it is composed of:
+
 - How inaccessible the subject matter is to someone trying to learn it themselves vs how easy it is made (the ratio)
 - How much I learnt (more learning is better) and how useful I found the content afterwards
 - How well it was taught, points for both the tutor and lecturer
@@ -87,7 +88,7 @@ We went over things like stakeholders and design and the engineering process, wh
 
 Also, we totally partied in class. Aside from the 10 minute break in which we would sprint to central station to get drinks and sprint back (first semester, wanted to be on time) we had epic parties after class. Class finished at 9pm on a Tuesday and honestly who- apart from us- would stick around for that? So the class filtered out leaving us the entire floor at the top of building 2.
 
-![Room in building 2](https://imgur.com/LtNSbQZ.png)
+![Room in building 2](https://img.mukunds.blog/ranking-my-subjects/LtNSbQZ.png)
 
 The single room was split across 2 levels, surrounded by screens that would drop down on command. We (my team) would dim the lights, turn the music up and use the 8 or so mics spread around the room to do awesome 6 person simul karaoke. With food, drinks, and a free Wednesday morning, it was a pretty awesome first sem class.
 
@@ -181,7 +182,7 @@ Well for starters I had a bad time. Taking the subject in sem 1 and being too du
 
 UTS for some ridiculous reason does not have DB Funds as a prereq for this subject where half the terminology is derived from relational databases. Terms like "primary key" and "ERD" were tossed around with no context. Honestly no clue why I didn't just ask. In retrospect, I should have been a better learner and I feel bad that I wasn't proactive in learning. Please always ask. Also, I have never ever had a situation where content has been assumed that was legitimately not covered. I see and hear people complain about it, and I see stuff like this:
 
-![This never happens](https://imgur.com/o0ULwuK.png)
+![This never happens](https://img.mukunds.blog/ranking-my-subjects/o0ULwuK.png)
 
 posted everywhere although I have experienced it NEVER. It usually goes the opposite ways- vectors for example were taught to me in HS in Advanced Math, Ext I and Ext II Math, Phys, Chem, and Engineering. It was never assumed. In uni we've been over basic programming concepts like variables and control flow in Prog 1, 2, DSA and .NET. This has gotta be the single exception to the rule. Although maybe it had something to do with IDeA cadetship interfering with prereqs, it shouldn't be allowed to happen.
 

@@ -5,7 +5,7 @@ date: 2025-09-02 17:00:00 +1000
 categories: [Technical]
 tags: [maths,hott,computer-science,programming,dsa,dijkstra,time-complexity,optimization]
 image:
-    path: https://imgur.com/pJgGwFS.png
+    path: https://img.mukunds.blog/a-hypothetical-new-mathematical-field/jwXisYO.jpeg
 ---
 
 For the longest time have wanted to invent my own math. The way this typically goes is someone works their way to the edge of human knowledge through the years of research and study, and finally pushes that boundary back slightly by earning a PhD. In a small fraction of these cases, the existing tools are insufficient to establish the thesis in a meaningful way. And so new tools must be created.
@@ -26,8 +26,6 @@ Here is a simpler example of an algorithm to optimize, with a definitive answer.
 
 Unfortunately, it is a trivial consequence of Rice's theorem, which tells us that any non-trivial semantic property of a Turing Machine is undecidable, that no algorithm can ever tell if another algorithm is optimal. A more in depth explanation can be found [in this post](https://mathoverflow.net/questions/381795/algorithmically-decide-if-an-algorithm-has-optimal-time-complexity). It seems a shame that such a promising, novel posit is quashed so mercilessly before it even got the chance to be explored. Let us pretend that the argument we just made were not the case and provide it this chance anyway. This is how I would go about exploring the problem.
 
-![dijkstra](https://imgur.com/jwXisYO.jpeg)
-
 ## Basics of Optimization
 
 In high school we study calculus and learn that a function of a variable that varies continuously and is differentiable, e.g. $$f(x) = x^2 + 12x + 38$$, can be optimized to find a single, concrete, provably minimum value for $$x$$. For a student that has not yet learnt calculus, the task of "optimisation" may sound incredibly difficult as $$x$$ can be any value on the continuum. There are uncountably many options! It is easy to see how this could seem impossible. And yet for anyone that has completed high school mathematics, it is trivial.
@@ -38,7 +36,8 @@ $$C([0, 1])$$, which is the set of all continuous functions on the interval $$[0
 
 What’s to stop us from taking a similar approach with algorithms, such as Dijkstra’s?
 
-![optimization](https://imgur.com/R8Q9Rv8.png)
+![optimization](https://img.mukunds.blog/a-hypothetical-new-mathematical-field/soap.jpg)
+*The calculus of variations can be used to show the shape soap bubbles will take*
 
 ## My Proposition- Algorithmic Type Theory
 

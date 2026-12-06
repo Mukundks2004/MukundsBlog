@@ -1,11 +1,179 @@
 # My Blog
 
-Blog where I write things. To date I have written about (but not necessarily published):
-- Work
-- Uni
-- Music
-- Idk
+## What is 'Mukund's Blog'?
 
-Some technical stuff:
-- The action triggers on PR merge into deployment, and deploys from gh-pages
-- This is changed from previously, when it would trigger on PR merge into gh-pages but deploy from main
+Mukund's Blog is my personal blog. Roughly once a month, I publish a new blog post to it. Topics include uni, coding, and book reviews. The blog is powered by the [Jekyll SSG](https://jekyllrb.com/), which means that articles are written as [markdown files](https://www.markdownguide.org/) and the site is generated automatically. It uses the ['Chirpy' theme](https://github.com/cotes2020/jekyll-theme-chirpy).
+
+You can access the blog [here](https://mukunds.blog/).
+
+At the time of writing, it looks like this:
+![Page](https://img.mukunds.blog/readme/blog-page.png)
+
+## Getting Started
+
+Getting started takes only 5 - 10 minutes. You can run the blog on both Windows and Linux.
+
+### Dev Containers
+
+This it the recommended method of running the blog locally. If you are a developer you should use this method.
+
+Prerequisites:
+
+- Git
+  - Authenticated to GitHub if you plan on contributing.
+- Docker
+- VS Code
+
+#### Setup
+
+1. Open VS Code. You will be prompted to install 'Dev Containers' if you don't already have it.
+1. `Ctrl + Shift + P` and run `Dev Containers: Clone Repository in Container Volume...`
+1. Search for `Mukundks2004/MukundsBlog`
+1. Select branch `main`
+1. Wait for the build. The first time it pulls a 2.5 GB image and installs required gems, which may take a few minutes. The bottom left corner will display a blue tab reading `Dev Container: Blog`
+1. Confirm `git config user.name` and `git config user.email` are correct
+
+![Progress](https://img.mukunds.blog/readme/dev-container-progress.png)
+
+![Success](https://img.mukunds.blog/readme/dev-container-success.png)
+
+To end the session, just close VS Code. By default this shuts down the container.
+
+To continue your work, instead of recloning just open VS Code, select `File` -> `Open Recent` -> `{your container}`. This reuses volumes from the previous session.
+
+#### To Serve the Site
+
+1. `Ctrl + Shift + P` and select `Tasks: Run Task`
+1. Select `Run Jekyll Server`
+1. Access the site at `http://localhost:4000`
+
+#### To Build the Site
+
+1. `Ctrl + Shift + P` and select `Tasks: Run Task`
+1. Select `Build Jekyll Site`. This is the equivalent of a production build (what gets deployed) and includes a `htmlproofer` check.
+
+### Native Development
+
+You don't need Dev Containers to run this blog. This method is recommended if you do not have docker installed, or if you are not a developer. You don't need VS Code or any IDE either.
+
+Prerequisites:
+
+- Git
+  - Authenticated to GitHub if you plan on contributing.
+- Ruby 3.3 or newer. This should include bundle.
+
+Confirm requisites are met with:
+
+```sh
+C:\Users\mks>git -v
+git version 2.50.1.windows.1
+
+C:\Users\mks>ruby -v
+ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x64-mingw-ucrt]
+
+C:\Users\mks>bundle -v
+Bundler version 2.6.9
+```
+
+#### Setup
+
+```sh
+git clone git@github.com:Mukundks2004/MukundsBlog.git
+
+cd .\MukundsBlog\
+
+bundle install
+
+code .
+```
+
+#### To Serve the Site
+
+- `./tools/run.sh`
+
+#### To Build the Site
+
+- `./tools/test.sh`
+
+## Contributing
+
+1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
+
+1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
+
+   ```yaml
+   ---
+   title: Title
+   date: 2024-12-18 17:00:00 +1100
+
+   categories: [Misc]
+   tags: [misc]
+   image:
+     path: /assets/img/image.png
+   ---
+   ```
+
+1. After you are satisifed with your changes, push to remote and create a new PR. This PR must match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name), merge will not be allowed until it is. When you merge, the commit name should be the same as the PR name (this is currently not enforced).
+
+1. After you merge, a CI build will run.
+
+## Deploying
+
+Deployments are manual. To deploy:
+
+1. Go to the `Actions` tab
+1. Select `Deploy` in the left-hand sidebar
+1. Click the green `Run workflow` button
+
+## Hosting Images
+
+If you want images in your post, or other binary files, **do not commit them to source code even if they are small**. Instead, upload them to the R2 bucket located at `https://img.mukunds.blog/`.
+
+![R2](https://img.mukunds.blog/readme/R2.png)
+
+## Helpful Commands
+
+If you are working within an already-set-up repo, here are some commands that may help during development:
+
+### Live Reload the Browser
+
+```sh
+bundle exec jekyll serve -l
+```
+
+### Include Drafts
+
+```sh
+bundle exec jekyll serve -l -D
+```
+
+### Build Into `_site/`
+
+```sh
+bundle exec jekyll build
+```
+
+### Delete `_site/`
+
+Use this when something looks stale. It deletes the `./jekyll-cache` folder.
+
+```sh
+bundle exec jekyll clean
+```
+
+### Report Configuration and Content Problems
+
+```sh
+bundle exec jekyll doctor
+```
+
+### Useful Flags
+
+```sh
+--drafts                  # inlcude `_drafts/` folder.
+--future                  # include posts dated in the future. These are not generated otherwise.
+--port XXXX               # serve at a specific port (if 4000 is taken).
+--limit_posts N           # build only the N most recent posts.
+--trace                   # show a full backtrace on errors.
+--config a.yml,b.yml      # load multiple config files- later ones override earlier ones.
+```
