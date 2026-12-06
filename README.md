@@ -130,3 +130,50 @@ Deployments are manual. To deploy:
 If you want images in your post, or other binary files, **do not commit them to source code even if they are small**. Instead, upload them to the R2 bucket located at `https://img.mukunds.blog/`.
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
+
+## Helpful Commands
+
+If you are working within an already-set-up repo, here are some commands that may help during development:
+
+### Live Reload the Browser
+
+```sh
+bundle exec jekyll serve -l
+```
+
+### Include Drafts
+
+```sh
+bundle exec jekyll serve -l -D
+```
+
+### Build Into `_site/`
+
+```sh
+bundle exec jekyll build
+```
+
+### Delete `_site/`
+
+Use this when something looks stale. It deletes the `./jekyll-cache` folder.
+
+```sh
+bundle exec jekyll clean
+```
+
+### Report Configuration and Content Problems
+
+```sh
+bundle exec jekyll doctor
+```
+
+### Useful Flags
+
+```sh
+--drafts                  # inlcude `_drafts/` folder.
+--future                  # include posts dated in the future. These are not generated otherwise.
+--port XXXX               # serve at a specific port (if 4000 is taken).
+--limit_posts N           # build only the N most recent posts.
+--trace                   # show a full backtrace on errors.
+--config a.yml,b.yml      # load multiple config files- later ones override earlier ones.
+```
