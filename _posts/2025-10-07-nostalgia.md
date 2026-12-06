@@ -5,7 +5,7 @@ date: 2025-10-07 17:00:00 +1100
 categories: [Reflective]
 tags: [nostalgia,spotify,spotify-wrapped,short,shower-thought]
 image:
-    path: https://binaries.pirelli.com/2023/12/06/162314307-1fbffcbb-73e9-4d7a-85a7-08ac6713f574.jpg
+    path: https://img.mukunds.blog/nostalgia/162314307-1fbffcbb-73e9-4d7a-85a7-08ac6713f574.jpg
 ---
 
 Here is my top playlist from 2024. It is titled *Ice cream and hugs* because of a memorable evening when I assembled it from that week's discover weekly.

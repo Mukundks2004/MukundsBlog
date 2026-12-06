@@ -5,7 +5,7 @@ date: 2025-11-05 20:30:00 +1100
 categories: [Technical, Type Theory]
 tags: [lean,programming,maths,computer-science,technical,type-theory,leftpad,verification,formal-verification,formal-methods,proof]
 image:
-    path: https://www.rmit.edu.au/content/dam/rmit/au/en/study-with-us-orderable/seo-info-pages/how-to-become/engineering/how-to-become-an-engineer-main-image-1220x732.jpg
+    path: https://img.mukunds.blog/verifying-formal-specifications/how-to-become-an-engineer-main-image-1220x732.jpg
 ---
 
 > All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/leftpad)
@@ -39,7 +39,7 @@ Despite being a trivial program to write in both imperative and functional style
 
 Since then, leftpad has been built into js itself under a new name. [You can read more about the incident here.](https://en.wikipedia.org/wiki/Npm_left-pad_incident)
 
-![Contents of leftpad at the time of its removal](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Left-pad_0.0.3_contents.png/500px-Left-pad_0.0.3_contents.png).
+![Contents of leftpad at the time of its removal](https://img.mukunds.blog/verifying-formal-specifications/500px-Left-pad_0.0.3_contents.png).
 
 ### The Specification
 

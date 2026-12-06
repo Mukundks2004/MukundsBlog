@@ -5,7 +5,7 @@ date: 2026-02-13 17:30:00 +1100
 categories: [Technical]
 tags: [csharp,programming,maths,set-theory,variance,generics]
 image:
-    path: https://cdn.britannica.com/63/131163-050-34ADE55B/coloration-patterning-phenotypes.jpg
+    path: https://img.mukunds.blog/variance-for-people-in-a-hurry/coloration-patterning-phenotypes.jpg
 ---
 
 In 2024 I wrote [my first post on this blog](https://mukunds.blog/posts/what-is-the-co-in-covariant/), on variance. I think there is much that can be improved and the whole thing can be shortened, so here it is.
@@ -26,7 +26,7 @@ Variance describes how one variable varies as another varies. Loosely speaking, 
 
 In the context of programming, the independent variable is the indexing type `T` and the dependent variable is the type `F<T>`. The 'function', or 'functor', or 'transformation' is `F`. This is why it is fitting to describe `F` itself as variant in whatever way as `F` is the transformation that is order preserving or order reversing.
 
-![Variance visualized](https://i.imgur.com/cH0LJQy.png)
+![Variance visualized](https://img.mukunds.blog/variance-for-people-in-a-hurry/cH0LJQy.png)
 
 ## Code Examples
 
