@@ -5,7 +5,7 @@ date: 2026-10-20 1:30:00 +1100
 categories: [University]
 tags: [hungary,university,uni,college,europe,culture,politics,history,exchange,international,pecs,summer,lecture,school,summer-school]
 image:
-  path: "https://img.mukunds.blog/open-letter-to-pecs-summer-school/Pecs_panorama_photocredit_Weber_R.jpg"
+    path: "https://img.mukunds.blog/open-letter-to-pecs-summer-school/Pecs_panorama_photocredit_Weber_R.jpg"
 ---
 
 Dear Pecs Summer School,
