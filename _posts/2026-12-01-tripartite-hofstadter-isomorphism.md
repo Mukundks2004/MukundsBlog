@@ -21,7 +21,7 @@ The story begins in the car when you turn the radio on and change the station to
 
 <br />
 <audio controls preload="metadata">
-  <source src="https://img.mukunds.blog/tripartite-hofstadter-isomorphism/new_romantics_cut.mp3" type="audio/mp3" />
+  <source src="https://img.mukunds.blog/tripartite-hofstadter-isomorphism/new_romantics_cut.mp3" type="audio/mpeg" />
   Your browser does not support the audio element.
 </audio>
 <br />
