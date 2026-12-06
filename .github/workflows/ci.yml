@@ -1,0 +1,20 @@
+# Runs build and tests after every merge to main. Each commit on main gets a pass/fail status.
+# PRs are gated by the title check.
+
+name: "CI"
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
