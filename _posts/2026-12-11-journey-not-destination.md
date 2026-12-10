@@ -12,6 +12,8 @@ image:
 *Or is it taylor...*
 *We know rick says this!*
 
+TODO: add pics of soccer bots and running at uts
+
 We've all heard the cliché. But I want to share some instances where I experienced it firsthand, and how it was so different hearing the proverb to living it.
 
 The first time was when I was in my first semester in second year. The context was that my friend group from the end of my first year had somewhat broken up- two of them started dating each other and a third had found other friends. When we stopped being as close, everyone else had easy ways out or forwards. I was punished for my passivity because I was content with the presence and company of my friends. I didn't have backups or a dating life; I was not equipped to be on my own like the others were.
