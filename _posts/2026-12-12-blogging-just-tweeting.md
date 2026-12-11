@@ -5,13 +5,12 @@ date: 2026-12-11 23:00:00 +1100
 categories: [Reflective]
 tags: [blog,tweet,meta,thesis]
 image:
-  path: /assets/img/image.png
+  path: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9vDH8O_2HQrfA4tiqidBS6toTtrxlqbs2vJXxw6quw2UaVcSzPyr15wXx&s=10"
 ---
 
+X - - I believe in the one sentence thesis thesis. Every idea, which is a thesis (so questions are not included unless you count the question as an object and not as a literal question, and art is also not included. This is expository style which is the style of tweet being discussed here, and the type of blogging discussed here) can be expressed in one sentence. The idea originated in academia, in the context of academic thesis having their actual thesis, or title of the paper, as a declarative (?) statement. For example, "All the zeroes of z(-1/2) where z is the Riemann zeta function lie on the critical line" in maths, or "The Exponential Time Hypothesis is False" in computer science, or *biology example*, or *economic example*. This is supposed to be in contrast to papers that "explore" a topic, or are "on" another topic. From a software development perspective, one paper per one original result for purposes of categorisation and organisation.
 
-
-
-X - - I believe in the one sentence thesis thesis. Every idea, which is a thesis (so questions are not included unless you count the question as an object and not as a literal question, and art is also not included. This is expository style which is the style of tweet being discussed here, and the type of blogging discussed here) can be expressed in one sentence. The idea originated in academia, in the context of academic thesis having their actual thesis, or title of the paper, as a declarative (?) statement. For example, "All the zeroes of z(-1/2) where z is the Riemann zeta function lie on the critical line" in maths, or "The Exponential Time Hypothesis is False" in computer science, or *biology example*, or *economic example*. This is supposed to be in contrast to 
+This is a top down approach to exposition where a question is answered immediately, but to understand the immediate answer you might need to ask a further question and so on, peeling back the obfuscation one layer at a time. The alternative being a bottom up appraoch where you start with the requisite-less fundamentals and work your way up. The advantage of the latter is that it is a self contained, consistent system where self reference and recursion are impossible and misunderstandings are caught early. The advantage of the former is that only as much explanation as the recipient needs is communicated, so it is a much more efficient system.
 
 ---
 
