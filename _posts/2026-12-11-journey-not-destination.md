@@ -8,8 +8,6 @@ image:
   path: "https://img.mukunds.blog/journey-not-destination/compass.jpeg"
 ---
 
-![Rick Journey](https://img.mukunds.blog/journey-not-destination/journey-not-destination-journey.gif)
-
 We've all heard the cliché. I want to share some instances where I experienced it firsthand, and how it was so different living the proverb compared to hearing it.
 
 The first time was when I was in my first semester in second year. The context was that my friend group from the end of my first year had somewhat broken up- two of them started dating each other and the third had found other friends. When we stopped being as close, everyone else had easy ways out or forwards. I was punished for being the passive one because I didn't have backups or a dating life; I was not equipped to be on my own like the others were.
