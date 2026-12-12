@@ -24,7 +24,9 @@ I planned to write a detailed spec, and then AI generate a program to meet it.
 
 My approach to the problem was top down. My end goal is to be able to produce some kind of data-driven report, with statistics that convey the history and legacy of sotd. The sorts of figures I wanted were pretty fundamental ones. How many Sotd have there been? How many entries have been submitted per person? How many unique artists have their been?
 
-All this information is available on discord, in the Sotd channel. This is the source of truth for this entire report, sotd is and always has been strongly coupled with this channel.
+All this information is available on discord, in the Sotd channel. This is the source of truth for this entire report, sotd is and always has been strongly coupled with this channel. But discord's querying feature is limited. This makes sense- what kind of filtering could your average discord user possibly need aside from 'messages more recent than X days ago' and 'messages containing Y string' with the rare 'messages from Z with an attachment'. I understood that to be able to query sotd data in any meaningful way required this data to be accessed, not through discord's search bar, but through a relational database.
+
+A relational database management system (RDBMS) is an abstract concept. It is a way to define a real-world system in terms of the 'entities' that comprise it and the relationships between them.
 
 The spec had 4 parts
 
