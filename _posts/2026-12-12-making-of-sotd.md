@@ -45,11 +45,13 @@ I revised the schema over 40 times. You can see the history of the schema change
 ## 5. Workflow (this includes running script and annotating).
 Alongside the database specification, I developed 3 others.
 
-Talk about web api for annotation. Talk about processor program- C#. and Tests. and Config and README.
+Talk about web api for annotation. Talk about processor program- 
 
 Came up with lots of queries
 
 ## 6. Implementation (github repo)
+
+C#. and Tests. and Config and README.
 
 how did we implement? using copilot
 
