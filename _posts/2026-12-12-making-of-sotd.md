@@ -18,15 +18,37 @@ Sotd's place in my life has shifted over time. But it has endured. What better w
 
 ## 2. The Specification
 
-I knew this was a technical task from the very beginning. As an engineer, I had to start with the specification.
+I knew this was a technical task from the very beginning. As an engineer, I had to start with the specification. I planned to write a detailed spec, and then AI generate a program to meet it.
 
-I planned to write a detailed spec, and then AI generate a program to meet it.
+My approach to the problem was top down. The end goal was to be able to produce a report, with statistics that convey the history and legacy of sotd. The sorts of figures I wanted were pretty fundamental ones. How many Sotd have there been? How many entries have been submitted per person? How many artists have there been?
 
-My approach to the problem was top down. My end goal is to be able to produce some kind of data-driven report, with statistics that convey the history and legacy of sotd. The sorts of figures I wanted were pretty fundamental ones. How many Sotd have there been? How many entries have been submitted per person? How many unique artists have their been?
+All this information is available on Discord, in the Sotd channel. This is the source of truth for this entire report; Sotd is and always has been strongly coupled with this channel. To access it, just go the channel and scroll up. There is even a search bar. Unfortunately, neither the scrolling nor the search bar helps with the kind of questions we want answered. This makes sense- what kind of filtering would your average discord user possibly need aside from 'messages more recent than X days ago' and 'messages containing Y string' and the rare 'messages from Z with an attachment'. 
 
-All this information is available on discord, in the Sotd channel. This is the source of truth for this entire report, sotd is and always has been strongly coupled with this channel. But discord's querying feature is limited. This makes sense- what kind of filtering could your average discord user possibly need aside from 'messages more recent than X days ago' and 'messages containing Y string' with the rare 'messages from Z with an attachment'. I understood that to be able to query sotd data in any meaningful way required this data to be accessed, not through discord's search bar, but through a relational database.
+I understood that to be able to query Sotd data in any meaningful way required this data to be accessed, not through discord's search bar, but through a relational database.
 
-A relational database management system (RDBMS) is an abstract concept. It is a way to define a real-world system in terms of the 'entities' that comprise it and the relationships between them.
+A relational database management system (RDBMS) is an abstract concept. It is a way to store data from a real-world system in an organised fashion. The database is structured as 'entities', or 'objects', that comprise the system, and the relationships between them.
+
+For example, the information generated/captured in an operational hospital can be modelled by an RDBMS 'schema'. This schema will capture entities such as 'staff', 'patients', and 'visits'. These are all classes of objects associated with the hospital. Each of these objects is modelled as a 'table' in the database. Each 'instance' of each object- for example, each doctor- will be a 'row' in the staff table. Each attribute of each class of object is a 'column' in the table. What makes this data most useful to analysts is the ability to form structured relationships between tables. For example, a visit might be identified by an ID. This piece of information stored per visit is known as a 'surrogate key', it does not correspond to the domain the database models but is critical from a technical standpoint to uniquely identify a single visit from any other visit. This Id will be used to refer to any specific visit, like a name for the visit. A visit- from the perspective of the domain- associates a particular staff member with a particular patient. It also has a date and time when it began, and a duration (how long it went for). In the database, each piece of information here is a column. Staff and Patient refer to other entities, so they are 'Foreign Key' columns. Datetime and duration are unconstrained by comparison. The visits table therefore contains all the information for all the visits that have ever happened.
+
+Now in a Structured Query Language (SQL link) we can determine, for example, what time of day the most visits occurred. Or the doctor with the longest average visit time. Or the number of patients seen per doctor per day. All this information from a very basic schema. If we want to be able to query Sotd more intelligently, we first need to put it into a schema that models how it behaves in real life. The more accurate the model, the shorter and simpler the queries will be and the more they will read like natural language.
+
+I spent a few hours modelling a 'Sotd schema'. When eventually it came time to begin processing, I would have to call Discord's API. This a programmatic method to access the data stored in their data centres. This operation is 'dumb'- you can't customise your API requests arbitrarily like you can with a query. But it does the job of getting the data from the cloud to my computer. Discord themselves use an RDBMS (one called Postgres link) to organise a lot of their data. They split their entities up to model the 'texting app' domain with tables for users, servers, channels, roles, etc. The API is structured around this. While my schema would align with Discord's in the places where there aren't difficult design choices to be made (e.g., having an entity for a user and another for channel), the bulk of the designing was concentrated around the Sotd part- how exactly do you describe a Sotd?
+
+I started with some basic entities for real life person and a user on discord that loosely corresponds to a real life person. This distinction allows the program that will eventually populate this database to be agnostic to (?) real life people. I could add the mapping from real life people to discord users later, manually. Message was the critical entity on the discord side, since Sotd entries are primarily identified by message (with some exceptions). On the music side, I had entities for artists and songs.
+
+I revised the schema over 40 times. You can see the history of the schema changes [here](https://github.com/Mukundks2004/sotd-analysis/blame/main/Database/spec.md). Attachments were soon added to account for Sotd that are uploaded directly to discord rather than linked. (TODO CAPITALISE DISCORD). Then emojis, because why not. I abstracted a song away from a sotd entry, and soon after, a url from a song. A song would be something that is reasonably recognised as a unique song- like Shakira's *Waka Waka*. If this song comes from apple or any one of several youtube uploads or spotify, it can be uniquely identified by its url- for processing and caching purposes. So the system recognises the semantic similarities and differences between these entities. And of course, a single url submit once, twice, or even 10 times counts as a new entry every time. So the actual Sotd entry must again be a different table. The final schema as was used for the analysis is the following (insert pic).
+
+Alongside the database specification, I developed 3 others.
+
+Talk about web api for annotation. Talk about processor program- C#. and Tests. and Config and README.
+
+Say we ran the first time but it was way too slow because it was doing spotify lookup for discord and bottlenecking.
+
+Came up with ordered pipeline to make some things parallel but some in series.
+
+Still too slow and got blocked by spotify.
+
+Refactored to make 
 
 The spec had 4 parts
 
