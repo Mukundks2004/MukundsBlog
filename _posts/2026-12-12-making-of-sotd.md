@@ -12,7 +12,19 @@ Recently I published an article called '5 Years of Sotd' (link). I wanted to kee
 
 ## 1. The Background
 
-I realised 
+The realisation that it had been 5 entire years since Sotd began came a few weeks ago (this should give you an idea for how long it takes one of these posts to come together). I remember the fact gradually dawning on me- first that it was November, and that the Sotd anniversary is around this time of year. Was it September or November? One of the two. Then it hit me. It's 2026. It has been 5 years since I was in year 11, 5 years since those final weeks of lockdown! And 5 years is a long time, longer than WWI.
+
+Sotd's place in my life has shifted over time. But it has endured. What better way to commemorate the anniversary can there be than blogging about it?
 
 ## 2. The Specification
+
+I knew this was a technical task from the very beginning. As an engineer, I had to start with the specification.
+
+I planned to write a detailed spec, and then AI generate a program to meet it.
+
+My approach to the problem was top down. My end goal is to be able to produce some kind of data-driven report, with statistics that convey the history and legacy of sotd. The sorts of figures I wanted were pretty fundamental ones. How many Sotd have there been? How many entries have been submitted per person? How many unique artists have their been?
+
+All this information is available on discord, in the Sotd channel. This is the source of truth for this entire report, sotd is and always has been strongly coupled with this channel.
+
+The spec had 4 parts
 
