@@ -34,6 +34,8 @@ For example, the information generated/captured in an operational hospital can b
 
 Now in a Structured Query Language (SQL link) we can determine, for example, what time of day the most visits occurred. Or the doctor with the longest average visit time. Or the number of patients seen per doctor per day. All this information from a very basic schema. If we want to be able to query Sotd more intelligently, we first need to put it into a schema that models how it behaves in real life. The more accurate the model, the shorter and simpler the queries will be and the more they will read like natural language.
 
+## ?. The parts -> frontend backend db annotation, this comes here? part 5.
+
 ## 4. Modelling the Schema
 
 I spent a few hours modelling a 'Sotd schema'. When eventually it came time to begin processing, I would have to call Discord's API. This a programmatic method to access the data stored in their data centres. This operation is 'dumb'- you can't customise your API requests arbitrarily like you can with a query. But it does the job of getting the data from the cloud to my computer. Discord themselves use an RDBMS (one called Postgres link) to organise a lot of their data. They split their entities up to model the 'texting app' domain with tables for users, servers, channels, roles, etc. The API is structured around this. While my schema would align with Discord's in the places where there aren't difficult design choices to be made (e.g., having an entity for a user and another for channel), the bulk of the designing was concentrated around the Sotd part- how exactly do you describe a Sotd?
@@ -43,6 +45,9 @@ I started with some basic entities for real life person and a user on discord th
 I revised the schema over 40 times. You can see the history of the schema changes [here](https://github.com/Mukundks2004/sotd-analysis/blame/main/Database/spec.md). Attachments were soon added to account for Sotd that are uploaded directly to discord rather than linked. (TODO CAPITALISE DISCORD). Then emojis, because why not. I abstracted a song away from a sotd entry, and soon after, a url from a song. A song would be something that is reasonably recognised as a unique song- like Shakira's *Waka Waka*. If this song comes from apple or any one of several youtube uploads or spotify, it can be uniquely identified by its url- for processing and caching purposes. So the system recognises the semantic similarities and differences between these entities. And of course, a single url submit once, twice, or even 10 times counts as a new entry every time. So the actual Sotd entry must again be a different table. The final schema as was used for the analysis is the following (insert pic).
 
 ## 5. Workflow (this includes running script and annotating).
+
+Wrote readme
+
 Alongside the database specification, I developed 3 others.
 
 Talk about web api for annotation. Talk about processor program- 
@@ -51,11 +56,21 @@ Came up with lots of queries
 
 ## 6. Implementation (github repo)
 
-C#. and Tests. and Config and README.
+wrote detailed backend spec.
+
+C#. and Tests. and Config.
 
 how did we implement? using copilot
 
+low level of how this works
 
+Sharing between computers was hard, esp config
+
+## 6.5 Test
+
+fake discord server
+
+had to use a bot and the api
 
 ## 7. First Attempt
 
