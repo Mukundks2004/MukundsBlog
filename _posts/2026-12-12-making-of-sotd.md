@@ -44,13 +44,19 @@ I started with some basic entities for real life person and a user on discord th
 
 I revised the schema over 40 times. You can see the history of the schema changes [here](https://github.com/Mukundks2004/sotd-analysis/blame/main/Database/spec.md). Attachments were soon added to account for Sotd that are uploaded directly to discord rather than linked. (TODO CAPITALISE DISCORD). Then emojis, because why not. I abstracted a song away from a sotd entry, and soon after, a url from a song. A song would be something that is reasonably recognised as a unique song- like Shakira's *Waka Waka*. If this song comes from apple or any one of several youtube uploads or spotify, it can be uniquely identified by its url- for processing and caching purposes. So the system recognises the semantic similarities and differences between these entities. And of course, a single url submit once, twice, or even 10 times counts as a new entry every time. So the actual Sotd entry must again be a different table. The final schema as was used for the analysis is the following (insert pic).
 
-## 5. Workflow (this includes running script and annotating).
+## 5. Workflow (this includes running script and annotating and specs for other 3).
 
 Wrote readme
 
 Alongside the database specification, I developed 3 others.
 
-Talk about web api for annotation. Talk about processor program- 
+Talk about web api for annotation. Super detailed spec.
+
+Talk about processor program HLD, spec for importer.
+
+https://github.com/Mukundks2004/sotd-analysis/blob/main/Importer/spec.md
+
+Genre vis since genres are important.
 
 Came up with lots of queries
 
@@ -61,10 +67,13 @@ wrote detailed backend spec.
 C#. and Tests. and Config.
 
 how did we implement? using copilot
+it turned schema into entities
+wrote the HLD code
 
 low level of how this works
 
 Sharing between computers was hard, esp config
+
 
 ## 6.5 Test
 
@@ -90,6 +99,8 @@ Still too slow and got blocked by spotify. So separated into importer and proces
 
 Go through parts of both separately.
 
+Commented out rest of code.
+
 ## 9. Third Attempt
 
 Importer imports. processor processes. Web api annotates.
@@ -107,6 +118,8 @@ Added correction system.
 Ran script.
 
 Took about 2 hours for the first part.
+
+Second part stalled. Added heartbeat.
 
 10 4 hours for the second. Got blocked again at 8000 messages.
 
