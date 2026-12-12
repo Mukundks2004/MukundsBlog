@@ -66,7 +66,7 @@ wrote detailed backend spec.
 
 C#. and Tests. and Config.
 
-how did we implement? using copilot
+how did we implement? using copilot, but committed all code myself.
 it turned schema into entities
 wrote the HLD code
 
