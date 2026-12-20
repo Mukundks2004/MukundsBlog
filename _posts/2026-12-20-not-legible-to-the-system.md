@@ -29,6 +29,6 @@ To university administrators, there is only one way, the 'right' way, to earn a 
 
 Admins are blind to alternative pathways- RPL is what is suggested on paper but it is never as simple as submitting a claim and having it verified. In my situation, the university would sooner have me re-enroll in a full mathematics degree- paying tens of thousands for things I already know- than give me credit or recognition for free. They'd rather have me waste 4 years on classes and lectures just to be eligible to apply for another degree. I am just not legible to the system as is.
 
-I can see a future for myself fixing this system, tightening the screws by making sure the degree does what it promises to do. The students that come out the other side have the skills the degree promises they do. And if they enter at different skill levels, the institution has a method to deal with it.
+I can see a future for myself correcting the system, tightening the screws by making sure the degree does what it promises to do. The students that come out the other side have the skills the degree promises they do. And if they enter at different skill levels, the institution has a method to deal with it.
 
 All we can do now is remember what it feels like to be on this side of the glass, observing the issues until we have the power to fix them.
