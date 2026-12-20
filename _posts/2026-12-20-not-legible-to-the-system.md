@@ -1,5 +1,5 @@
 ---
-title: Title
+title: Not Legible to the System
 date: 2026-12-20 21:00:00 +1100
 
 categories: [University]
@@ -8,7 +8,7 @@ image:
   path: "https://img.mukunds.blog/not-legible-to-the-system/money.avif"
 ---
 
-In a previous post titled '[On Design and Normativity](https://mukunds.blog/posts/on-design-and-normativity/)', I discussed the idea of society having been (intentionally and unintentionally) designed to provide an advantage to people that conform in different ways. For many people, parts of themselves that they did not choose like age, height, sex, ethnicity, attractiveness, and sexual orientation define their entire lives. Normativity can have very serious implications! Its effects are felt at all levels, and in all places.
+In a previous post titled '[On Design and Normativity](https://mukunds.blog/posts/on-design-and-normativity/)', I discussed the idea of society having been (intentionally and unintentionally) designed to provide an advantage to people that conform in different ways. For many people, parts of themselves that they had no say in, such as age, height, sex, ethnicity, attractiveness, and sexual orientation, define their entire lives. Normativity can have very serious implications! Its effects are felt at all levels, and in all places.
 
 I'm looking at master's programs right now, specifically in mathematics. I've always loved problem solving and the actual art of studying mathematics rigorously. But the idea of doing a masters immediately seems to be inaccessible to me.
 
@@ -16,7 +16,7 @@ The academic establishment has multiple fundamental goals. Firstly to offer an e
 
 I was ranked in the top 5% of students who took both Extension I and Extension II math classes in school. In the few university mathematics subjects I have taken, I have scored above 95%. I have tutored university-level discrete maths. I have completed research in STEM and have ongoing research in pure maths. This is, from a practical standpoint, proof that I am serious about studying higher maths.
 
-But because my degree is titled 'Computing Science' and because I did not enroll in foundational mathematics classes such as Linear Algebra, Calculus, and Real Analysis *as part of my degree*, I am inelligible to apply to any masters programs. This is not to say I am missing this knowledge- only that their names are missing from my transcript.
+But because my degree is titled 'Computing Science' and because I did not enroll in foundational mathematics classes such as Linear Algebra, Calculus, and Real Analysis *as part of my degree*, I am ineligible to apply to any masters programs. This is not to say that I am missing this knowledge- only that their names are missing from my transcript.
 
 I believe my CV is more indicative of my background and technical skills than the list of subjects on my course completion statement. How can you expect a student that has taken these subjects but has no other experience to perform as well as me in a new, dynamic environment with different kinds of goals and challenges to those present in an undergrad?
 
