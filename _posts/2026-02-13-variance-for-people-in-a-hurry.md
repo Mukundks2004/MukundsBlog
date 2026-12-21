@@ -3,7 +3,7 @@ title: Variance for People in a Hurry
 date: 2026-02-13 17:30:00 +1100
 
 categories: [Technical]
-tags: [csharp,programming,maths,set-theory,variance,generics]
+tags: [csharp,programming,maths,set-theory,variance,generics,technical]
 image:
     path: https://img.mukunds.blog/variance-for-people-in-a-hurry/coloration-patterning-phenotypes.jpg
 ---
