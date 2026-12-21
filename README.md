@@ -80,11 +80,11 @@ Bundler version 2.6.9
 ```sh
 git clone git@github.com:Mukundks2004/MukundsBlog.git
 
-cd .\MukundsBlog\
+cd MukundsBlog/
 
 bundle install
 
-code .
+code . # Optional, to open the repo in VS Code
 ```
 
 #### To Serve the Site
