@@ -33,3 +33,30 @@ The bundling mechanism was not just for convenience, but security. Flash Player 
 But unfortunately this wasn't enough. There were still vulnerabilities that could be exploited by chaining bugs. iPhones never supported flash, and Adobe was not invested in maintaining a flash player for mobile browsers. Alongside these issues, [HTML5 video](https://en.wikipedia.org/wiki/HTML_video), [Canvas](https://en.wikipedia.org/wiki/Canvas_element), [WebGL](https://en.wikipedia.org/wiki/WebGL), and faster JavaScript engines, filled the various holes that prompted flash's creation in the first place. The final nail in the coffin were the newer browsers deciding that they would no longer support/depend on closed code maintained by a single company. In 2017, Adobe announced it would end Flash Player at the end of 2020- coordinated with Apple, Google, Microsoft, Mozilla, and Facebook.
 
 ## Flash Games Today
+
+- ruffle
+- how do we run inside browsres today
+
+enough history, lets get hacking
+
+## What is the game, what do we want to change
+
+- gun mayhem
+- add mp4
+- want to make it 8 players
+
+## Start with something simple: Infinite money
+
+- explain how state works in browser and local with .sol
+- edit the save file
+
+## Decomp: something heavier
+
+flash has a manifest xml. We can decompile using the tool jpexs or similar
+editing the code
+recompiling
+
+## Final clip
+
+TODO rename to armageddon?
+
