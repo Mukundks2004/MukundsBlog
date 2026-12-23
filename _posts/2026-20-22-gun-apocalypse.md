@@ -46,7 +46,7 @@ The best launcher to play flash games today is [BlueMaxima's Flashpoint](https:/
 ![Flashpoint](https://img.mukunds.blog/gun-apocalypse/flashpoint.jpg)
 *Screenshot of Flashpoint UI*
 
-The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
+The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [Rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, Rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
 
 Ruffle can be compiled into [Wasm](https://en.wikipedia.org/wiki/WebAssembly) to run in the browser. This is incredible for flash sites, because it means they can continue offering free browser games without any modification to their servers- the old `.swf` shipping mechanism remains. A minority of games have been directly translated into HTML5. These two methods are how classic flash sites like [twoplayergames](https://www.twoplayergames.org/) are still operational.
 
