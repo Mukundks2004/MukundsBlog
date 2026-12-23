@@ -89,9 +89,48 @@ Let's start with something more approachable- hacking the game to show it is 100
 
 ## Save States
 
-Flash games save state in binary `.sol` files. Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, you can't move either without affecting the other.
+Flash games save state in binary `.sol` files, which are read once per time the game is loaded. There is no server, everything is local and unencrypted, so changing game state is as simple as editing the `.sol`. This is how your browser can 'remember' your game state- it stores the `.sol` as a cookie. This is also how those 'hacked' versions of games worked, the ones that gave you infinite cash. They simply had a customised `.sol` ready to go that was fed into the `.swf` on startup.
 
-To be able to read and edit the file, you need a binary (or hex) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor).
+Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, you can't move either without affecting the other.
+
+To be able to read and edit the file, you need a binary (or [hex](https://en.wikipedia.org/wiki/Hexadecimal)) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor). In hex, the file should look like this:
+
+While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Most of the state such as 'is this level unlocked or not' is stored in integers such as `4C` and `02`, remembering that this is in hex. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
+
+Now, figuring out how parts of the `.sol` correspond to parts of the game state is not easy. It requires a bit of trial and error, editing and reloading the game. In my case, I had already had a peek into the game's code.
+
+To edit the high scores for the challenges for example, we can do the following. First find the address for the challenges in the code. I started with the `.sol` itself, which had the word 'challenge'. I guessed this corresponded to a challenge state in the game code. I did a Ctrl-F in the game code for 'challenge' (which I will show you how to do soon), and found this code:
+
+```js
+function checkstars()
+{
+   if(_root.savedata.data.challenge[0][1] <= 37000)
+   {
+      _root.savedata.data.challenge[0][0] = 1;
+   }
+   if(_root.savedata.data.challenge[0][1] <= 30000)
+   {
+      _root.savedata.data.challenge[0][0] = 2;
+   }
+   if(_root.savedata.data.challenge[0][1] <= 23000)
+   {
+      _root.savedata.data.challenge[0][0] = 3;
+   }
+   if(_root.savedata.data.challenge[1][1] <= 34000)
+   {
+      _root.savedata.data.challenge[1][0] = 1;
+   }
+
+...
+```
+
+Which shows that challenge is a 2D array, and how it translates to stars for various challenges. The loop limits give 7 rows (for 7 challenges) and 2 columns (for stars and time).
+
+From playing the game, I know the cutoff for 3 stars for 'Hangun Training' is 23 seconds- doing it in under 20 seconds is borderline impossible, and doing it under 10 is impossible outside of, potentially, glitched [TAS](https://en.wikipedia.org/wiki/Tool-assisted_speedrun).
+
+To encode a score of 10
+
+and we know `.sol` conforms to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard.
 
 
 - explain how state works in browser and local with .sol
