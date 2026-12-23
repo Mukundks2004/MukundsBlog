@@ -5,7 +5,7 @@ date: 2026-12-23 14:00:00 +1100
 categories: [Technical, Hacking]
 tags: [hacking,hack,technical,guns-gun,gun-mayhem,flash,games,gaming,flash-games,edit,code,coding,actionscript,decompile,reverse-engineering]
 image:
-  path: "https://img.mukunds.blog/gun-apocalypse/thumbnail.jpg"
+  path: "https://img.mukunds.blog/gun-apocalypse/thumb_new.png"
 ---
 
 > You can read Part I [here](https://mukunds.blog/posts/hacking-nsmbwii/)
@@ -75,7 +75,7 @@ Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/w
 ![HTML Request](https://img.mukunds.blog/gun-apocalypse/network_tab_html.png)
 *Initial Request for the Site Code*
 
-The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf` (visible in the first 'network tab' screenshot above). You can make this request manually. Just copy the URL and paste it into the browser search bar. This downloads the file. Move this file from `Downloads` into a convenient folder.
+The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf` (visible in the first 'network tab' screenshot above). You can make this request manually. Just copy the URL and paste it into the browser search bar in a new tab. Not all requests are that simple to make, but this one is. Since the browser can't display this type of file once it receives it, it falls back to downloading it. Move this file from `Downloads` into a convenient folder.
 
 You can open the downloaded game in Ruffle by:
 
