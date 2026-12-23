@@ -218,7 +218,7 @@ if(manyplayers)
 }
 ```
 
-I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.as`, for the HUD (this time doing Ctrl-F for 'hud'), and for the 'post game summary' screen.
+I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.as`, for the HUD (this time doing Ctrl-F for `hud`), and for the 'post game summary' screen.
 
 
 ## Presenting: Gun Armageddon
