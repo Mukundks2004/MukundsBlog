@@ -189,7 +189,7 @@ Open the editor and load in the `.swf`. There should be a tree on the left with 
 
 Changing the player cap from 4 to 8 requires changing about 20 files.
 
-After editing these files, recompiling them is as simple as importing the edited scripts into the original `.swf`. This is sufficient for our use case, since we haven't added any new files.
+After editing these files, recompiling them is as simple as importing the edited scripts into the original `.swf`. This is sufficient for our use case, since we won't add any new files.
 
 The command uses the `ffdec.bat` CLI tool:
 
