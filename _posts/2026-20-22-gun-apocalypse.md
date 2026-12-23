@@ -77,21 +77,22 @@ In the 'Custom Game' mode, the largest number of players we can have on the map 
 
 The change we want to make is upping the cap to 8 players.
 
-This requires changing the 'Player Setup' screen:
+This requires, at a minimum, changing the 'Player Setup' screen:
 
 The HUD:
 
+And the post game summary:
 
+This is quite a complex change!
 
+Let's start with something more approachable- hacking the game to show it is 100%ed.
 
+## Save States
 
-## What is the game, what do we want to change
+Flash games save state in binary `.sol` files. Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, you can't move either without affecting the other.
 
-- gun mayhem
-- add mp4
-- want to make it 8 players
+To be able to read and edit the file, you need a binary (or hex) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor).
 
-## Start with something simple: Infinite money
 
 - explain how state works in browser and local with .sol
 - edit the save file
