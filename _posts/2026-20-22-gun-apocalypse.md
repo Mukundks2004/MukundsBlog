@@ -223,6 +223,9 @@ if(manyplayers)
 
 I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.as`, for the HUD (this time doing Ctrl-F for `hud`), and for the 'post game summary' screen.
 
+![Editing the Code](https://img.mukunds.blog/gun-apocalypse/code.png)
+*99% of the Edits are Just Adding Cases for Players 5 - 8*
+
 
 ## Presenting: Gun Armageddon
 
