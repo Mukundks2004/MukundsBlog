@@ -177,16 +177,16 @@ Save the file, and open the game.
 
 ## Decompilation: Something Heavier
 
-To make actual edits to the code, we need to recompile the `.swf` into code, edit the code, and recompile it into a game. We can decompile using the tool [Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler).
+To make actual edits to the code, we need to decompile the `.swf` into code, edit the code, and recompile the code into a game. We can use the tool [Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler).
 
 ![JPEXS Decompiler](https://img.mukunds.blog/gun-apocalypse/jpexs.png)
 *JPEXS Free Flash Decompiler*
 
-Open the editor and load in the `.swf`. There should be a tree on the left with folers such as 'scripts' (for code), 'sprites'/'shapes' (for images), etc. You can Ctrl-F to search for objects inside the GUI, but it might be easier to do it in a proper source code editor. Click `File -> Export all parts`, and pick an empty folder. Then after it has exported, open this folder in VS Code.
+Open the editor and load in the `.swf`. There should be a tree on the left with folders such as 'scripts' (for code), 'sprites'/'shapes' (for images), etc. You can Ctrl-F to search for objects inside the GUI, but it might be easier to do it in a proper source code editor. Navigate to `File -> Export all parts`, go with the default export settings, and then pick an empty folder. This will decompile the `.swf` into its source code and assets. After it has decompiled, open this folder in VS Code.
 
-Changing the player cap from 4 to 8 required changing about 20 files.
+Changing the player cap from 4 to 8 requires changing about 20 files.
 
-After editing these files, recompiling them is as simple as importing the edited scripts into the original. This is sufficient for our use case, since we haven't added any new files.
+After editing these files, recompiling them is as simple as importing the edited scripts into the original `.swf`. This is sufficient for our use case, since we haven't added any new files.
 
 The command uses the `ffdec.bat` CLI tool:
 
