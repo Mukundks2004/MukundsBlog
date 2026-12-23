@@ -12,9 +12,11 @@ In the previous post in this series we gave an introduction to hacking- a bit of
 
 We'll be hacking Gun Mayhem II: More Mayhem!
 
+> Gun Mayhem and Gun Mayhem II are different games but use the same engine and have the same mechanics. This article will focus on Gun Mayhem II- but I'll refer to it as Gun Mayhem, or GM, for brevity.
+
 ## What is Flash?
 
-Gun Mayhem II (GM) is a flash game. Before we can get into the specifics of GM, we need to understand Flash. A flash game is a game built on the Flash platform. This means it was created with a Flash authoring tool, and runs on the Flash runtime. An authoring tool is like an IDE that lets you develop multimedia such as a game or animation, while the runtime is analogous to the [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) or [PVM](https://www.geeksforgeeks.org/python/python-virtual-machine/). Together they provide the entire pipeline and ecosystem to develop and run multimedia.
+Gun Mayhem is a flash game. Before we can get into the specifics of GM, we need to understand Flash. A flash game is a game built on the Flash platform. This means it was created with a Flash authoring tool, and runs on the Flash runtime. An authoring tool is like an IDE that lets you develop multimedia such as a game or animation, while the runtime is analogous to the [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) or [PVM](https://www.geeksforgeeks.org/python/python-virtual-machine/). Together they provide the entire pipeline and ecosystem to develop and run multimedia.
 
 Most browser-based games that you played on Cool Math Games, Newgrounds, Armor Games, Miniclip, and Friv.com, were flash games. These days flash games are no longer produced, but for a long time they ruled the internet- so the process to create flash games is incredibly well-documented. In order:
 
@@ -40,13 +42,40 @@ The best launcher to play flash games today is [BlueMaxima's Flashpoint](https:/
 
 The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
 
-Ruffle can be compiled into [Wasm](https://en.wikipedia.org/wiki/WebAssembly) to run in the browser, and some games can be directly translated into HTML5, which is how some classic flash sites like [twoplayergames](https://www.twoplayergames.org/) are still operational.
+Ruffle can be compiled into [Wasm](https://en.wikipedia.org/wiki/WebAssembly) to run in the browser. This is incredible for flash sites, because it means they can continue offering free browser games without any modification to their servers- the old `.swf` shipping mechanism remains. A minority of games have been directly translated into HTML5. These two methods are how classic flash sites like [twoplayergames](https://www.twoplayergames.org/) are still operational.
 
 We'll be using Ruffle to test our mod.
 
 ## A Quick Introduction to Gun Mayhem
 
-Gun Mayhem is 
+Gun Mayhem is a 2D, campaign-based arena shooter game. The player starts each level alongside one or more 'enemy' bots, on a series of platforms suspended over a void. The goal of each team is to be the last team standing by taking all the enemy's lives while staying alive yourself. To kill an enemy, you simply have to knock them off the platform into the void. The primary mechanism for knocking them back is by hitting them with a bullet. To push an enemy off the platform, you need to hit them many times in succession while they try to recover and hit you in turn. In each level, players have the option to change their current weapon, with different styles of guns (such as snipers, shotguns, assault rifles, and pistols) offering different advantages.
+
+If you want to keep up with this tutorial, which I recommend, you can start by downloading Ruffle from the [link above](https://ruffle.rs/).
+
+You also need a copy of the game of course. I could link it here, but I will do you one better by showing you how to get it yourself. First go to the site that hosts the game:
+
+https://www.twoplayergames.org/game/gun-mayhem-2-more-mayhem
+
+Second, open DevTools (F12) and switch to the network tab. If you cannot see assets being loaded in, it just means you are too slow. Refresh the page.
+
+Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/wiki/HTTP#Request)'. This is the website's code running on your browser on your computer, 'asking', for files it needs to work. The very first request asks for the HTML code for the page itself. If you click this request, named 'x', you can see on the right hand side in the 'headers' tab, the request header: `accept  text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7` meaning that this request should return HTML code.
+
+The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf`. Making this request directly, by typing it into the browser search bar, downloads the file. Move this file into a convenient folder.
+
+You can open the game in Ruffle by:
+
+1. Opening Ruffle
+1. Clicking 'Open File'
+1. Browsing to the `.swf` location and double clicking the file
+1. Clicking 'Start' in Ruffle
+
+The game will now load. It might display a loading screen/splash screen, or some Ads for the producer. These are all built into the game.
+
+Here is a clip of GM gameplay.
+
+In the 
+
+
 
 ## What is the game, what do we want to change
 
