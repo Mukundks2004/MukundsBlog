@@ -96,7 +96,7 @@ Here is a clip of GM gameplay:
 
 {% include embed/video.html src='https://img.mukunds.blog/gun-apocalypse/gameplay.mp4' %}
 
-In the 'Custom Game' mode, the largest number of players we can have on the map simultaneously is 4. When you play with 4 players for the first time, you realise that there truly could not be a better name for the game.
+In the 'Custom Game' mode, the largest number of players we can have on the map simultaneously is 4. When you play with 4 players for the first time, you realise that there truly could not be a better name for the game- it is complete mayhem.
 
 The change we want to make is upping the cap to 8 players.
 
@@ -117,7 +117,7 @@ And the post-game summary:
 
 This is quite a complex change!
 
-Let's start with something more approachable- hacking the game to show it is 100%ed.
+Let's start with something more approachable- hacking the game to show we have completed a challenge, without having actually done it.
 
 ## Save States
 
