@@ -26,6 +26,9 @@ Most browser-based games that you played on Cool Math Games, Newgrounds, Armor G
 1. Compile it into a `.swf`, a binary file that contains all the game assets and code.
 1. Embed the `.swf` in a web page.
 
+![Adobe Flash Professional](https://img.mukunds.blog/gun-apocalypse/flash.jpg)
+*Adobe Flash Professional*
+
 As mentioned, a runtime is required to actually play a flash game. If you wanted to run the `.swf` file locally, you had to install [Adobe Flash Player](https://en.wikipedia.org/wiki/Adobe_Flash_Player). Older browsers would then load the runtime through a plugin interface (such as [NPAPI](https://en.wikipedia.org/wiki/NPAPI) or [ActiveX](https://en.wikipedia.org/wiki/ActiveX)) to run flash games in the browser. Newer browsers like Chrome came packaged with it.
 
 ## The Death of Flash
@@ -39,6 +42,9 @@ But unfortunately this wasn't enough. There were still vulnerabilities that coul
 It has been 7 long years since flash was discontinued, and the internet has since adapted to provide legacy support for flash content.
 
 The best launcher to play flash games today is [BlueMaxima's Flashpoint](https://flashpointarchive.org/). Flashpoint is a local application that bundles many versions of Flash Player with an archive of thousands of flash games. It also includes a local server that intercepts requests to a website for additional content, and serves this content from its own archive. Since Flashpoint doesn't load and run arbitrary `.swf`s served by websites, it is low risk.
+
+~[Flashpoint](https://img.mukunds.blog/gun-apocalypse/flashpoint.jpg)
+*Screenshot of Flashpoint UI*
 
 The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
 
@@ -80,7 +86,12 @@ You can open the game in Ruffle by:
 
 The game will now load. It might display a loading screen/splash screen, or some Ads for the producer. These are all built into the game.
 
-Here is a clip of GM gameplay.
+![Ads](https://img.mukunds.blog/gun-apocalypse/ad_ruffle.png)
+*Armor Games is the Original Publisher of Gun Mayhem*
+
+Here is a clip of GM gameplay:
+
+{% include embed/video.html src='https://img.mukunds.blog/gun-apocalypse/gameplay.mp4' %}
 
 In the 'Custom Game' mode, the largest number of players we can have on the map simultaneously is 4. When you play with 4 players for the first time, you realise that there truly could not be a better name for the game.
 
@@ -116,6 +127,9 @@ Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedO
 
 To be able to read and edit the file, you need a binary (or [hex](https://en.wikipedia.org/wiki/Hexadecimal)) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor). Note that before opening the file, it is important to close the game, as the game can edit the `.sol` while it is running and on closing. In hex, the file should look like this:
 
+![File in Hex](https://img.mukunds.blog/gun-apocalypse/hex.png)
+*File in Hex*
+
 While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Most of the state such as 'is this level unlocked or not' is stored in integers such as `4C` and `02`, remembering that this is in hex. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
 
 Now, figuring out how parts of the `.sol` correspond to parts of the game state is not easy. It requires a bit of trial and error, editing and reloading the game. In my case, I had already had a peek into the game's code.
@@ -149,11 +163,17 @@ Which shows that challenge is a 2D array, and how it translates to stars for var
 
 From playing the game, I know the cutoff for 3 stars for 'Hangun Training' is 23 seconds- doing it in under 20 seconds is borderline impossible, and doing it under 10 is impossible outside of, potentially, glitched [TAS](https://en.wikipedia.org/wiki/Tool-assisted_speedrun). Let's set our score to 10.
 
-To find the location to edit, we start at the word 'challenge' since `.sol` (at the top level) stores data in key-value pairs. The `challenge` array itself starts with `0x08`. Each entry in it starts with the type, which tells us how long it is. For the `challenge`, this is always `0x00` which is an [8 byte number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) according to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard.
+To find the location to edit, we start at the word 'challenge', since `.sol` (at the top level) stores data in key-value pairs. The `challenge` array itself starts with `0x08`, and then `00 00 00 07` to count 7 elements. Each subarray within it similarly starts with `00 00 00 02` to indicate it has 2 elements. Each element starts with the name and the type, which tells us how long it is. For the `challenge`, the type is always `0x00` which is an [8 byte number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) according to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard. We can find that the addresses to modify in our save file are `0x373` and `0x37f`.
 
-To encode the number '10', which is 10000 milliseconds, we start with the sign, which is $0$ for positive, then the binary exponent, which is $1.220703125$, then finally the exponent, $13$. $10000 = 1.220703125 \times 2^{12}$. The exponent is stored with 1023 added, so it is stored as $1036$ (`0x40C`). The $1$ is dropped from the coefficient since it is implicit. The exponent is stored in hex in 3 digits, so multiply it by $16^3$, which is $4096$. This becomes `0.220703125 × 4096 = 904 = 0x388`. The final number is just joining them and padding $0$s. `40 C3 88 00 00 00 00 00`.
+To encode the number '10', which is 10000 milliseconds, we start with the sign, which is $0$ for positive, then the binary exponent, which is $1.220703125$, then finally the exponent, $13$. $10000 = 1.220703125 \times 2^{12}$. The exponent is stored with 1023 added, so it is stored as $1036$ (`0x40C`). The $1$ is dropped from the coefficient since it is implicit. The exponent is stored in hex in 3 digits, so multiply it by $16^3$, which is $4096$. This becomes `0.220703125 × 4096 = 904 = 0x388`. The final number is just joining them and padding $0$s. `40 C3 88 00 00 00 00 00`. You can do something similar to encode `3`, which is how many stars we want for our score of 10.
+
+![Editing the Hex File](https://img.mukunds.blog/gun-apocalypse/editing.png)
+*Editing the Hex File*
 
 Save the file, and open the game.
+
+![Score of Exactly 10](https://img.mukunds.blog/gun-apocalypse/exactly_10.png)
+*Score of Exactly 10*
 
 ## Decompilation: Something Heavier
 
@@ -203,5 +223,5 @@ I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.
 
 ## Presenting: Gun Armageddon
 
-TODO rename to armageddon?
+{% include embed/video.html src='https://img.mukunds.blog/gun-apocalypse/8_player_select.mp4' %}
 
