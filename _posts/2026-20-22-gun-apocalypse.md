@@ -130,11 +130,11 @@ To be able to read and edit the file, you need a binary (or [hex](https://en.wik
 ![File in Hex](https://img.mukunds.blog/gun-apocalypse/hex.png)
 *File in Hex*
 
-While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Most of the state such as 'is this level unlocked or not' is stored in integers such as `4C` and `02`, remembering that this is in hex. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
+While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Boolean state such as 'is this level unlocked or not' is meant to be stored in hex integers such as `4C` and `02`. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
 
 Now, figuring out how parts of the `.sol` correspond to parts of the game state is not easy. It requires a bit of trial and error, editing and reloading the game. In my case, I had already had a peek into the game's code.
 
-To edit the high scores for the challenges for example, we can do the following. First find the address for the challenges in the code. I started with the `.sol` itself, which had the word 'challenge'. I guessed this corresponded to a challenge state in the game code. I did a Ctrl-F in the game code for 'challenge' (which I will show you how to do soon), and found this code:
+To edit the high scores for the challenges (which is state held between game runs), we can do the following. First find where the challenge state is referenced in the code. I started with the `.sol` itself, which had the word 'challenge'. I guessed this corresponded to a challenge state. I did a Ctrl-F in the game code for 'challenge' (which I will show you how to do soon), and found this code:
 
 ```js
 function checkstars()
@@ -159,11 +159,11 @@ function checkstars()
 ...
 ```
 
-Which shows that challenge is a 2D array, and how it translates to stars for various challenges. The loop limits give 7 rows (for 7 challenges) and 2 columns (for stars and time). We can see the array in the `.sol` starts at 
+Which shows that challenge is a 2D array, and how it translates to stars. The loop limits give 7 rows (for 7 challenges) and 2 columns (for stars and time).
 
 From playing the game, I know the cutoff for 3 stars for 'Hangun Training' is 23 seconds- doing it in under 20 seconds is borderline impossible, and doing it under 10 is impossible outside of, potentially, glitched [TAS](https://en.wikipedia.org/wiki/Tool-assisted_speedrun). Let's set our score to 10.
 
-To find the location to edit, we start at the word 'challenge', since `.sol` (at the top level) stores data in key-value pairs. The `challenge` array itself starts with `0x08`, and then `00 00 00 07` to count 7 elements. Each subarray within it similarly starts with `00 00 00 02` to indicate it has 2 elements. Each element starts with the name and the type, which tells us how long it is. For the `challenge`, the type is always `0x00` which is an [8 byte number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) according to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard. We can find that the addresses to modify in our save file are `0x373` and `0x37f`.
+To find the location to edit in the `.sol`, we start at the word 'challenge'- since `.sol` (at the top level) stores data in key-value pairs. The `challenge` array itself starts with `0x08` (according to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard), and then `00 00 00 07` to declare 7 elements within it. Each subarray within it similarly starts with `00 00 00 02` to indicate it has 2 elements. Each element starts with the name and the type, which tells us how long it is. For `challenge`, the type is always `0x00` which is an [8 byte number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format). We can now find that the addresses to modify in our save file are `0x373` and `0x37f`.
 
 To encode the number '10', which is 10000 milliseconds, we start with the sign, which is $0$ for positive, then the binary exponent, which is $1.220703125$, then finally the exponent, $13$. $10000 = 1.220703125 \times 2^{12}$. The exponent is stored with 1023 added, so it is stored as $1036$ (`0x40C`). The $1$ is dropped from the coefficient since it is implicit. The exponent is stored in hex in 3 digits, so multiply it by $16^3$, which is $4096$. This becomes `0.220703125 × 4096 = 904 = 0x388`. The final number is just joining them and padding $0$s. `40 C3 88 00 00 00 00 00`. You can do something similar to encode `3`, which is how many stars we want for our score of 10.
 
