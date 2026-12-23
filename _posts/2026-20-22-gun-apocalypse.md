@@ -8,11 +8,11 @@ image:
   path: "https://img.mukunds.blog/gun-apocalypse/thumbnail.jpg"
 ---
 
-In the previous post in this series we gave an introduction to hacking- a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry I want to walk through what hacking can actually look like, with a more approachable (but still non-trivial) example.
+In the previous post in this series we gave an introduction to hacking, a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry, I want to walk through what hacking can actually look like with a more approachable (but still non-trivial) example.
 
 We'll be hacking Gun Mayhem II: More Mayhem!
 
-> Gun Mayhem and Gun Mayhem II are different games but use the same engine and have the same mechanics. This article will focus on Gun Mayhem II- but I'll refer to it as Gun Mayhem, or GM, for brevity.
+> Gun Mayhem and Gun Mayhem II are different games made by the same guy, that use the same engine and have the same mechanics. This article will focus on Gun Mayhem II- but I'll refer to it as Gun Mayhem, or GM, for brevity.
 
 ## What is Flash?
 
@@ -21,13 +21,13 @@ Gun Mayhem is a flash game. Before we can get into the specifics of GM, we need 
 Most browser-based games that you played on Cool Math Games, Newgrounds, Armor Games, Miniclip, and Friv.com, were flash games. These days flash games are no longer produced, but for a long time they ruled the internet- so the process to create flash games is incredibly well-documented. In order:
 
 1. Draw art and animate it in a Flash authoring tool. Flash multimedia are based on [vector art](https://en.wikipedia.org/wiki/Vector_graphics), so vector drawings and animations are integral to flash games. This is also which is why many games made in Flash look so crisp even today.
-  1. The original Flash tool was called 'Macromedia Flash' and was popular in the late 90s/early 00s. This was then rebranded to [Adobe Flash Professional](https://en.wikipedia.org/wiki/Adobe_Flash) when Adobe acquired Macromedia in 2005, and, finally, was rebranded again to [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate) in 2015. 
+  - The original Flash tool was called 'Macromedia Flash' and was popular in the late 90s/early 00s. This was then rebranded to Adobe Flash Professional when Adobe acquired Macromedia in 2005, and, finally, was rebranded again to [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate) in 2015. 
 1. Attach ActionScript (a basic scripting language) to your art for game logic. This is also done inside the Flash tool.
 1. Compile it into a `.swf`, a binary file that contains all the game assets and code.
 1. Embed the `.swf` in a web page.
 
 ![Adobe Flash Professional](https://img.mukunds.blog/gun-apocalypse/flash.jpg)
-*Adobe Flash Professional*
+*Adobe Flash Professional UI*
 
 As mentioned, a runtime is required to actually play a flash game. If you wanted to run the `.swf` file locally, you had to install [Adobe Flash Player](https://en.wikipedia.org/wiki/Adobe_Flash_Player). Older browsers would then load the runtime through a plugin interface (such as [NPAPI](https://en.wikipedia.org/wiki/NPAPI) or [ActiveX](https://en.wikipedia.org/wiki/ActiveX)) to run flash games in the browser. Newer browsers like Chrome came packaged with it.
 
@@ -35,7 +35,7 @@ As mentioned, a runtime is required to actually play a flash game. If you wanted
 
 The bundling mechanism was not just for convenience, but security. Flash Player was written in C and C++ and had a [long history of memory-safety bugs](https://www.darkreading.com/cyber-risk/7-infamous-moments-in-adobe-flashs-security-history). Given that running flash games is essentially executing arbitrary code provided by the website you are visiting, a malicious website could exploit flash by serving a carefully crafted `.swf` that could escape Flash's sandbox and run native code using your account's privileges. By packaging Flash with the browser, Google could control the version of Flash run by users and could keep it up to date. Chrome also ran Flash inside its own sandbox, limiting the damage an exploit could do.
 
-But unfortunately this wasn't enough. There were still vulnerabilities that could be exploited by chaining bugs. iPhones never supported flash, and Adobe was not invested in maintaining a flash player for mobile browsers. Alongside these issues, [HTML5 video](https://en.wikipedia.org/wiki/HTML_video), [Canvas](https://en.wikipedia.org/wiki/Canvas_element), [WebGL](https://en.wikipedia.org/wiki/WebGL), and faster JavaScript engines filled the various holes that prompted flash's creation in the first place. The final nail in the coffin were the newer browsers deciding that they would no longer support/depend on closed code maintained by a single company. In 2017, Adobe, coordinated with Apple, Google, Microsoft, Mozilla, and Facebook, announced it would end Flash Player at the end of 2020.
+But unfortunately this wasn't enough. There were still vulnerabilities that could be exploited by chaining bugs. iPhones never supported flash, and Adobe was not invested in maintaining a flash player for mobile browsers. Alongside these issues, [HTML5 video](https://en.wikipedia.org/wiki/HTML_video), [Canvas](https://en.wikipedia.org/wiki/Canvas_element), [WebGL](https://en.wikipedia.org/wiki/WebGL), and faster JavaScript engines filled the various holes that prompted flash's creation in the first place. The final nail in the coffin were the newer browsers deciding that they would no longer support/depend on closed code maintained by a single company. In 2017, Adobe coordinated with Apple, Google, Microsoft, Mozilla, and Facebook and announced it would end Flash Player at the end of 2020.
 
 ## Flash Games Today
 
