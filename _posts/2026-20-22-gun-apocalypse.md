@@ -8,6 +8,9 @@ image:
   path: "https://img.mukunds.blog/gun-apocalypse/thumbnail.jpg"
 ---
 
+> You can read Part I [here](https://mukunds.blog/posts/hacking-nsmbwii/)
+{: .prompt-info }
+
 In the previous post in this series we gave an introduction to hacking, a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry, I want to walk through what hacking can actually look like with a more approachable (but still non-trivial) example.
 
 We'll be hacking Gun Mayhem II: More Mayhem!
@@ -54,25 +57,25 @@ We'll be using Ruffle to test our mod.
 
 ## A Quick Introduction to Gun Mayhem
 
-Gun Mayhem is a 2D, campaign-based arena shooter game. The player starts each level alongside one or more 'enemy' bots, on a series of platforms suspended over a void. The goal of each team is to be the last team standing by taking all the enemy's lives while staying alive yourself. To kill an enemy, you simply have to knock them off the platform into the void. The primary mechanism for knocking them back is by hitting them with a bullet. To push an enemy off the platform, you need to hit them many times in succession while they try to recover and hit you in turn. In each level, players have the option to change their current weapon, with different styles of guns (such as snipers, shotguns, assault rifles, and pistols) offering different advantages.
+Gun Mayhem is a 2D, campaign-based arena shooter game. The player starts each level alongside one or more 'enemy' bots, on a series of platforms suspended over a void. The goal of each team is to be the last team standing by taking all the enemy's lives while staying alive yourself. To kill an enemy, you simply have to knock them off the platform into the void. The primary mechanism for knocking them back is hitting them with a bullet. To push an enemy off the platform, you need to hit them many times in succession while they try to recover and hit you in turn. In each level, players have the option to change their current weapon, with different styles of guns (such as snipers, shotguns, assault rifles, and pistols) offering different advantages.
 
 If you want to keep up with this tutorial, which I recommend, you can start by downloading Ruffle from the [link above](https://ruffle.rs/).
 
 You also need a copy of the game of course. I could link it here, but I will do you one better by showing you how to get it yourself. First go to the site that hosts the game:
 
-https://www.twoplayergames.org/game/gun-mayhem-2-more-mayhem
+[https://www.twoplayergames.org/game/gun-mayhem-2-more-mayhem](https://www.twoplayergames.org/game/gun-mayhem-2-more-mayhem)
 
-Second, open DevTools (F12) and switch to the network tab. If you cannot see assets being loaded in, it just means you are too slow. Refresh the page.
+Second, open DevTools (F12) and switch to the network tab. If you cannot see assets being loaded in, you were too slow. Refresh the page to reload them.
 
-Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/wiki/HTTP#Request)'. This is the website's code running on your browser on your computer, 'asking', for files it needs to work. The very first request asks for the HTML code for the page itself. If you click this request, named 'x', you can see on the right hand side in the 'headers' tab, the request header: `accept  text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7` meaning that this request should return HTML code.
+![DevTools](https://img.mukunds.blog/gun-apocalypse/network_tab.png)
+*Network Tab in the Website- with Gun Mayhem `.swf` Selected*
+
+Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/wiki/HTTP#Request)'. This is the website's code running on your browser on your computer, 'asking' the server (which is a computer that the website owns sitting inside their building) for files it needs to work. The very first request asks for the HTML code for the page itself. Click this request, named 'gun-mayhem-2-more-mayhem'. You can see on the right hand side in the 'headers' tab, the request header: `accept  text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7`, meaning that this request should return HTML code. Other requests return [JSON data](https://en.wikipedia.org/wiki/JSON), or files.
 
 ![HTML Request](https://img.mukunds.blog/gun-apocalypse/network_tab_html.png)
 *Initial Request for the Site Code*
 
 The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf`. Making this request directly, by typing it into the browser search bar, downloads the file. Move this file into a convenient folder.
-
-![DevTools](https://img.mukunds.blog/gun-apocalypse/network_tab.png)
-*Network Tab in the Website- with Gun Mayhem `.swf` Selected*
 
 You can open the game in Ruffle by:
 
