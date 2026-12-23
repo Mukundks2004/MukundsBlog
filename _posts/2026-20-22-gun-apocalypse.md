@@ -77,7 +77,7 @@ Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/w
 
 The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf`. You can make this request manually. Just copy the URL and paste it into the browser search bar. This downloads the file. Move this file from `Downloads` into a convenient folder.
 
-You can open the game in Ruffle by:
+You can open the downloaded game in Ruffle by:
 
 1. Opening Ruffle
 1. Clicking 'Open File'
@@ -87,7 +87,7 @@ You can open the game in Ruffle by:
 ![Opening the Game in Ruffle](https://img.mukunds.blog/gun-apocalypse/ruffle_gun_mayhem.png)
 *Opening the Game in Ruffle*
 
-The game will now load. It might display a loading screen/splash screen, or some Ads for the producer. These are all built into the game.
+The game will now load. It might display a loading screen/splash screen, or some ads for the producer. These are all built into the game.
 
 ![Ads](https://img.mukunds.blog/gun-apocalypse/ad_ruffle.png)
 *Armor Games is the Original Publisher of Gun Mayhem*
