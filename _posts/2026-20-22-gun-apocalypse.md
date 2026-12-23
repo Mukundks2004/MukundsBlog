@@ -123,7 +123,7 @@ Let's start with something more approachable- hacking the game to show we have c
 
 Flash games save state in binary `.sol` files, which are read once per time the game is loaded. There is no server, everything is local and unencrypted, so changing game state is as simple as editing the `.sol`. This is how your browser can 'remember' your game state- it stores the `.sol` as a cookie. This is also how those 'hacked' versions of games worked, the ones that gave you infinite cash. They simply had a customised `.sol` ready to go that was fed into the `.swf` on startup.
 
-Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, you can't move either without affecting the other.
+Ruffle defaults the `.sol` to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, and the game uses state, you can't move either without affecting the other.
 
 ![Sol File](https://img.mukunds.blog/gun-apocalypse/sol_file.png)
 *`.sol` File in Explorer*
@@ -133,7 +133,7 @@ To be able to read and edit the file, you need a binary (or [hex](https://en.wik
 ![File in Hex](https://img.mukunds.blog/gun-apocalypse/hex.png)
 *File in Hex*
 
-While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Boolean state such as 'is this level unlocked or not' is meant to be stored in hex integers such as `4C` and `02`. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
+While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Boolean state such as 'is this level unlocked or not' is meant to be stored in hex integers such as `4C` and `02`. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings' such as player name. Most of the time you will be editing the left hand side of the scren.
 
 Now, figuring out how parts of the `.sol` correspond to parts of the game state is not easy. It requires a bit of trial and error, editing and reloading the game. In my case, I had already had a peek into the game's code.
 
