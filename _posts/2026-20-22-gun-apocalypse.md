@@ -8,7 +8,7 @@ image:
   path: "https://img.mukunds.blog/gun-apocalypse/thumbnail.jpg"
 ---
 
-In the previous post in this series we gave an introduction to hacking- a bit of the philosophy behind it, and two large examples of hacking communities and what they've accomplished. In this entry I want to walk through what hacking can actually look like, with a more approachable (but still non-trivial) example.
+In the previous post in this series we gave an introduction to hacking- a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry I want to walk through what hacking can actually look like, with a more approachable (but still non-trivial) example.
 
 We'll be hacking Gun Mayhem II: More Mayhem!
 
