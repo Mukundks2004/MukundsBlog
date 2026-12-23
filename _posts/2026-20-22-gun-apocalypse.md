@@ -5,7 +5,7 @@ date: 2026-12-23 14:00:00 +1100
 categories: [Technical, Hacking]
 tags: [hacking,hack,technical,guns-gun,gun-mayhem,flash,games,gaming,flash-games,edit,code,coding,actionscript,decompile,reverse-engineering]
 image:
-  path: "https://img.mukunds.blog/gun-apocalypse/maxresdefault.jpg"
+  path: "https://img.mukunds.blog/gun-apocalypse/thumbnail.jpg"
 ---
 
 In the previous post in this series we gave an introduction to hacking- a bit of the philosophy behind it, and two large examples of hacking communities and what they've accomplished. In this entry I want to walk through what hacking can actually look like, with a more approachable (but still non-trivial) example.
@@ -60,7 +60,13 @@ Second, open DevTools (F12) and switch to the network tab. If you cannot see ass
 
 Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/wiki/HTTP#Request)'. This is the website's code running on your browser on your computer, 'asking', for files it needs to work. The very first request asks for the HTML code for the page itself. If you click this request, named 'x', you can see on the right hand side in the 'headers' tab, the request header: `accept  text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7` meaning that this request should return HTML code.
 
+![HTML Request](https://img.mukunds.blog/gun-apocalypse/network_tab_html.png)
+*Initial Request for the Site Code*
+
 The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf`. Making this request directly, by typing it into the browser search bar, downloads the file. Move this file into a convenient folder.
+
+![DevTools](https://img.mukunds.blog/gun-apocalypse/network_tab.png)
+*Network Tab in the Website- with Gun Mayhem `.swf` Selected*
 
 You can open the game in Ruffle by:
 
@@ -68,6 +74,9 @@ You can open the game in Ruffle by:
 1. Clicking 'Open File'
 1. Browsing to the `.swf` location and double clicking the file
 1. Clicking 'Start' in Ruffle
+
+![Opening the Game in Ruffle](https://img.mukunds.blog/gun-apocalypse/ruffle_gun_mayhem.png)
+*Opening the Game in Ruffle*
 
 The game will now load. It might display a loading screen/splash screen, or some Ads for the producer. These are all built into the game.
 
@@ -79,9 +88,18 @@ The change we want to make is upping the cap to 8 players.
 
 This requires, at a minimum, changing the 'Player Setup' screen:
 
+![Player Setup Screen](https://img.mukunds.blog/gun-apocalypse/player_select.png)
+*Player Setup Screen*
+
 The HUD:
 
-And the post game summary:
+![HUD](https://img.mukunds.blog/gun-apocalypse/hud.png)
+*The HUD Needs to be Modified*
+
+And the post-game summary:
+
+![Summary](https://img.mukunds.blog/gun-apocalypse/summary.png)
+*Post-Game Summary Page*
 
 This is quite a complex change!
 
@@ -93,7 +111,10 @@ Flash games save state in binary `.sol` files, which are read once per time the 
 
 Ruffle defaults it to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, you can't move either without affecting the other.
 
-To be able to read and edit the file, you need a binary (or [hex](https://en.wikipedia.org/wiki/Hexadecimal)) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor). In hex, the file should look like this:
+![Sol File](https://img.mukunds.blog/gun-apocalypse/sol_file.png)
+*`.sol` File in Explorer*
+
+To be able to read and edit the file, you need a binary (or [hex](https://en.wikipedia.org/wiki/Hexadecimal)) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor). Note that before opening the file, it is important to close the game, as the game can edit the `.sol` while it is running and on closing. In hex, the file should look like this:
 
 While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Most of the state such as 'is this level unlocked or not' is stored in integers such as `4C` and `02`, remembering that this is in hex. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings'- such as player name. Most of the time you will be editing the left hand side of the scren.
 
@@ -124,25 +145,63 @@ function checkstars()
 ...
 ```
 
-Which shows that challenge is a 2D array, and how it translates to stars for various challenges. The loop limits give 7 rows (for 7 challenges) and 2 columns (for stars and time).
+Which shows that challenge is a 2D array, and how it translates to stars for various challenges. The loop limits give 7 rows (for 7 challenges) and 2 columns (for stars and time). We can see the array in the `.sol` starts at 
 
-From playing the game, I know the cutoff for 3 stars for 'Hangun Training' is 23 seconds- doing it in under 20 seconds is borderline impossible, and doing it under 10 is impossible outside of, potentially, glitched [TAS](https://en.wikipedia.org/wiki/Tool-assisted_speedrun).
+From playing the game, I know the cutoff for 3 stars for 'Hangun Training' is 23 seconds- doing it in under 20 seconds is borderline impossible, and doing it under 10 is impossible outside of, potentially, glitched [TAS](https://en.wikipedia.org/wiki/Tool-assisted_speedrun). Let's set our score to 10.
 
-To encode a score of 10
+To find the location to edit, we start at the word 'challenge' since `.sol` (at the top level) stores data in key-value pairs. The `challenge` array itself starts with `0x08`. Each entry in it starts with the type, which tells us how long it is. For the `challenge`, this is always `0x00` which is an [8 byte number](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) according to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard.
 
-and we know `.sol` conforms to Adobe's [AMF](https://en.wikipedia.org/wiki/Action_Message_Format) standard.
+To encode the number '10', which is 10000 milliseconds, we start with the sign, which is $0$ for positive, then the binary exponent, which is $1.220703125$, then finally the exponent, $13$. $10000 = 1.220703125 \times 2^{12}$. The exponent is stored with 1023 added, so it is stored as $1036$ (`0x40C`). The $1$ is dropped from the coefficient since it is implicit. The exponent is stored in hex in 3 digits, so multiply it by $16^3$, which is $4096$. This becomes `0.220703125 × 4096 = 904 = 0x388`. The final number is just joining them and padding $0$s. `40 C3 88 00 00 00 00 00`.
+
+Save the file, and open the game.
+
+## Decompilation: Something Heavier
+
+To make actual edits to the code, we need to recompile the `.swf` into code, edit the code, and recompile it into a game. We can decompile using the tool [Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler).
+
+![JPEXS Decompiler](https://img.mukunds.blog/gun-apocalypse/jpexs.png)
+*JPEXS Free Flash Decompiler*
+
+Open the editor and load in the `.swf`. There should be a tree on the left with folers such as 'scripts' (for code), 'sprites'/'shapes' (for images), etc. You can Ctrl-F to search for objects inside the GUI, but it might be easier to do it in a proper source code editor. Click `File -> Export all parts`, and pick an empty folder. Then after it has exported, open this folder in VS Code.
+
+Changing the player cap from 4 to 8 required changing about 20 files.
+
+After editing these files, recompiling them is as simple as importing the edited scripts into the original. This is sufficient for our use case, since we haven't added any new files.
+
+The command uses the `ffdec.bat` CLI tool:
+
+`.\ffdec.bat -importScript "swf path" "new swf path" "path to modified script"`
+
+The third argument should be a folder containing `.as` files in subfolders. Each of these is imported into the original `.swf`, which is combined to make the modded one.
+
+To make the change, Ctrl-F for everywhere in the codebase that has text such as `case1`, `case2`, `case3`, `case4`. I did this search with some nifty regex. Modify these to have cases for players 5 - 8. The logic is identical.
+
+To change the GUIs to make space for the extra players is a bit more difficult.
+
+For the file `scripts\scripts\DefineSprite_729\frame_1\DoAction.as` which contained the player select screen logic, I added this code at line `28` to make space for more players. I found this file by Ctrl-F for the text 'Clear Slot' and traced it from there.
+
+```js
+manyplayers = false;
+rown = 4;
+while(rown < 8)
+{
+   if(_root.pgsdata[rown][1] != -1 && _root.pgsdata[rown] != undefined)
+   {
+      manyplayers = true;
+   }
+   rown++;
+}
+if(manyplayers)
+{
+   _xscale = 52;
+   _x = 226 + number * 75;
+}
+```
+
+I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.as`, for the HUD (this time doing Ctrl-F for 'hud'), and for the 'post game summary' screen.
 
 
-- explain how state works in browser and local with .sol
-- edit the save file
-
-## Decomp: something heavier
-
-flash has a manifest xml. We can decompile using the tool jpexs or similar
-editing the code
-recompiling
-
-## Final clip
+## Presenting: Gun Armageddon
 
 TODO rename to armageddon?
 
