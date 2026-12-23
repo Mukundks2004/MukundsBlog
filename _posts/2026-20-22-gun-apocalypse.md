@@ -191,11 +191,11 @@ Changing the player cap from 4 to 8 requires changing about 20 files.
 
 After editing these files, recompiling them is as simple as importing the edited scripts into the original `.swf`. This is sufficient for our use case, since we won't add any new files.
 
-The command uses the `ffdec.bat` CLI tool:
+The import command uses the `ffdec.bat` CLI tool:
 
 `.\ffdec.bat -importScript "swf path" "new swf path" "path to modified script"`
 
-The third argument should be a folder containing `.as` files in subfolders. Each of these is imported into the original `.swf`, which is combined to make the modded one.
+The third argument should be a folder containing `.as` files in subfolders. Each of these files is imported into the original `.swf`, which is combined to make the modded one.
 
 To make the change, Ctrl-F for everywhere in the codebase that has text such as `case1`, `case2`, `case3`, `case4`. I did this search with some nifty regex. Modify these to have cases for players 5 - 8. The logic is identical.
 
