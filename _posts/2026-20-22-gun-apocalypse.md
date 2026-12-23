@@ -43,7 +43,7 @@ It has been 7 long years since flash was discontinued, and the internet has sinc
 
 The best launcher to play flash games today is [BlueMaxima's Flashpoint](https://flashpointarchive.org/). Flashpoint is a local application that bundles many versions of Flash Player with an archive of thousands of flash games. It also includes a local server that intercepts requests to a website for additional content, and serves this content from its own archive. Since Flashpoint doesn't load and run arbitrary `.swf`s served by websites, it is low risk.
 
-~[Flashpoint](https://img.mukunds.blog/gun-apocalypse/flashpoint.jpg)
+![Flashpoint](https://img.mukunds.blog/gun-apocalypse/flashpoint.jpg)
 *Screenshot of Flashpoint UI*
 
 The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
