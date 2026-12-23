@@ -1,7 +1,8 @@
 #  The contact options.
 
-- type: github
+- type: github-repo
   icon: "fab fa-github"
+  url: "https://github.com/Mukundks2004/MukundsBlog"
 
 # - type: twitter
 #   icon: "fa-brands fa-x-twitter"

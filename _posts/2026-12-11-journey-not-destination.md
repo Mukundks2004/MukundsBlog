@@ -5,7 +5,7 @@ date: 2026-12-11 00:00:00 +1100
 categories: [Reflective]
 tags: [reflective,journey,destination,experience,rover,running,adelaide,cars,robotics,rswift,soccer,philosophy,life,uni,university]
 image:
-  path: "https://img.mukunds.blog/journey-not-destination/compass.jpeg"
+  path: "https://img.mukunds.blog/journey-not-destination/vintage_compass.webp"
 ---
 
 We've all heard the cliché. I want to share some instances where I experienced it firsthand, and how it was so different living the proverb compared to hearing it.
