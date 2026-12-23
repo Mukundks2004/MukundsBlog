@@ -73,7 +73,15 @@ The game will now load. It might display a loading screen/splash screen, or some
 
 Here is a clip of GM gameplay.
 
-In the 
+In the 'Custom Game' mode, the largest number of players we can have on the map simultaneously is 4. When you play with 4 players for the first time, you realise that there truly could not be a better name for the game.
+
+The change we want to make is upping the cap to 8 players.
+
+This requires changing the 'Player Setup' screen:
+
+The HUD:
+
+
 
 
 
