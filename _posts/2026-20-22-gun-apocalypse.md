@@ -195,9 +195,9 @@ The import command uses the `ffdec.bat` CLI tool:
 
 `.\ffdec.bat -importScript "swf path" "new swf path" "path to modified script"`
 
-The third argument should be a folder containing `.as` files in subfolders. Each of these files is imported into the original `.swf`, which is combined to make the modded one.
+The third argument should be a folder containing `.as` files in subfolders. Each of these files is imported into the original `.swf` to make the modded one (the original is untouched).
 
-To make the change, Ctrl-F for everywhere in the codebase that has text such as `case1`, `case2`, `case3`, `case4`. I did this search with some nifty regex. Modify these to have cases for players 5 - 8. The logic is identical.
+To actually make the code change, Ctrl-F for everywhere in the codebase that has text such as `case1`, `case2`, `case3`, `case4`, or `player1`, `player2`, `player3`, `player4`. If it has 1 to 4 repeated, this is a strong indicator that we need 4 more for 4 new players. I queries the codebase for this with some nifty regex. Modify these to have cases for players 5 - 8. The logic is identical.
 
 To change the GUIs to make space for the extra players is a bit more difficult.
 
