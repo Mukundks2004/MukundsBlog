@@ -21,6 +21,24 @@
       },
       "problemMatcher": [],
       "detail": "Build the Jekyll site for production."
+    },
+    {
+      "label": "Create Post",
+      "type": "process",
+      "command": "bash",
+      "windows": {
+        "command": "C:\\Program Files\\Git\\bin\\bash.exe"
+      },
+      "args": ["tools/create_post.sh", "${input:postTitle}"],
+      "problemMatcher": [],
+      "detail": "Creates a new post in _posts from the draft template."
+    }
+  ],
+  "inputs": [
+    {
+      "id": "postTitle",
+      "type": "promptString",
+      "description": "Post title, e.g. My Blog Post"
     }
   ]
 }
