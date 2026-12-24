@@ -1,5 +1,5 @@
 ---
-title: "Hacking I: A Short History of NSMBWii Hacking"
+title: "Hacking Part I: A Short History of NSMBWii Hacking"
 date: 2026-12-21 15:00:00 +1100
 
 categories: [Technical, Hacking]
