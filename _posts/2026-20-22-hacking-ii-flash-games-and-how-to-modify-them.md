@@ -1,5 +1,5 @@
 ---
-title: "Hacking II: Flash Games and How to Modify Them"
+title: "Hacking Part II: Flash Games and How to Modify Them"
 date: 2026-12-23 14:00:00 +1100
 
 categories: [Technical, Hacking]
