@@ -52,6 +52,12 @@ To continue your work, instead of recloning just open VS Code, select `File` -> 
 1. `Ctrl + Shift + P` and select `Tasks: Run Task`
 1. Select `Build Jekyll Site`. This is the equivalent of a production build (what gets deployed) and includes a `htmlproofer` check.
 
+#### To Create a Post
+
+1. `Ctrl + Shift + P` and select `Tasks: Run Task`
+1. Select `Create Post`
+1. Enter a title, e.g. `My Blog Post`. This creates `./_posts/YYYY-MM-DD-my-blog-post.md` from the sample file, with the title and the current date filled in.
+
 ### Native Development
 
 You don't need Dev Containers to run this blog. This method is recommended if you do not have docker installed, or if you are not a developer. You don't need VS Code or any IDE either.
@@ -94,6 +100,10 @@ code . # Optional, to open the repo in VS Code
 #### To Build the Site
 
 - `./tools/test.sh`
+
+#### To Create a Post
+
+- `./tools/create_post.sh "My Blog Post"`
 
 ## Contributing
 
