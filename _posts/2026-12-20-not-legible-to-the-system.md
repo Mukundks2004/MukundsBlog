@@ -3,7 +3,7 @@ title: Not Legible to the System
 date: 2026-12-20 21:00:00 +1100
 
 categories: [University]
-tags: [vent,university,maths,normativity,admin,angry,normativity]
+tags: [vent,university,maths,normativity,admin,angry]
 image:
   path: "https://img.mukunds.blog/not-legible-to-the-system/money.avif"
 ---
