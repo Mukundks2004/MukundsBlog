@@ -22,7 +22,9 @@ if [[ ! -f $template ]]; then
 fi
 
 now="$(date '+%Y-%m-%d %H:%M:%S %z')"
-post="$root/_posts/${now%% *}-$slug.md"
+today="${now%% *}"
+dir="$root/_posts/${today:0:4}/${today:5:2}"
+post="$dir/$today-$slug.md"
 
 if [[ -e $post ]]; then
   echo "Post already exists: $post" >&2
@@ -30,6 +32,8 @@ if [[ -e $post ]]; then
 fi
 
 escaped="$(printf '%s' "$title" | sed 's/\\/\\\\/g; s/"/\\"/g')"
+
+mkdir -p "$dir"
 
 TITLE_LINE="title: \"$escaped\"" DATE_LINE="date: $now" awk '
   !t && /^title:/ { print ENVIRON["TITLE_LINE"]; t = 1; next }
