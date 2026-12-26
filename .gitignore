@@ -25,5 +25,5 @@ package-lock.json
 _sass/vendors
 assets/js/dist
 
-# R2 credentials for tools/upload_image.sh
+# R2 credentials for tools/upload_asset.sh
 .r2.env
