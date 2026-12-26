@@ -150,15 +150,15 @@ Images, videos, etc. for a post go in the `blog-images` bucket under `posts/YYYY
 
 The first time you try to upload a file, you need to do the following setup:
 
-1. In the Cloudflare dashboard, go to `R2 Object Storage` -> `Manage API Tokens` and create an API token.
-1. Give it `Object Read & Write` permission, for only the `blog-images` bucket.
-1. Run this command:
+1. In the Cloudflare dashboard, go to `R2 Object Storage` -> `Manage API Tokens` -> `Create User API token`.
+1. For permission, select `Object Read & Write`. Select `Apply to specific buckets only` and select only the `blog-images` bucket.
+1. Leave the Cloudflare tab open. Run this command:
 
    ```sh
    cp .r2.env.example .r2.env
    ```
 
-1. Fill in `.r2.env` with your account ID, and the access key ID and secret access key from the token.
+1. Fill in `.r2.env` with your account ID, and the access key ID and secret access key from Cloudflare. Click `Finish`.
 
 `.r2.env` is gitignored. **Never commit it**, and never put real keys in `.r2.env.example`.
 
