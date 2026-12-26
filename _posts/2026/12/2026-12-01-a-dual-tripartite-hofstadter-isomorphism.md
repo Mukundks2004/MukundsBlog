@@ -1,5 +1,5 @@
 ---
-title: A Dual-Tripartite Hoftsadter Isomorphism
+title: A Dual-Tripartite Hofstadter Isomorphism
 date: 2026-12-01 00:00:00 +1100
 
 categories: [Reflective]
