@@ -32,6 +32,17 @@
       "args": ["tools/create_post.sh", "${input:postTitle}"],
       "problemMatcher": [],
       "detail": "Creates a new post in _posts from the draft template."
+    },
+    {
+      "label": "Upload Asset",
+      "type": "process",
+      "command": "bash",
+      "windows": {
+        "command": "C:\\Program Files\\Git\\bin\\bash.exe"
+      },
+      "args": ["tools/upload_asset.sh", "${input:postSlug}", "${input:filePath}"],
+      "problemMatcher": [],
+      "detail": "Uploads a file to R2 for a post."
     }
   ],
   "inputs": [
@@ -39,6 +50,16 @@
       "id": "postTitle",
       "type": "promptString",
       "description": "Post title, e.g. My Blog Post"
+    },
+    {
+      "id": "postSlug",
+      "type": "promptString",
+      "description": "Post filename without the date and .md, e.g. my-blog-post"
+    },
+    {
+      "id": "filePath",
+      "type": "promptString",
+      "description": "Full path to the file"
     }
   ]
 }

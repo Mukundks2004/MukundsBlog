@@ -1,23 +1,27 @@
 #!/usr/bin/env bash
 # Upload files for a post to R2, under posts/{YYYY}/{MM}/{slug}/
 
+# Don't fail silently
 set -eu
 
 bucket="blog-images"
 base_url="https://img.mukunds.blog"
 usage='Usage: bash tools/upload_asset.sh [--force] <post-slug> <file>...'
 
+# Set 'force' variable if flag is set
 force=0
 if [[ ${1:-} == "--force" ]]; then
   force=1
   shift
 fi
 
+# Fail if usage is incorrect
 if (($# < 2)); then
   echo "$usage" >&2
   exit 1
 fi
 
+# Extract slug variable, root of dir, and env file path
 slug="$1"
 shift
 root="$(cd "$(dirname "$0")/.." && pwd)"
@@ -28,9 +32,10 @@ if [[ ! -f $env_file ]]; then
   exit 1
 fi
 
-# Stripping carriage returns lets the file be edited with Windows line endings.
+# This line strips the carriage return, so the credential in windows is only the visible text
 source <(tr -d '\r' <"$env_file")
 
+# Ensure all vars are set
 for var in R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY; do
   if [[ -z ${!var:-} ]]; then
     echo "$var is not set in $env_file" >&2
@@ -40,14 +45,15 @@ done
 
 endpoint="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
 
-# The post's filename gives the year and month.
 matches="$(find "$root/_posts" -type f -name "????-??-??-$slug.md")"
 
+# Error if slug not found
 if [[ -z $matches ]]; then
   echo "No post found with slug: $slug" >&2
   exit 1
 fi
 
+# Error if slug finds multiple posts
 if (($(printf '%s\n' "$matches" | wc -l) > 1)); then
   echo "More than one post has the slug $slug:" >&2
   echo "$matches" >&2
@@ -57,7 +63,17 @@ fi
 name="${matches##*/}"
 prefix="posts/${name:0:4}/${name:5:2}/$slug"
 
-# Check every file before uploading any of them.
+# Windows' "Copy as path" wraps paths in quotes, so remove these if they exist
+files=()
+for file in "$@"; do
+  if [[ $file == \"*\" || $file == \'*\' ]]; then
+    file="${file:1:${#file}-2}"
+  fi
+  files+=("$file")
+done
+set -- "${files[@]}"
+
+# Make sure files exist and error otherwise
 for file in "$@"; do
   if [[ ! -f $file ]]; then
     echo "File not found: $file" >&2
@@ -66,12 +82,12 @@ for file in "$@"; do
 done
 
 for file in "$@"; do
-  # Spaces and other awkward characters would need escaping in the URL.
+  # Figures out what to name file (e.g. it gets rid of brackets)
   target="$(basename "$file" | sed 's/[^A-Za-z0-9._-]\{1,\}/-/g')"
   key="$prefix/$target"
   url="$base_url/$key"
 
-  # The type tells browsers whether to show, play or download the file.
+  # Bucket records each type, so it tells a browser to display them, play them, etc. when served
   case "$(printf '%s' "${target##*.}" | tr '[:upper:]' '[:lower:]')" in
     jpg | jpeg) type="image/jpeg" ;;
     png) type="image/png" ;;
@@ -91,13 +107,14 @@ for file in "$@"; do
     *) type="application/octet-stream" ;;
   esac
 
-  # The query string stops Cloudflare caching a "Not Found" for the real URL.
+  # If this file is already in the bucket then skip it
   status="$(curl -s -o /dev/null -I -w '%{http_code}' "$url?check=$RANDOM$RANDOM" || true)"
   if ((!force)) && [[ $status == 200 ]]; then
     echo "Already uploaded, skipping (use --force to replace): $url" >&2
     continue
   fi
 
+  # This does the upload
   # The keys are passed on stdin so they don't show up in the process list.
   printf 'user = "%s:%s"\n' "$R2_ACCESS_KEY_ID" "$R2_SECRET_ACCESS_KEY" |
     curl --config - --silent --show-error --fail-with-body \
