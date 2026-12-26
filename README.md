@@ -162,12 +162,20 @@ The first time you try to upload a file, you need to do the following setup:
 
 `.r2.env` is gitignored. **Never commit it**, and never put real keys in `.r2.env.example`.
 
+![Creating Token](https://img.mukunds.blog/readme/create-api-token.png)
+
 #### Upload
 
 Create the post first, then upload one or more files to it:
 
 ```sh
-bash tools/upload_asset.sh {my-blog-post} path/to/image.jpg path/to/diagram.png
+bash tools/upload_asset.sh {my-blog-post} {path-to-image} {path-to-other-image}
+```
+
+Or in powershell
+
+```powershell
+& "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh {my-blog-post} "$HOME\Downloads\demo.mp4"
 ```
 
 The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded file. Usage is as follows:
