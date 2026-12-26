@@ -74,7 +74,7 @@ My favorite activity was dragon boat racing by the lake. We all forgot which tea
 But really, there wasn't a single thing I didn't enjoy. I did the folk dancing class, the walk to your city and through the mosque and church, your amazing lights festival, your multiple fancy dinners, contemporary dance workshop, language class, DOTTO train ride through the streets. I adored all of it and I loved the variety of having some physical activities, some cultural, and some purely fun. Everyone's willingness to be there (even though everything was optional), and be friendly, and talk to me even if they had already made other friends was really cool. I think your ethos of being open to new things is very much felt and once people are thinking that way, connecting with them comes naturally. My class had 20 or so students and by the time I had to leave I'd hung out at least once with all of them.
 
 ![DOTTO train](https://img.mukunds.blog/open-letter-to-pecs-summer-school/image.jpg)
-*DOTTO train driving past the church-mosque-church*
+*DOTTO train in the city*
 
 ## Organization and Logistics
 
