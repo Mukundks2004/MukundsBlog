@@ -5,7 +5,7 @@ date: 2026-12-26 12:26:05 +1100
 categories: [Misc]
 tags: [misc]
 image:
-  path: "https://img.mukunds.blog/common/placeholder.jpg"
+  path: "https://img.mukunds.blog/sometimes-inconveniencing-people-is-ok/street.jpg"
 ---
 
 Yesterday at about 9pm I put my gifts in a bag and said bye to the others at the Christmas party. I was the first to leave which is unusual. On my way out, a friend who had been mostly keeping to himself called out to me and asked if we could talk in private. I was super apprehensive but of course I heard him out.
