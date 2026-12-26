@@ -6,6 +6,7 @@ categories: [Technical]
 tags: [csharp,programming,maths,set-theory,variance,generics,technical]
 image:
     path: https://img.mukunds.blog/variance-for-people-in-a-hurry/coloration-patterning-phenotypes.jpg
+math: true
 ---
 
 In 2024 I wrote [my first post on this blog](https://mukunds.blog/posts/what-is-the-co-in-covariant/), on variance. I think there is much that can be improved and the whole thing can be shortened, so here it is.

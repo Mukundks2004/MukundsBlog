@@ -6,6 +6,7 @@ categories: [Technical]
 tags: [technical,programming,maths,generics,variance,category-theory]
 image:
     path: https://img.mukunds.blog/what-is-the-co-in-covariant/programming-background.avif
+math: true
 ---
 
 Yesterday, a coworker and I were having a conversation about a strange C# syntactic feature- something he saw in the codebase that he didn't understand. The discussion went as follows:

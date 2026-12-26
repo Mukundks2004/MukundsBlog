@@ -6,6 +6,7 @@ categories: [Technical]
 tags: [maths,hott,computer-science,programming,dsa,dijkstra,time-complexity,optimization]
 image:
     path: https://img.mukunds.blog/a-hypothetical-new-mathematical-field/jwXisYO.jpeg
+math: true
 ---
 
 For the longest time have wanted to invent my own math. The way this typically goes is someone works their way to the edge of human knowledge through the years of research and study, and finally pushes that boundary back slightly by earning a PhD. In a small fraction of these cases, the existing tools are insufficient to establish the thesis in a meaningful way. And so new tools must be created.
