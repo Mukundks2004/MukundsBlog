@@ -6,6 +6,7 @@ categories: [Technical, Type Theory]
 tags: [lean,programming,maths,computer-science,technical,type-theory,leftpad,verification,formal-verification,formal-methods,proof]
 image:
     path: https://img.mukunds.blog/verifying-formal-specifications/how-to-become-an-engineer-main-image-1220x732.jpg
+math: true
 ---
 
 > All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/leftpad)

@@ -6,6 +6,7 @@ categories: [Reflective]
 tags: [isomorphism,geb,godel-escher-bach,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis]
 image:
     path: "https://img.mukunds.blog/tripartite-hofstadter-isomorphism/wobbly.jpg"
+math: true
 ---
 
 

@@ -6,6 +6,7 @@ categories: [Technical, Type Theory]
 tags: [lean,maths,computer-science,technical,type-theory,set-theory,peano,programming]
 image:
     path: https://img.mukunds.blog/proving-natural-addition-commutes-from-first-principles/eN0OTLQ.jpeg
+math: true
 ---
 
 > All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/arithmetic-first-principles)

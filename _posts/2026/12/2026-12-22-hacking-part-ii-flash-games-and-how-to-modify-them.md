@@ -6,6 +6,7 @@ categories: [Technical, Hacking]
 tags: [hacking,hack,technical,guns-gun,gun-mayhem,flash,games,gaming,flash-games,edit,code,coding,actionscript,decompile,reverse-engineering]
 image:
   path: "https://img.mukunds.blog/gun-apocalypse/thumb_new.png"
+math: true
 ---
 
 > You can read Part I [here](https://mukunds.blog/posts/hacking-part-i-a-short-history-of-nsmbwii-hacking/)
