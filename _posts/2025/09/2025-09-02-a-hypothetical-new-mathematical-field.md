@@ -5,7 +5,7 @@ date: 2025-09-02 17:00:00 +1000
 categories: [Technical]
 tags: [maths,hott,computer-science,programming,dsa,dijkstra,time-complexity,optimization]
 image:
-    path: https://img.mukunds.blog/a-hypothetical-new-mathematical-field/jwXisYO.jpeg
+    path: https://img.mukunds.blog/posts/2025/09/a-hypothetical-new-mathematical-field/jwXisYO.jpeg
 math: true
 ---
 
@@ -37,7 +37,7 @@ $$C([0, 1])$$, which is the set of all continuous functions on the interval $$[0
 
 What’s to stop us from taking a similar approach with algorithms, such as Dijkstra’s?
 
-![optimization](https://img.mukunds.blog/a-hypothetical-new-mathematical-field/soap.jpg)
+![optimization](https://img.mukunds.blog/posts/2025/09/a-hypothetical-new-mathematical-field/soap.jpg)
 *The calculus of variations can be used to show the shape soap bubbles will take*
 
 ## My Proposition- Algorithmic Type Theory

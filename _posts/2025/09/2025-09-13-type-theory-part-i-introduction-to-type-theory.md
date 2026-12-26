@@ -5,7 +5,7 @@ date: 2025-09-13 01:00:00 +1000
 categories: [Technical, Type Theory]
 tags: [maths,computer-science,technical,type-theory,category-theory,haskell,idris,programming,godel-escher-bach,philosophy,philosophy-of-meaning,tcs,dependent-typing,set-theory]
 image:
-    path: https://img.mukunds.blog/introduction-to-type-theory/Gk8qBk4.png
+    path: https://img.mukunds.blog/posts/2025/09/type-theory-part-i-introduction-to-type-theory/Gk8qBk4.png
 math: true
 ---
 

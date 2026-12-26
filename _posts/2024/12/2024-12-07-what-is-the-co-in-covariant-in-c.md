@@ -5,7 +5,7 @@ date: 2024-12-07 2:35:00 +1100
 categories: [Technical]
 tags: [technical,programming,maths,generics,variance,category-theory]
 image:
-    path: https://img.mukunds.blog/what-is-the-co-in-covariant/programming-background.avif
+    path: https://img.mukunds.blog/posts/2024/12/what-is-the-co-in-covariant-in-c/programming-background.avif
 math: true
 ---
 
@@ -103,7 +103,7 @@ Action<Dog> dogAction = animalAction;
 
 We've... reversed the order of morphisms? Reversed the inheritance chain?? Oh god, what have we done!? Jeff Goldblum was right all along!
 
-![Just because you can does not mean you should](https://img.mukunds.blog/what-is-the-co-in-covariant/Lq3tybA.png)
+![Just because you can does not mean you should](https://img.mukunds.blog/posts/2024/12/what-is-the-co-in-covariant-in-c/Lq3tybA.png)
 
 ## Calm Down!
 
