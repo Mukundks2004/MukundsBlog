@@ -5,7 +5,7 @@ date: 2026-12-01 00:00:00 +1100
 categories: [Reflective]
 tags: [isomorphism,geb,godel-escher-bach,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis,reflective]
 image:
-    path: "https://img.mukunds.blog/tripartite-hofstadter-isomorphism/wobbly.jpg"
+    path: "https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/wobbly.jpg"
 math: true
 ---
 
@@ -22,7 +22,7 @@ The story begins in the car when you turn the radio on and change the station to
 
 <br />
 <audio controls preload="metadata">
-  <source src="https://img.mukunds.blog/tripartite-hofstadter-isomorphism/new_romantics_cut.mp3" type="audio/mpeg" />
+  <source src="https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/new_romantics_cut.mp3" type="audio/mpeg" />
   Your browser does not support the audio element.
 </audio>
 <br />
@@ -31,7 +31,7 @@ You empathise with Taylor because of an air about the line. It starts with a big
 
 It took me a few listens and a bit of focus to identify 'gradual descent' as the source of emotion. And full disclosure, I had to use a tool to do it: music notation. Even after my 22 years listening to music, it blows my mind that there is a concrete way to translate between a feeling, in this case a 'descent', and a symbolic representation. The notation reads **D D D B B A A G G F# E**.
 
-![Staff Notation](https://img.mukunds.blog/tripartite-hofstadter-isomorphism/sheet.png)
+![Staff Notation](https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/sheet.png)
 *Staff Notation of Cascade, Excluding the Anacrusis*
 
 You can SEE the *cascade* as the notes move down the staff, which I think is the word that best describes this bar. Every note in the sheet music plays the same role as every toned word in the lyrics, hence the 'information preserving transformation'. This examinable, rigorous mathematical representation of music is the second of the systems.

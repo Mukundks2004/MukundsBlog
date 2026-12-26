@@ -5,7 +5,7 @@ date: 2026-02-20 16:30:00 +1100
 categories: [Technical, Type Theory]
 tags: [haskell,monads,type-theory,technical,maths,csharp,hkt,higher-kinded-types,idris2,idris]
 image:
-    path: "https://img.mukunds.blog/monads/Transformation2.jpg"
+    path: "https://img.mukunds.blog/posts/2026/02/type-theory-part-iv-monads/Transformation2.jpg"
 ---
 
 **Functional Programming Basics After Dependent Type Theory?**

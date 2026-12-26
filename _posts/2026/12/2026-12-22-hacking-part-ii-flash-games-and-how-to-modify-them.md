@@ -5,7 +5,7 @@ date: 2026-12-23 14:00:00 +1100
 categories: [Technical, Hacking]
 tags: [hacking,hack,technical,guns-gun,gun-mayhem,flash,games,gaming,flash-games,edit,code,coding,actionscript,decompile,reverse-engineering]
 image:
-  path: "https://img.mukunds.blog/gun-apocalypse/thumb_new.png"
+  path: "https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/thumb_new.png"
 math: true
 ---
 
@@ -30,7 +30,7 @@ Most browser-based games that you played on Cool Math Games, Newgrounds, Armor G
 1. Compile it into a `.swf`, a binary file that contains all the game assets and code.
 1. Embed the `.swf` in a web page.
 
-![Adobe Flash Professional](https://img.mukunds.blog/gun-apocalypse/flash.jpg)
+![Adobe Flash Professional](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/flash.jpg)
 *Adobe Flash Professional UI*
 
 As mentioned, a runtime is required to actually play a flash game. If you wanted to run the `.swf` file locally, you had to install [Adobe Flash Player](https://en.wikipedia.org/wiki/Adobe_Flash_Player). Older browsers would then load the runtime through a plugin interface (such as [NPAPI](https://en.wikipedia.org/wiki/NPAPI) or [ActiveX](https://en.wikipedia.org/wiki/ActiveX)) to run flash games in the browser. Newer browsers like Chrome came packaged with it.
@@ -47,7 +47,7 @@ It has been 7 long years since flash was discontinued, and the internet has sinc
 
 The best launcher to play flash games today is [BlueMaxima's Flashpoint](https://flashpointarchive.org/). Flashpoint is a local application that bundles many versions of Flash Player with an archive of thousands of flash games. It also includes a local server that intercepts requests to a website for additional content, and serves this content from its own archive. Since Flashpoint doesn't load and run arbitrary `.swf`s served by websites, it is low risk.
 
-![Flashpoint](https://img.mukunds.blog/gun-apocalypse/flashpoint.jpg)
+![Flashpoint](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/flashpoint.jpg)
 *Screenshot of Flashpoint UI*
 
 The general purpose Flash Player has been replaced by [Ruffle](https://ruffle.rs/), an open source Flash Player emulator that you can download and run. Ruffle is written in [Rust](https://rust-lang.org/), which is a low-level programming language similar to C++. However, Rust is 'safe' from memory related bugs due to its type checker. This makes it resistent to the exploits affecting Flash Player.
@@ -68,12 +68,12 @@ You also need a copy of the game of course. I could link it here, but I will do 
 
 Second, open DevTools (F12) and switch to the network tab. If you cannot see assets being loaded in, you were too slow. Refresh the page to reload them.
 
-![DevTools](https://img.mukunds.blog/gun-apocalypse/network_tab.png)
+![DevTools](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/network_tab.png)
 *Network Tab in the Website- with Gun Mayhem `.swf` Selected*
 
 Each row in the 'Name' column represents a '[Request](https://en.wikipedia.org/wiki/HTTP#Request)'. This is the website's code running on your browser on your computer, 'asking' the server (which is a computer that the website owns sitting inside their building) for files it needs to work. The very first request asks for the HTML code for the page itself. Click this request, named 'gun-mayhem-2-more-mayhem'. You can see on the right hand side in the 'headers' tab, the request header: `accept  text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7`, meaning that this request should return HTML code. Other requests return [JSON data](https://en.wikipedia.org/wiki/JSON), or files.
 
-![HTML Request](https://img.mukunds.blog/gun-apocalypse/network_tab_html.png)
+![HTML Request](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/network_tab_html.png)
 *Initial Request for the Site Code*
 
 The request we are interested in is the one for the game code, the `.swf` file. Clicking the request named `Gun_Mayhem_2_More_Mayhem.swf`, we can see that the request URL is `https://files.twoplayergames.org/files/games/o3/Gun_Mayhem_2_More_Mayhem.swf` (visible in the first 'network tab' screenshot above). You can make this request manually. Just copy the URL and paste it into the browser search bar in a new tab. Not all requests are that simple to make, but this one is. Since the browser can't display this type of file once it receives it, it falls back to downloading it. Move this file from `Downloads` into a convenient folder.
@@ -85,17 +85,17 @@ You can open the downloaded game in Ruffle by:
 1. Browsing to the `.swf` location and double clicking the file
 1. Clicking 'Start' in Ruffle
 
-![Opening the Game in Ruffle](https://img.mukunds.blog/gun-apocalypse/ruffle_gun_mayhem.png)
+![Opening the Game in Ruffle](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/ruffle_gun_mayhem.png)
 *Opening the Game in Ruffle*
 
 The game will now load. It might display a loading screen/splash screen, or some ads for the producer. These are all built into the game.
 
-![Ads](https://img.mukunds.blog/gun-apocalypse/ad_ruffle.png)
+![Ads](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/ad_ruffle.png)
 *Armor Games is the Original Publisher of Gun Mayhem*
 
 Here is a clip of GM gameplay:
 
-{% include embed/video.html src='https://img.mukunds.blog/gun-apocalypse/gameplay.mp4' %}
+{% include embed/video.html src='https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/gameplay.mp4' %}
 
 In the 'Custom Game' mode, the largest number of players we can have on the map simultaneously is 4. When you play with 4 players for the first time, you realise that there truly could not be a better name for the game- it is complete mayhem.
 
@@ -103,17 +103,17 @@ The change we want to make is upping the cap to 8 players.
 
 This requires, at a minimum, changing the 'Player Setup' screen:
 
-![Player Setup Screen](https://img.mukunds.blog/gun-apocalypse/player_select.png)
+![Player Setup Screen](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/player_select.png)
 *Player Setup Screen*
 
 The HUD:
 
-![HUD](https://img.mukunds.blog/gun-apocalypse/hud.png)
+![HUD](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/hud.png)
 *The HUD Needs to be Modified*
 
 And the post-game summary:
 
-![Summary](https://img.mukunds.blog/gun-apocalypse/summary.png)
+![Summary](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/summary.png)
 *Post-Game Summary Page*
 
 This is quite a complex change!
@@ -126,12 +126,12 @@ Flash games save state in binary `.sol` files, which are read once per time the 
 
 Ruffle defaults the `.sol` to the location: `C:\Users\{you}\AppData\Local\ruffle\SharedObjects\localhost\{path-of-swf}`. Since the save state path depends on the game path, and the game uses state, you can't move either without affecting the other.
 
-![Sol File](https://img.mukunds.blog/gun-apocalypse/sol_file.png)
+![Sol File](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/sol_file.png)
 *`.sol` File in Explorer*
 
 To be able to read and edit the file, you need a binary (or [hex](https://en.wikipedia.org/wiki/Hexadecimal)) viewer. I am using [Notepad++](https://notepad-plus-plus.org/) with the ['HEX' plug-in](https://stackoverflow.com/questions/60641199/use-notepad-as-hex-editor). Note that before opening the file, it is important to close the game, as the game can edit the `.sol` while it is running and on closing. In hex, the file should look like this:
 
-![File in Hex](https://img.mukunds.blog/gun-apocalypse/hex.png)
+![File in Hex](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/hex.png)
 *File in Hex*
 
 While this is not 100% human readable, it is important to know that `.sol` files are meant to be super compact. Boolean state such as 'is this level unlocked or not' is meant to be stored in hex integers such as `4C` and `02`. The right hand side shows the conversion to [ASCII](https://en.wikipedia.org/wiki/ASCII), which is useful ONLY for 'strings' such as player name. Most of the time you will be editing the left hand side of the scren.
@@ -171,19 +171,19 @@ To find the location to edit in the `.sol`, we start at the word 'challenge'- si
 
 To encode the number '10', which is 10000 milliseconds, we start with the sign, which is $$0$$ for positive, then the binary exponent, which is $$1.220703125$$, then finally the exponent, $$13$$. $$10000 = 1.220703125 \times 2^{13}$$. The exponent is stored with [$$1023$$ added](https://en.wikipedia.org/wiki/Exponent_bias), so it is stored as $$1036$$ (`0x40C`). The $$1$$ is dropped from the coefficient since it is implicit. The exponent is stored in hex in 3 digits, so multiply it by $$16^3$$, which is $$4096$$. This becomes `0.220703125 × 4096 = 904 = 0x388`. The final number is just joining them and padding $$0$$s. `40 C3 88 00 00 00 00 00`. You can do something similar to encode `3`, which is how many stars we want for our score of 10.
 
-![Editing the Hex File](https://img.mukunds.blog/gun-apocalypse/editing.png)
+![Editing the Hex File](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/editing.png)
 *Editing the Hex File*
 
 Save the file, and open the game.
 
-![Score of Exactly 10](https://img.mukunds.blog/gun-apocalypse/exactly_10.png)
+![Score of Exactly 10](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/exactly_10.png)
 *Score of Exactly 10*
 
 ## Decompilation: Something Heavier
 
 To make actual edits to the code, we need to decompile the `.swf` into code, edit the code, and recompile the code into a game. We can use the tool [Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler).
 
-![JPEXS Decompiler](https://img.mukunds.blog/gun-apocalypse/jpexs.png)
+![JPEXS Decompiler](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/jpexs.png)
 *JPEXS Free Flash Decompiler*
 
 Open the editor and load in the `.swf`. There should be a tree on the left with folders such as 'scripts' (for code), 'sprites'/'shapes' (for images), etc. You can Ctrl-F to search for objects inside the GUI, but it might be easier to do it in a proper source code editor. Navigate to `File -> Export all parts`, go with the default export settings, and then pick an empty folder. This will decompile the `.swf` into its source code and assets. After it has decompiled, open this folder in VS Code.
@@ -224,11 +224,11 @@ if(manyplayers)
 
 I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.as`, for the HUD (this time doing Ctrl-F for `hud`), and for the 'post game summary' screen.
 
-![Editing the Code](https://img.mukunds.blog/gun-apocalypse/code.png)
+![Editing the Code](https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/code.png)
 *99% of the Edits are as Simple as Adding Cases for Players 5 - 8*
 
 
 ## Presenting: Gun Armageddon
 
-{% include embed/video.html src='https://img.mukunds.blog/gun-apocalypse/8_player_select.mp4' %}
+{% include embed/video.html src='https://img.mukunds.blog/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/8_player_select.mp4' %}
 

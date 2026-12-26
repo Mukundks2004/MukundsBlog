@@ -5,7 +5,7 @@ date: 2026-11-16 23:00:00 +800
 categories: [Reflective]
 tags: [reflective,george-orwell,orwell,write,history,writing,blogging,blog,meta,philosophy,philosophy-of-writing,advanced-english,english,hsc,reflective]
 image:
-    path: "https://img.mukunds.blog/why-i-write/aaron-burden-64849.jpg"
+    path: "https://img.mukunds.blog/posts/2026/11/why-i-write/aaron-burden-64849.jpg"
 ---
 
 In my Year 12 Advanced English class we studied George Orwell's text, [*Why I Write*](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/). In it, Orwell proposes four great motives for writing that he argues exist in every writer. They are:

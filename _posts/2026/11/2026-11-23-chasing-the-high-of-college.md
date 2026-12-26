@@ -5,7 +5,7 @@ date: 2026-11-23 21:00:00 +1100
 categories: [University]
 tags: [reflection,uni,university,college,college-life,happiness,goals,life,advice,life-advice,fulfillment,philosophy,psychology,young,young-person]
 image:
-    path: "https://img.mukunds.blog/chasing-the-high-of-college/fea-campus-social-life1.jpg"
+    path: "https://img.mukunds.blog/posts/2026/11/chasing-the-high-of-college/fea-campus-social-life1.jpg"
 ---
 
 A lot of people are nostalgic for their college days. They cite missing the crazy bacchanalia, day drinking, and having no responsibilities. But is this really it?
