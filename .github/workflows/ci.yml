@@ -1,4 +1,4 @@
-# Runs build and tests after every merge to main. Each commit on main gets a pass/fail status.
+# Runs build and tests after every merge to main. Each commit on main gets a tick/cross for pass or fail.
 
 name: "CI"
 on:
