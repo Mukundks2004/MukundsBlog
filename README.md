@@ -142,13 +142,13 @@ If you want images in your post, or other binary files, **do not commit them to 
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
-### Uploading Images
+### Uploading Assets
 
-Images for a post go in the `blog-images` bucket under `posts/YYYY/MM/{post-slug}/`. The upload script works out this path for you.
+Images, videos, etc. for a post go in the `blog-images` bucket under `posts/YYYY/MM/{post-slug}/`. The upload script works out this path for you.
 
 #### Setup
 
-The first time you try to upload images, you need to do the following setup:
+The first time you try to upload a file, you need to do the following setup:
 
 1. In the Cloudflare dashboard, go to `R2 Object Storage` -> `Manage API Tokens` and create an API token.
 1. Give it `Object Read & Write` permission, for only the `blog-images` bucket.
@@ -164,13 +164,13 @@ The first time you try to upload images, you need to do the following setup:
 
 #### Upload
 
-Create the post first, then upload one or more images to it:
+Create the post first, then upload one or more files to it:
 
 ```sh
-bash tools/upload_image.sh {my-blog-post} path/to/image.jpg path/to/diagram.png
+bash tools/upload_asset.sh {my-blog-post} path/to/image.jpg path/to/diagram.png
 ```
 
-The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded image. Usage is as follows:
+The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded file. Usage is as follows:
 
 ```yaml
 image:
