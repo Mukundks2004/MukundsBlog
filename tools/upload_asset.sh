@@ -6,7 +6,7 @@ set -eu
 
 bucket="blog-images"
 base_url="https://img.mukunds.blog"
-usage='Usage: bash tools/upload_asset.sh [--force] <post-slug> <file>...'
+usage='Usage: bash tools/upload_asset.sh {--force} {slug or title} {file} {file2}'
 
 # Set 'force' variable if flag is set
 force=0
@@ -22,9 +22,11 @@ if (($# < 2)); then
 fi
 
 # Extract slug variable, root of dir, and env file path
-slug="$1"
+post="$1"
 shift
 root="$(cd "$(dirname "$0")/.." && pwd)"
+source "$root/tools/slugify.sh"
+slug="$(slugify "$post")"
 env_file="$root/.r2.env"
 
 if [[ ! -f $env_file ]]; then
@@ -47,9 +49,9 @@ endpoint="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
 
 matches="$(find "$root/_posts" -type f -name "????-??-??-$slug.md")"
 
-# Error if slug not found
-if [[ -z $matches ]]; then
-  echo "No post found with slug: $slug" >&2
+# Error if slug not found (search goes by slug)
+if [[ -z $slug || -z $matches ]]; then
+  echo "No post found for: $post (looked for slug: $slug)" >&2
   exit 1
 fi
 
@@ -83,7 +85,7 @@ done
 
 for file in "$@"; do
   # Figures out what to name file (e.g. it gets rid of brackets)
-  target="$(basename "$file" | sed 's/[^A-Za-z0-9._-]\{1,\}/-/g')"
+  target="$(to_ascii "$(basename "$file")" | LC_ALL=C sed 's/[^A-Za-z0-9._-]\{1,\}/-/g')"
   key="$prefix/$target"
   url="$base_url/$key"
 

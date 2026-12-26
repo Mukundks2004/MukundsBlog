@@ -8,10 +8,8 @@ template="$root/_drafts/YYYY-MM-DD-dash-separated-title.md"
 
 title="$*"
 
-# Get slug from title name by making lowercase, turning bad chars into '-'
-slug="$(printf '%s' "$title" |
-  tr '[:upper:]' '[:lower:]' |
-  sed "s/['’]//g; s/[^[:alnum:]]\{1,\}/-/g; s/^-//; s/-$//")"
+source "$root/tools/slugify.sh"
+slug="$(slugify "$title")"
 
 # If empty string then print usage
 if [[ -z $slug ]]; then

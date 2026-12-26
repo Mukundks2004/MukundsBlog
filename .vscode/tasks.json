@@ -54,7 +54,7 @@
     {
       "id": "postSlug",
       "type": "promptString",
-      "description": "Post filename without the date and .md, e.g. my-blog-post"
+      "description": "Post title or slug, e.g. My Blog Post or my-blog-post"
     },
     {
       "id": "filePath",

@@ -170,20 +170,20 @@ The first time you try to upload a file, you need to do the following setup:
 
 #### Upload
 
-Create the post first. Enter the slug for the post in the first prompt, then image absolute path in the second. If the asset or the post that the slug references doesn't exist, the task will error.
+Create the post first. Enter the post's title or slug in the first prompt, then image absolute path in the second. If the asset or the post named doesn't exist, the task will error.
 
 If you do not have VS Code, another method you can use is running the script that the task wraps directly.
 
 On Linux:
 
 ```sh
-bash tools/upload_asset.sh {my-blog-post} {path-to-image} {path-to-other-image}
+bash tools/upload_asset.sh "{post name}" {path-to-image} {path-to-other-image}
 ```
 
 Or Windows:
 
 ```powershell
-& "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh {my-blog-post} "$HOME\Downloads\demo.mp4"
+& "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh "{post name}" "$HOME\Downloads\demo.mp4"
 ```
 
 The terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
