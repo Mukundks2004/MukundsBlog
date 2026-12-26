@@ -1,6 +1,6 @@
 {
   "name": "Blog",
-  "image": "mcr.microsoft.com/devcontainers/jekyll:2-bullseye",
+  "image": "mcr.microsoft.com/devcontainers/jekyll:2-bookworm",
   "containerEnv": {
     "BUNDLE_PATH": "/usr/local/bundle"
   },
