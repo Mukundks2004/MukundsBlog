@@ -26,7 +26,7 @@ It is just that sometimes we can get so preoccupied with these feelings that we 
 
 2 weeks ago I hosted a backyard blindfold challenge. I intentionally planned for it to be on Sunday evening, because who on earth is busy on Sunday evening? Everything was going to plan, everyone was down for some fun, the groupchat was buzzing. Until Sunday morning when I got a ping: *Sorry everyone, I'm busy. Have fun.*
 
-I'm not the kind of guy to avoid confrontation. I called the instigator immediately (to his credit, he took the call). And he reluctantly admitted:
+I'm not the kind of guy to avoid confrontation. I called the instigator immediately (to his credit, he took the call). And he reluctantly admitted
 
 *It's just... you know I don't have a car. And if we start at 7pm, we'll finish at 10 or later. Do trains even run then?*
 
