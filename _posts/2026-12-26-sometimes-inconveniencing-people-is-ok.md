@@ -2,8 +2,8 @@
 title: "Sometimes Inconveniencing People is Ok"
 date: 2026-12-26 12:26:05 +1100
 
-categories: [Misc]
-tags: [misc]
+categories: [Reflective]
+tags: [reflective,inconvenience,christmas,friends,philosophy,driving,tiktok,sfv]
 image:
   path: "https://img.mukunds.blog/sometimes-inconveniencing-people-is-ok/street.jpg"
 ---
