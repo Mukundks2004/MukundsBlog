@@ -105,11 +105,13 @@ code . # Optional, to open the repo in VS Code
 
 - `./tools/create_post.sh "My Blog Post"`
 
+Note: If you use native development method but have VS Code, you can use VS Code Tasks (detailed steps [above](#dev-containers)) instead of raw commands.
+
 ## Contributing
 
-1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
+1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'add' is for adding a post, 'edit' is for editing a post, 'admin' is for other non-post changes, and 'dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. The recommended method of creating a blog post is `Ctrl + Shift + P -> Tasks: Run Task -> Create Post`. This will both create the post in the right location and fill in the boilerplate such as name, time of creation, etc. You can also create a post manually: a blog post is any file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise the file as a post. Every post needs to have a YAML header ([frontmatter](https://www.markdownlang.com/advanced/frontmatter.html)) with the format below.
+1. The recommended method for creating a blog post is `Ctrl + Shift + P -> Tasks: Run Task -> Create Post`. This will both create the post in the right location and fill in the boilerplate such as name, time of creation, etc. You can also create a post manually: a blog post is any `.md` file in `./_posts/` that matches the pattern `YYYY-MM-DD-dash-separated-title.md`, so that Jekyll can recognise the file as a post. Every post needs to have a YAML header ([frontmatter](https://www.markdownlang.com/advanced/frontmatter.html)) with the format below.
 
    ```yaml
    ---
@@ -130,7 +132,7 @@ code . # Optional, to open the repo in VS Code
 
 ## Deploying
 
-Deployments are manual. To deploy:
+Deployments are manual. This is because there is a lot of admin work being done currently, and we don't want unnecessary deployments. Especially if changes come across multiple PRs. To deploy:
 
 1. Go to the `Actions` tab
 1. Select `Deploy` in the left-hand sidebar
@@ -140,19 +142,19 @@ Deployments are manual. To deploy:
 
 ## Hosting Images
 
-If you want images, or other binary files, in your post, **do not commit them to source code even if they are small**. Instead upload them to the R2 bucket `blog-images` located at `https://img.mukunds.blog/`.
+If you want images, or other binary files, in your post, **do not commit them to source control even if they are small**. Instead upload them to the R2 bucket `blog-images` located at `https://img.mukunds.blog/`.
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
 ### Uploading Assets
 
-Images, videos, etc. for a post go under `posts/YYYY/MM/{post-slug}/`. The recommended method of asset upload is using the asset upload script.
+Images, videos, etc. for a post go under `posts/YYYY/MM/{post-slug}/`. The recommended method of asset upload is using the asset upload task.
 
 #### Setup
 
 The first time you try to upload a file, you need to do the following setup:
 
-1. In the Cloudflare dashboard, go to `R2 Object Storage` -> `Manage API Tokens` -> `Create User API token`.
+1. In the [Cloudflare dashboard](https://dash.cloudflare.com/), go to `R2 Object Storage` -> `Manage API Tokens` -> `Create User API token`.
 1. For permission, select `Object Read & Write`. Select `Apply to specific buckets only` and select only the `blog-images` bucket.
 1. Leave the Cloudflare tab open. Run this command:
 
@@ -168,7 +170,9 @@ The first time you try to upload a file, you need to do the following setup:
 
 #### Upload
 
-Create the post first, then upload one or more files to it:
+Create the post first. Enter the slug for the post in the first prompt, then image absolute path in the second. If the asset or the post that the slug references doesn't exist, the task will error.
+
+If you do not have VS Code, another method you can use is running the script that the task wraps directly.
 
 On Linux:
 
@@ -182,20 +186,28 @@ Or Windows:
 & "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh {my-blog-post} "$HOME\Downloads\demo.mp4"
 ```
 
-The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded file. Usage is as follows.
+The terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
+
+Another alternative is logging into the [Cloudflare dashboard](https://dash.cloudflare.com/), navigating to the bucket and uploading the asset directly. This is not recommended because you might accidentally put it in the wrong directory (although this won't break anything, it is bad practice). You can then click on the asset in the dash to get the url.
+
+![Getting URL from Cloudflare](https://img.mukunds.blog/readme/url.png)
+
+Once you have uploaded the image and have the url, usage is as follows for images (which is 99% of assets).
 
 In frontmatter:
 
 ```yaml
 image:
-  path: "https://img.mukunds.blog/posts/2027/01/my-blog-post/image.jpg"
+  path: "url"
 ```
 
 Or markdown:
 
 ```markdown
-![Diagram Name for Accessibility](https://img.mukunds.blog/posts/2027/01/my-blog-post/diagram.png)
+![Name for Accessibility](url)
 ```
+
+For other file types, such as videos, or files to download, there is no existing guide on how to present the asset in the post.
 
 ## Helpful Commands
 
