@@ -56,7 +56,7 @@ To continue your work, instead of recloning just open VS Code, select `File` -> 
 
 1. `Ctrl + Shift + P` and select `Tasks: Run Task`
 1. Select `Create Post`
-1. Enter a title, e.g. `My Blog Post`. This creates `./_posts/YYYY-MM-DD-my-blog-post.md` from the sample file, with the title and the current date filled in.
+1. Enter a title, e.g. `My Blog Post`. This creates `./_posts/YYYY/MM/YYYY-MM-DD-my-blog-post.md` from the sample file, with the title and the current date filled in.
 
 ### Native Development
 
@@ -109,7 +109,7 @@ code . # Optional, to open the repo in VS Code
 
 1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. To add a blog post, add a file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
+1. To add a blog post, add a file in `./_posts/YYYY/MM/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
 
    ```yaml
    ---
@@ -119,7 +119,8 @@ code . # Optional, to open the repo in VS Code
    categories: [Misc]
    tags: [misc]
    image:
-     path: /assets/img/image.png
+     path: "https://img.mukunds.blog/common/placeholder.jpg" # Optional, exclude if unused
+   math: true # Optional for latex, exclude if no maths
    ---
    ```
 
@@ -141,9 +142,48 @@ If you want images in your post, or other binary files, **do not commit them to 
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
+### Uploading Images
+
+Images for a post go in the `blog-images` bucket under `posts/YYYY/MM/{post-slug}/`. The upload script works out this path for you.
+
+#### Setup
+
+The first time you try to upload images, you need to do the following setup:
+
+1. In the Cloudflare dashboard, go to `R2 Object Storage` -> `Manage API Tokens` and create an API token.
+1. Give it `Object Read & Write` permission, for only the `blog-images` bucket.
+1. Run this command:
+
+   ```sh
+   cp .r2.env.example .r2.env
+   ```
+
+1. Fill in `.r2.env` with your account ID, and the access key ID and secret access key from the token.
+
+`.r2.env` is gitignored. **Never commit it**, and never put real keys in `.r2.env.example`.
+
+#### Upload
+
+Create the post first, then upload one or more images to it:
+
+```sh
+bash tools/upload_image.sh {my-blog-post} path/to/image.jpg path/to/diagram.png
+```
+
+The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded image. Usage is as follows:
+
+```yaml
+image:
+  path: "https://img.mukunds.blog/posts/2027/01/my-blog-post/image.jpg"
+```
+
+```markdown
+![Diagram Name for Accessibility](https://img.mukunds.blog/posts/2027/01/my-blog-post/diagram.png)
+```
+
 ## Helpful Commands
 
-If you are working within an already-set-up repo, here are some commands that may help during development:
+If you are working within a repo that is already set up, here are some commands that may help during development:
 
 ### Live Reload the Browser
 
