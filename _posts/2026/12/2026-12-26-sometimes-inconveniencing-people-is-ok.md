@@ -32,9 +32,9 @@ I'm not the kind of guy to avoid confrontation. I called the instigator immediat
 
 To say I was annoyed would be an understatement.
 
-The story has a happy ending though: I explained to him patiently that I've just finished the semester, this is a way to reward myself and see my friends, and I would be happy to pick him up. I just wished he'd asked.
+The story has a happy ending though: I explained to him patiently that I've just finished the semester, this is a way to reward myself and see my friends, and I would be happy to pick him up. I just wished he'd asked. And he responded positively, and we had a great time.
 
-In October I went to visit a friend in Brisbane for the weekend. This time I was on the other side, tentatively asking if I'd need a sleeping bag, and what my options were to get to his place from the airport. Painfully aware of how I must have sounded but unwilling to ask.
+In October I went to visit a friend in Brisbane for the weekend. This time I was on the other side, tentatively asking if I'd need a sleeping bag, and what my options were to get to his place from the airport. Painfully aware of how I must have sounded but uncomfortable being more forthright.
 
 If I'd flipped the scenario and made myself the host, I couldn't imagine leaving him to find his own way to my place.
 

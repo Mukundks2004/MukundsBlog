@@ -12,7 +12,7 @@ math: true
 > All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/arithmetic-first-principles)
 {: .prompt-info }
 
-> You can read Part I [here](https://mukunds.blog/posts/introduction-to-type-theory/)
+> You can read Part I [here](https://mukunds.blog/posts/type-theory-part-i-introduction-to-type-theory/)
 {: .prompt-info }
 
 ## Foreword
