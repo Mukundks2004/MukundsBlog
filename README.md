@@ -11,7 +11,7 @@ At the time of writing, it looks like this:
 
 ## Getting Started
 
-Getting started takes only 5 - 10 minutes. You can run the blog on both Windows and Linux.
+Getting started takes only 5 - 10 minutes. You can run the blog, using both dev containers or native development, on both Windows and Linux.
 
 ### Dev Containers
 
@@ -109,7 +109,7 @@ code . # Optional, to open the repo in VS Code
 
 1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'Add' is for adding a post, 'Edit' is for editing a post, 'Admin' is for other non-post changes, and 'Dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. To add a blog post, add a file in `./_posts/YYYY/MM/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise them as posts. Every post needs to have a YAML header with the format below. If you are unsure if your post meets these requirements, just copy the sample file `./_drafts/YYYY-MM-DD-dash-separated-title.md` and change the details.
+1. The recommended method of creating a blog post is `Ctrl + Shift + P -> Tasks: Run Task -> Create Post`. This will both create the post in the right location and fill in the boilerplate such as name, time of creation, etc. You can also create a post manually: a blog post is any file in `./_posts/`. The filename has to match the pattern `YYYY-MM-DD-dash-separated-title.md` so that Jekyll can recognise the file as a post. Every post needs to have a YAML header ([frontmatter](https://www.markdownlang.com/advanced/frontmatter.html)) with the format below.
 
    ```yaml
    ---
@@ -118,13 +118,13 @@ code . # Optional, to open the repo in VS Code
 
    categories: [Misc]
    tags: [misc]
-   image:
-     path: "https://img.mukunds.blog/common/placeholder.jpg" # Optional, exclude if unused
+   image: # Optional, exclude if unused
+     path: "https://img.mukunds.blog/common/placeholder.jpg"
    math: true # Optional for latex, exclude if no maths
    ---
    ```
 
-1. After you are satisifed with your changes, push to remote and create a new PR. This PR must match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name), merge will not be allowed until it is. When you merge, the commit name should be the same as the PR name (this is currently not enforced).
+1. After you are satisifed with your changes, push to remote and create a new PR. This PR name should match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name). When you merge, the commit name should be the same as the PR name. These are currently not enforced.
 
 1. After you merge, a CI build will run.
 
@@ -136,15 +136,17 @@ Deployments are manual. To deploy:
 1. Select `Deploy` in the left-hand sidebar
 1. Click the green `Run workflow` button
 
+![Action](https://img.mukunds.blog/readme/action.png)
+
 ## Hosting Images
 
-If you want images in your post, or other binary files, **do not commit them to source code even if they are small**. Instead, upload them to the R2 bucket located at `https://img.mukunds.blog/`.
+If you want images, or other binary files, in your post, **do not commit them to source code even if they are small**. Instead upload them to the R2 bucket `blog-images` located at `https://img.mukunds.blog/`.
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
 ### Uploading Assets
 
-Images, videos, etc. for a post go in the `blog-images` bucket under `posts/YYYY/MM/{post-slug}/`. The upload script works out this path for you.
+Images, videos, etc. for a post go under `posts/YYYY/MM/{post-slug}/`. The recommended method of asset upload is using the asset upload script.
 
 #### Setup
 
@@ -168,22 +170,28 @@ The first time you try to upload a file, you need to do the following setup:
 
 Create the post first, then upload one or more files to it:
 
+On Linux:
+
 ```sh
 bash tools/upload_asset.sh {my-blog-post} {path-to-image} {path-to-other-image}
 ```
 
-Or in powershell
+Or Windows:
 
 ```powershell
 & "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh {my-blog-post} "$HOME\Downloads\demo.mp4"
 ```
 
-The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded file. Usage is as follows:
+The slug is the post's filename without the date and `.md`. The script prints the URL of each uploaded file. Usage is as follows.
+
+In frontmatter:
 
 ```yaml
 image:
   path: "https://img.mukunds.blog/posts/2027/01/my-blog-post/image.jpg"
 ```
+
+Or markdown:
 
 ```markdown
 ![Diagram Name for Accessibility](https://img.mukunds.blog/posts/2027/01/my-blog-post/diagram.png)
