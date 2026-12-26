@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Upload images for a post to R2, under posts/<year>/<month>/<slug>/.
+# Upload files for a post to R2, under posts/{YYYY}/{MM}/{slug}/
 
 set -eu
 
 bucket="blog-images"
 base_url="https://img.mukunds.blog"
-usage='Usage: bash tools/upload_image.sh [--force] <post-slug> <image>...'
+usage='Usage: bash tools/upload_asset.sh [--force] <post-slug> <file>...'
 
 force=0
 if [[ ${1:-} == "--force" ]]; then
@@ -71,6 +71,7 @@ for file in "$@"; do
   key="$prefix/$target"
   url="$base_url/$key"
 
+  # The type tells browsers whether to show, play or download the file.
   case "$(printf '%s' "${target##*.}" | tr '[:upper:]' '[:lower:]')" in
     jpg | jpeg) type="image/jpeg" ;;
     png) type="image/png" ;;
@@ -78,10 +79,16 @@ for file in "$@"; do
     webp) type="image/webp" ;;
     avif) type="image/avif" ;;
     svg) type="image/svg+xml" ;;
-    *)
-      echo "Not a supported image type: $file" >&2
-      exit 1
-      ;;
+    mp4) type="video/mp4" ;;
+    webm) type="video/webm" ;;
+    mp3) type="audio/mpeg" ;;
+    wav) type="audio/wav" ;;
+    pdf) type="application/pdf" ;;
+    txt) type="text/plain; charset=utf-8" ;;
+    json) type="application/json" ;;
+    zip) type="application/zip" ;;
+    swf) type="application/x-shockwave-flash" ;;
+    *) type="application/octet-stream" ;;
   esac
 
   # The query string stops Cloudflare caching a "Not Found" for the real URL.
