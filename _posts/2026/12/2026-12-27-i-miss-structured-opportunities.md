@@ -5,7 +5,7 @@ date: 2026-12-27 14:47:31 +1100
 categories: [Misc]
 tags: [misc]
 image:
-  path: "https://img.mukunds.blog/common/placeholder.jpg"
+  path: "https://img.mukunds.blog/posts/2026/12/i-miss-structured-opportunities/ship.jpeg"
 ---
 
 Something I've been increasingly missing about high school is having had structured opportunities.
