@@ -3,8 +3,12 @@
   "tasks": [
     {
       "label": "Run Jekyll Server",
-      "type": "shell",
-      "command": "./tools/run.sh",
+      "type": "process",
+      "command": "bash",
+      "windows": {
+        "command": "C:\\Program Files\\Git\\bin\\bash.exe"
+      },
+      "args": ["tools/run.sh"],
       "group": {
         "kind": "build",
         "isDefault": true
@@ -14,8 +18,12 @@
     },
     {
       "label": "Build Jekyll Site",
-      "type": "shell",
-      "command": "./tools/test.sh",
+      "type": "process",
+      "command": "bash",
+      "windows": {
+        "command": "C:\\Program Files\\Git\\bin\\bash.exe"
+      },
+      "args": ["tools/test.sh"],
       "group": {
         "kind": "build"
       },
