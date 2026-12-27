@@ -66,7 +66,13 @@ Prerequisites:
 
 - Git
   - Authenticated to GitHub if you plan on contributing.
+  - On Windows, Git installed in `C:\Program Files\Git`.
 - Ruby 3.3 or newer. This should include bundle.
+- `curl` 7.76 or newer, only for [uploading assets](#uploading-assets). Git for Windows includes it.
+- `libcurl`, only for building the site. On Linux it is usually installed already. On Windows:
+  1. Download the 64-bit zip from [curl.se](https://curl.se/windows/).
+  1. Copy `bin\libcurl-x64.dll` into your Ruby `bin` folder, e.g. `C:\Ruby34-x64\bin`.
+  1. Rename the copy to `libcurl.dll`.
 
 Confirm requisites are met with:
 
