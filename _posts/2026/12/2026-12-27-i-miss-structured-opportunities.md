@@ -20,18 +20,10 @@ Looking back, I realise I had a lot to be grateful for. Other public schools did
 
 Nowadays, I'm on my own. On one hand, my options have exploded completely. I have a source of income, and I'm an independent adult. I don't need teachers to set anything up for me to go conquer it. The entire world is waiting for me, there is nothing I can't do!
 
-On the other hand, I am really feeling the absence of a system that handled the discovery and curation of stuff to do. I've tried to find a substitute- like subscribing to a volunteering site through email, or following an instagram page that specialises in compiling upcoming events. Sadly, the flavour of high school is nowhere to be found. Amateur level competitions where everyone is the same age and has the same amount of prep just don't exist in the real world. Nor do leadership positions with no responsibilities and time off from class. I find my opportunities by cold emailing, asking around for contacts, and trying to set up coffee dates. And they end up dry and technical and work oriented- boiling down to writing a paper or implementing a software. You really cannot beat the framework of high school.
+On the other hand, I am really feeling the absence of a system that handled the discovery and curation of stuff to do. I miss teachers coming up to me and convincing me to try a new program, or try debating, or recommend me for a conference. I've tried to find a substitute- like subscribing to a volunteering site through email, or following an instagram page that specialises in compiling upcoming events. Sadly, the flavour of high school is nowhere to be found. Amateur level competitions where everyone is the same age and has the same amount of prep just don't exist in the real world. Nor do leadership positions with no responsibilities, offering a way to 'forgo' class. I find my opportunities by cold emailing, asking around for contacts, and trying to set up coffee dates. And they end up dry and technical and work oriented- boiling down to writing a paper or implementing a software. You really cannot beat the framework of high school. The thrill of working within the system to cheat it, just a little bit- enough to end up wandering the streets of Newark unsupervised while your classmates sit the end of year science exam. With this unbeatable feeling that you've really earnt it.
 
-Still, I won't be defeated.
+A healthy way to get past this is to acknowledge that I made the most of a temporary situation while I could. Because as you get older, doors don't close- they open.
 
-I think the solution is to zoom out a little. Give up on having something on Tuesday lunches and instead think big.
+"The past is a great place and I don't want to erase it or to regret it, but I don't want to be its prisoner either."
 
-The 'meat' of my day is no longer mandatory classes, it can be anything I want. So why not kill two birds with one stone. Not finding a way to be a part of something in my spare time, instead committing to it as a full-time gig.
-
-Now an opportunity can be travelling to Italy to do a Masters', joining an expedition to Antarctica as a member of the engineering team, or becoming a live-in creative at a museum or library.
-
-The scale is certainly bigger, but you have to dream big!
-
-"Go confidently in the direction of your dreams. Live the life you have imagined."
-
-\- Henry David Thoreau
+\- Mick Jagger
