@@ -1,6 +1,9 @@
 {
   "name": "Blog",
   "image": "mcr.microsoft.com/devcontainers/jekyll:2-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "containerEnv": {
     "BUNDLE_PATH": "/usr/local/bundle"
   },

@@ -13,14 +13,16 @@ At the time of writing, it looks like this:
 
 Getting started takes only 5 - 10 minutes. You can run the blog, using both dev containers or native development, on both Windows and Linux.
 
-### Dev Containers
+### Method 1: Dev Containers
 
 This it the recommended method of running the blog locally. If you are a developer you should use this method.
 
-Prerequisites:
+Requisites:
+
+- Internet Access
+- At least 5 Gb of disk and 4 Gb RAM
 
 - Git
-  - Authenticated to GitHub if you plan on contributing.
 - Docker
 - VS Code
 
@@ -30,16 +32,16 @@ Prerequisites:
 1. `Ctrl + Shift + P` and run `Dev Containers: Clone Repository in Container Volume...`
 1. Search for `Mukundks2004/MukundsBlog`
 1. Select branch `main`
-1. Wait for the build. The first time it pulls a 2.5 GB image and installs required gems, which may take a few minutes. The bottom left corner will display a blue tab reading `Dev Container: Blog`
+1. Wait for the build. The first time it will pull a 2.5 GB image and installs required gems, which may take a few minutes. The bottom left corner will display a blue tab reading `Dev Container: Blog`
 1. Confirm `git config user.name` and `git config user.email` are correct
 
 ![Progress](https://img.mukunds.blog/readme/dev-container-progress.png)
 
 ![Success](https://img.mukunds.blog/readme/dev-container-success.png)
 
-To end the session, just close VS Code. By default this shuts down the container.
+To end the session, close VS Code. By default this shuts down the container.
 
-To continue your work, instead of recloning just open VS Code, select `File` -> `Open Recent` -> `{your container}`. This reuses volumes from the previous session.
+To continue your session, instead of recloning, just open VS Code and click `File` -> `Open Recent` -> `{your container}`. This reuses volumes from the previous session.
 
 #### To Serve the Site
 
@@ -52,40 +54,22 @@ To continue your work, instead of recloning just open VS Code, select `File` -> 
 1. `Ctrl + Shift + P` and select `Tasks: Run Task`
 1. Select `Build Jekyll Site`. This is the equivalent of a production build (what gets deployed) and includes a `htmlproofer` check.
 
-#### To Create a Post
-
-1. `Ctrl + Shift + P` and select `Tasks: Run Task`
-1. Select `Create Post`
-1. Enter a title, e.g. `My Blog Post`. This creates `./_posts/YYYY/MM/YYYY-MM-DD-my-blog-post.md` from the sample file, with the title and the current date filled in.
-
-### Native Development
+### Method 2: Native Development
 
 You don't need Dev Containers to run this blog. This method is recommended if you do not have docker installed, or if you are not a developer. You don't need VS Code or any IDE either.
 
-Prerequisites:
+Requisites:
+
+- Internet Access
+- At least 5 Gb of disk and 4 Gb RAM
 
 - Git
-  - Authenticated to GitHub if you plan on contributing.
-  - On Windows, Git installed in `C:\Program Files\Git`.
+  - On Windows, Git installed in `C:\Program Files\Git` (for git bash).
 - Ruby 3.3 or newer. This should include bundle.
-- `curl` 7.76 or newer, only for [uploading assets](#uploading-assets). Git for Windows includes it.
-- `libcurl`, only for building the site. On Linux it is usually installed already. On Windows:
+- `libcurl` (for building the site). On Linux it is usually installed already. On Windows:
   1. Download the 64-bit zip from [curl.se](https://curl.se/windows/).
   1. Copy `bin\libcurl-x64.dll` into your Ruby `bin` folder, e.g. `C:\Ruby34-x64\bin`.
   1. Rename the copy to `libcurl.dll`.
-
-Confirm requisites are met with:
-
-```sh
-C:\Users\mks>git -v
-git version 2.50.1.windows.1
-
-C:\Users\mks>ruby -v
-ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x64-mingw-ucrt]
-
-C:\Users\mks>bundle -v
-Bundler version 2.6.9
-```
 
 #### Setup
 
@@ -95,8 +79,19 @@ git clone git@github.com:Mukundks2004/MukundsBlog.git
 cd MukundsBlog/
 
 bundle install
+```
 
-code . # Optional, to open the repo in VS Code
+#### Confirm Requisites
+
+Run these from the repo folder after setup. Use a terminal on Linux and Git Bash on Windows.
+
+```sh
+git --version     # any recent version
+ruby -v           # 3.3 or newer
+bundle -v
+curl --version    # 7.76 or newer
+gh --version
+bundle exec ruby -e "require 'ethon'; puts Ethon::Curl.version"    # prints a libcurl version if Ruby can load it
 ```
 
 #### To Serve the Site
@@ -107,17 +102,34 @@ code . # Optional, to open the repo in VS Code
 
 - `./tools/test.sh`
 
-#### To Create a Post
+Note: If you use native development method but have VS Code installed, you can use VS Code Tasks (detailed steps [here](#to-serve-the-site) and [here](#to-build-the-site)) instead of raw commands.
 
-- `./tools/create_post.sh "My Blog Post"`
+## Creating Posts
 
-Note: If you use native development method but have VS Code, you can use VS Code Tasks (detailed steps [above](#dev-containers)) instead of raw commands.
+### Method 1: Task
 
-## Contributing
+The recommended method to create a post is via VS Code tasks.
+
+1. Ensure repo is open in VS Code
+1. Ensure branch is `main` and there are no uncommitted changes with `git status`
+1. Run `Create Post` task (`Ctrl + Shift + P -> Tasks: Run Task -> Create Post`)
+1. Edit the created file.
+
+### Method 2: Script
+
+You can run the script that the task wraps directly.
+
+1. Ensure branch is `main` and there are no uncommitted changes with `git status`
+1. Run `./tools/create_post.sh {Post Name}`
+1. Edit the created file.
+
+### Method 3: Manual
+
+You can also replicate these steps manually:
 
 1. Create a new branch off `main`. The branch must meet the pattern: `^(add/|edit/|admin/|dependabot//).+`. 'add' is for adding a post, 'edit' is for editing a post, 'admin' is for other non-post changes, and 'dependabot' is for version changes. Other branches cannot be pushed to remote.
 
-1. The recommended method for creating a blog post is `Ctrl + Shift + P -> Tasks: Run Task -> Create Post`. This will both create the post in the right location and fill in the boilerplate such as name, time of creation, etc. You can also create a post manually: a blog post is any `.md` file in `./_posts/` that matches the pattern `YYYY-MM-DD-dash-separated-title.md`, so that Jekyll can recognise the file as a post. Every post needs to have a YAML header ([frontmatter](https://www.markdownlang.com/advanced/frontmatter.html)) with the format below.
+1. A blog post is any `.md` file in `./_posts/` that matches the pattern `YYYY-MM-DD-dash-separated-title.md`, so that Jekyll can recognise the file as a post. Every post needs to have a YAML header ([frontmatter](https://www.markdownlang.com/advanced/frontmatter.html)) with the format below.
 
    ```yaml
    ---
@@ -132,8 +144,49 @@ Note: If you use native development method but have VS Code, you can use VS Code
    ---
    ```
 
-1. After you are satisifed with your changes, push to remote and create a new PR. This PR name should match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name). When you merge, the commit name should be the same as the PR name. These are currently not enforced.
+1. Edit the newly created file
+1. After you are satisifed with your changes, commit and push to remote.
 
+## Shipping
+
+### Method 1: Task
+
+The recommneded method of shipping is using the `Ship It` task. It takes your work all the way to the remote `main`.
+
+Requisites:
+
+- You need to be authenticated to GitHub
+- [GitHub CLI](https://cli.github.com/), logged in once with `gh auth login`. Dev Containers include it (rebuild an existing container, then log in inside it).
+  - On Windows, install it with `winget install GitHub.cli` and restart VS Code.
+  - On Ubuntu, install it with `sudo apt install gh`.
+
+Steps:
+
+1. Ensure you are on an [allowable branch](#method-3-manual) with commits or changes
+1. Run the `Ship It` task (`Ctrl + Shift + P -> Tasks: Run Task -> Ship It`).
+
+It:
+
+1. Shows what will be included and asks you to confirm.
+1. Runs the production build, and stops if it fails.
+1. Commits everything, pushes, and opens a PR. A new post is named `Add: {title}`; otherwise you are asked for a description.
+1. Squash merges the PR, deletes the branch and returns you to an up to date `main`.
+
+If something fails part way, fix it, and run the task again.
+
+### Method 2: Manual
+
+Requisites:
+
+- You need to be authenticated to GitHub
+
+Steps:
+
+1. Ensure you are off master and have some new commits or changes.
+1. If there are uncommitted changes, commit them.
+1. `git push` all changes
+1. Go to GitHub and create a new PR. This PR name should match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name). This is currently not enforced.
+1. Close the PR with a squash merge. The commit name should be the same as the PR name. This is currently not enforced.
 1. After you merge, a CI build will run.
 
 ## Deploying
@@ -152,11 +205,9 @@ If you want images, or other binary files, in your post, **do not commit them to
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
-### Uploading Assets
+Images, videos, etc. for a post should go under `posts/YYYY/MM/{post-slug}/`. The recommended method of asset upload is using the asset upload task.
 
-Images, videos, etc. for a post go under `posts/YYYY/MM/{post-slug}/`. The recommended method of asset upload is using the asset upload task.
-
-#### Setup
+### Setup
 
 The first time you try to upload a file, you need to do the following setup:
 
@@ -174,11 +225,29 @@ The first time you try to upload a file, you need to do the following setup:
 
 ![Creating Token](https://img.mukunds.blog/readme/create-api-token.png)
 
-#### Upload
+### Upload
+
+#### Method 1: Task
+
+The recommended method of uploading assets is via the `Upload Asset` task.
+
+Requisites:
+
+- [`.r2.env` file with details filled in](#setup-2)
 
 Create the post first. Enter the post's title or slug in the first prompt, then image absolute path in the second. If the asset or the post named doesn't exist, the task will error.
 
-If you do not have VS Code, another method you can use is running the script that the task wraps directly.
+The terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
+
+#### Method 2: Script
+
+You can run the script that the task wraps directly.
+
+Requisites:
+
+- [`.r2.env` file with details filled in](#setup-2)
+
+Create the post first. Enter the post's title or slug in the first prompt, then image absolute path in the second. If the asset or the post named doesn't exist, the task will error. Then run the script.
 
 On Linux:
 
@@ -192,11 +261,20 @@ Or Windows:
 & "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh "{post name}" "$HOME\Downloads\demo.mp4"
 ```
 
-The terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
+Same as above, terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
 
-Another alternative is logging into the [Cloudflare dashboard](https://dash.cloudflare.com/), navigating to the bucket and uploading the asset directly. This is not recommended because you might accidentally put it in the wrong directory (although this won't break anything, it is bad practice). You can then click on the asset in the dash to get the url.
+#### Method 3: Manual Upload
+
+This is not recommended because you might accidentally put it in the wrong directory (although this won't break anything, it is bad practice).
+
+1. Log into the [Cloudflare dashboard](https://dash.cloudflare.com/)
+1. Navigate to the bucket
+1. Upload the asset directly.
+1. You can then click on the asset in the dash to get the url.
 
 ![Getting URL from Cloudflare](https://img.mukunds.blog/readme/url.png)
+
+### Usage
 
 Once you have uploaded the image and have the url, usage is as follows for images (which is 99% of assets).
 
