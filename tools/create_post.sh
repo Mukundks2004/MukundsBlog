@@ -3,7 +3,6 @@
 # Don't fail silently
 set -eu
 
-# Everything lives in main() so bash reads the whole file before switching branches changes it
 main() {
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
