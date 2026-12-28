@@ -37,7 +37,6 @@ if [[ -e $post ]]; then
   exit 1
 fi
 
-# Start the post on its own branch, off the latest main
 cd "$root"
 branch="add/$slug"
 current="$(git branch --show-current)"
@@ -47,7 +46,7 @@ if git show-ref -q --verify "refs/heads/$branch"; then
   exit 1
 fi
 
-# Changes made on main can come along, but changes on another branch belong to that branch
+# Changes made on main (only main) get moved to new branch
 if [[ $current != main && -n $(git status --porcelain) ]]; then
   echo "You have unshipped changes on $current. Ship or commit them first." >&2
   exit 1
