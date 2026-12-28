@@ -1,13 +1,10 @@
-# Trigger for this flow is manual- it builds the ref you give it and deploys to pages
+# Builds, tests and deploys main to Pages every time main is updated, which is only ever by merging a PR.
 
 name: "Deploy"
 on:
-  workflow_dispatch:
-    inputs:
-      ref:
-        description: "Branch, tag or SHA to deploy"
-        type: string
-        default: "main"
+  push:
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -20,10 +17,39 @@ concurrency:
 
 jobs:
   build:
-    uses: ./.github/workflows/build.yml
-    with:
-      ref: ${{ inputs.ref }}
-      upload: true
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.3
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
+        env:
+          JEKYLL_ENV: "production"
+
+      - name: Test site
+        run: |
+          bundle exec htmlproofer _site \
+            \-\-disable-external \
+            \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "_site${{ steps.pages.outputs.base_path }}"
 
   deploy:
     environment:

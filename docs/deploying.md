@@ -1,9 +1,9 @@
 # Deploying
 
-Deployments are manual. This is because there is a lot of admin work being done currently, and we don't want unnecessary deployments. Especially if changes come across multiple PRs. To deploy:
+Deployments are automatic. Every time a PR is merged into `main`, the `Deploy` workflow does the following:
 
-1. Go to the `Actions` tab
-1. Select `Deploy` in the left-hand sidebar
-1. Click the green `Run workflow` button
+- builds the site
+- tests it with `htmlproofer`
+- deploys it to GitHub Pages
 
-![Action](https://img.mukunds.blog/readme/action.png)
+If the build or test fails, nothing is deployed and the live site stays as it is.

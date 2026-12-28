@@ -88,7 +88,7 @@ main() {
   read -r -p "Merge into main? [y/N] " answer
   [[ $answer == [yY] ]] || die "Cancelled. Nothing was changed."
 
-  # CI only runs after a merge, so this is the check that stops a broken main
+  # The workflow only runs after a merge, so this is the check that stops a broken main
   echo "Building the site..."
   bash tools/test.sh || die "Build failed, so nothing was merged."
 
@@ -122,7 +122,7 @@ main() {
   git branch -q -D "$branch"
   git branch -q -d -r "origin/$branch" 2>/dev/null || true # GitHub deletes the remote branch itself
 
-  echo "Merged: $title (#$number). Run the Deploy workflow when you want it live."
+  echo "Merged: $title (#$number). The Deploy workflow will now publish it."
 }
 
 main "$@"
