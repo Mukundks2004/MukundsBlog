@@ -47,7 +47,7 @@ fi
 
 # Changes made on main (only main) get moved to new branch
 if [[ $current != main && -n $(git status --porcelain) ]]; then
-  echo "You have unshipped changes on $current. Ship or commit them first." >&2
+  echo "You have unmerged changes on $current. Merge or commit them first." >&2
   exit 1
 fi
 
