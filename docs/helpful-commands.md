@@ -1,6 +1,6 @@
 # Helpful Commands
 
-If you are working within a repo that is already set up, here are some commands that may help during development:
+If you are working within a repo that is already set up, here are some commands that may help during development. These are all customised variants of the `Run Jekyll Server` task.
 
 ## Live Reload the Browser
 
