@@ -17,10 +17,10 @@ main() {
   add/*) prefix="Add" ;;
   edit/*) prefix="Edit" ;;
   admin/*) prefix="Admin" ;;
-  *) die "Can only ship add/, edit/ or admin/ branches, not '$branch'. To make one: git switch -c edit/my-change" ;;
+  *) die "Can only merge add/, edit/ or admin/ branches, not '$branch'. To make one: git switch -c edit/my-change" ;;
   esac
 
-  command -v gh >/dev/null || die "GitHub CLI (gh) is not installed. See 'Shipping' in the README."
+  command -v gh >/dev/null || die "GitHub CLI (gh) is not installed. See docs/merging.md."
   gh auth status >/dev/null 2>&1 || die "Not logged in to GitHub. Run: gh auth login"
 
   git fetch -q origin main
@@ -28,7 +28,7 @@ main() {
   # There must be something that main doesn't have, committed or not
   changes="$(git status --short)"
   commits="$(git log --oneline origin/main..HEAD)"
-  [[ -n $changes || -n $commits ]] || die "Nothing to ship."
+  [[ -n $changes || -n $commits ]] || die "Nothing to merge."
 
   description="$*"
 
@@ -70,7 +70,7 @@ main() {
 
   # CI only runs after a merge, so this is the check that stops a broken main
   echo "Building the site..."
-  bash tools/test.sh || die "Build failed, so nothing was shipped."
+  bash tools/test.sh || die "Build failed, so nothing was merged."
 
   git add -A
   git diff --cached --quiet || git commit -q -m "$title"
@@ -101,7 +101,7 @@ main() {
   git branch -q -D "$branch"
   git push -q origin --delete "$branch" || echo "Could not delete the remote branch $branch." >&2
 
-  echo "Shipped: $title (#$number). Run the Deploy workflow when you want it live."
+  echo "Merged: $title (#$number). Run the Deploy workflow when you want it live."
 }
 
 main "$@"

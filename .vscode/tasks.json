@@ -42,13 +42,13 @@
       "detail": "Creates a new post in _posts from the draft template."
     },
     {
-      "label": "Ship It",
+      "label": "Merge It",
       "type": "process",
       "command": "bash",
       "windows": {
         "command": "C:\\Program Files\\Git\\bin\\bash.exe"
       },
-      "args": ["tools/ship.sh"],
+      "args": ["tools/merge.sh"],
       "presentation": { "focus": true },
       "problemMatcher": [],
       "detail": "Builds, commits, opens a PR and squash merges it into main."
