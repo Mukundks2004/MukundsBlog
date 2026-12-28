@@ -15,8 +15,8 @@ Requisites:
 
 Steps:
 
-1. Ensure you are on an [allowable branch](creating-posts.md#method-3-manual) with commits or changes.
-1. Run the `Merge It` task (`Ctrl + Shift + P -> Tasks: Run Task -> Merge It`).
+1. Ensure you have commits or changes on an [allowable branch](creating-posts.md#method-3-manual), or uncommitted changes on `main`.
+1. Run the `Merge It` task (`Ctrl + Shift + P -> Tasks: Run Task -> Merge It`). If you are on a dedicated `add` branch that was created with the `Create Post` task, the `Merge It` task will figure out the name from the frontmatter. On `main`, it asks whether this is an `admin` or `edit` change, asks for the change name, and creates the branch for you.
 
 The task does the following:
 
