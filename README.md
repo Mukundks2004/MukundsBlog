@@ -172,7 +172,7 @@ It:
 1. Commits everything, pushes, and opens a PR. A new post is named `Add: {title}`; otherwise you are asked for a description.
 1. Squash merges the PR, deletes the branch and returns you to an up to date `main`.
 
-If something fails part way, fix it, and run the task again. If you run it on `main` with uncommitted changes (such as a typo fix), it creates the branch for you.
+If something fails part way, fix it, and run the task again.
 
 ### Method 2: Manual
 

@@ -11,36 +11,26 @@ die() {
 main() {
   root="$(cd "$(dirname "$0")/.." && pwd)"
   cd "$root"
-  source tools/slugify.sh
+
+  branch="$(git branch --show-current)"
+  case $branch in
+  add/*) prefix="Add" ;;
+  edit/*) prefix="Edit" ;;
+  admin/*) prefix="Admin" ;;
+  *) die "Can only ship add/, edit/ or admin/ branches, not '$branch'. To make one: git switch -c edit/my-change" ;;
+  esac
 
   command -v gh >/dev/null || die "GitHub CLI (gh) is not installed. See 'Shipping' in the README."
   gh auth status >/dev/null 2>&1 || die "Not logged in to GitHub. Run: gh auth login"
 
   git fetch -q origin main
 
+  # There must be something that main doesn't have, committed or not
+  changes="$(git status --short)"
+  commits="$(git log --oneline origin/main..HEAD)"
+  [[ -n $changes || -n $commits ]] || die "Nothing to ship."
+
   description="$*"
-  branch="$(git branch --show-current)"
-  new_branch=0
-
-  # On main (e.g. after fixing a typo) work out a branch name, but don't create it until confirmed
-  if [[ $branch == main ]]; then
-    [[ -n $(git status --porcelain) ]] || die "Nothing to ship."
-    [[ -z $(git log --oneline origin/main..HEAD) ]] || die "main has local commits. Move them to a branch first."
-    read -r -p "You are on main. Is this an add, edit or admin change? " type
-    [[ $type == @(add|edit|admin) ]] || die "Expected add, edit or admin."
-    [[ -n $description ]] || read -r -p "Short description: " description
-    slug="$(slugify "$description")"
-    [[ -n $slug ]] || die "A description is required."
-    branch="$type/$slug"
-    new_branch=1
-  fi
-
-  case $branch in
-  add/*) prefix="Add" ;;
-  edit/*) prefix="Edit" ;;
-  admin/*) prefix="Admin" ;;
-  *) die "Can only ship add/, edit/ or admin/ branches, not '$branch'." ;;
-  esac
 
   # Posts that are on this branch but not on main
   posts="$({
@@ -62,10 +52,6 @@ main() {
   [[ -n $description ]] || die "A description is required."
   title="$prefix: ${description#"$prefix: "}"
 
-  changes="$(git status --short)"
-  commits="$(git log --oneline origin/main..HEAD)"
-  [[ -n $changes || -n $commits ]] || die "Nothing to ship."
-
   echo
   echo "$title  ($branch -> main)"
   [[ -z $commits ]] || printf '\nCommits:\n%s\n' "$commits"
@@ -86,7 +72,6 @@ main() {
   echo "Building the site..."
   bash tools/test.sh || die "Build failed, so nothing was shipped."
 
-  ((!new_branch)) || git switch -q -c "$branch"
   git add -A
   git diff --cached --quiet || git commit -q -m "$title"
   git push -q -u origin "$branch"
