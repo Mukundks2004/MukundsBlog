@@ -48,7 +48,10 @@
       "windows": {
         "command": "C:\\Program Files\\Git\\bin\\bash.exe"
       },
-      "args": ["tools/upload_asset.sh", "${input:postSlug}", "${input:filePath}"],
+      "args": ["tools/upload_asset.sh", "${input:postSlug}"],
+      "options": {
+        "env": { "UPLOAD_FILE": "${input:filePath}" }
+      },
       "problemMatcher": [],
       "detail": "Uploads a file to R2 for a post."
     }
