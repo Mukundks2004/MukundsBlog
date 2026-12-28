@@ -23,7 +23,7 @@ The task does the following:
 1. Shows what will be included and asks you to confirm.
 1. Runs the production build, and stops if it fails.
 1. Commits everything, pushes, and opens a PR. A new post is named `Add: {title}`; otherwise you are asked for a description.
-1. Squash merges the PR, deletes the branch and returns you to an up to date `main`.
+1. Squash merges the PR, deletes the branch and returns you to an up to date `main`. The merge [deploys the site](deploying.md).
 
 If something fails part way, fix it, and run the task again.
 
@@ -40,4 +40,4 @@ Steps:
 1. `git push` all changes
 1. Go to GitHub and create a new PR. This PR name should match the pattern `^(Admin|Add|Edit|Bump):\ .+` (corresponding to the branch name). This is currently not enforced.
 1. Close the PR with a squash merge. The commit name should be the same as the PR name. This is currently not enforced.
-1. After you merge, a CI build will run.
+1. After you merge, the site is [built and deployed](deploying.md) automatically.
