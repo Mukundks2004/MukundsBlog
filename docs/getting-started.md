@@ -2,6 +2,8 @@
 
 Getting started takes only 5 - 10 minutes. You can run the blog, using both dev containers or native development, on both Windows and Linux.
 
+Note that whatever your method of choice is, using VS Code to make changes is preferable because this enables you to use 'tasks' to do things like create posts and merge changes. Tasks are only possible to run in VS Code, but they all have underlying scripts that you can run directly.
+
 ## Method 1: Dev Containers
 
 This it the recommended method of running the blog locally. If you are a developer you should use this method.
@@ -93,5 +95,3 @@ Run this in Git Bash:
 Run this in Git Bash:
 
 - `./tools/test.sh`
-
-Note: If you use native development method but have VS Code installed, you can use VS Code Tasks (detailed steps [here](#to-serve-the-site) and [here](#to-build-the-site)) instead of raw commands.

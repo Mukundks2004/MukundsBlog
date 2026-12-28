@@ -11,13 +11,26 @@ die() {
 main() {
   root="$(cd "$(dirname "$0")/.." && pwd)"
   cd "$root"
+  source tools/slugify.sh
 
   branch="$(git branch --show-current)"
-  case $branch in
-  add/*) prefix="Add" ;;
-  edit/*) prefix="Edit" ;;
-  admin/*) prefix="Admin" ;;
-  *) die "Can only merge add/, edit/ or admin/ branches, not '$branch'. To make one: git switch -c edit/my-change" ;;
+  # On main, ask what kind of change this is. The branch is only created once confirmed
+  new_branch=0
+  type=""
+  if [[ $branch == main ]]; then
+    [[ -n $(git status --porcelain) ]] || die "Nothing to merge."
+    [[ -z $(git log --oneline origin/main..HEAD) ]] || die "main has local commits. Move them to a branch first."
+    read -r -p "You are on main. Is this an admin or edit change? " type
+    [[ $type == @(admin|edit) ]] || die "Expected admin or edit."
+    new_branch=1
+  fi
+
+  [[ $new_branch == 1 || $branch == */* ]] || die "Can only merge from main or an add/, edit/ or admin/ branch, not '$branch'."
+  case ${type:-${branch%%/*}} in
+  add) prefix="Add" ;;
+  edit) prefix="Edit" ;;
+  admin) prefix="Admin" ;;
+  *) die "Can only merge from main or an add/, edit/ or admin/ branch, not '$branch'." ;;
   esac
 
   command -v gh >/dev/null || die "GitHub CLI (gh) is not installed. See docs/merging.md."
@@ -52,6 +65,13 @@ main() {
   [[ -n $description ]] || die "A description is required."
   title="$prefix: ${description#"$prefix: "}"
 
+  if ((new_branch)); then
+    slug="$(slugify "${description#"$prefix: "}")"
+    [[ -n $slug ]] || die "The description needs some letters or numbers."
+    branch="$type/$slug"
+    ! git show-ref -q --verify "refs/heads/$branch" || die "Branch $branch already exists. Use a different description."
+  fi
+
   echo
   echo "$title  ($branch -> main)"
   [[ -z $commits ]] || printf '\nCommits:\n%s\n' "$commits"
@@ -72,6 +92,7 @@ main() {
   echo "Building the site..."
   bash tools/test.sh || die "Build failed, so nothing was merged."
 
+  ((!new_branch)) || git switch -q -c "$branch"
   git add -A
   git diff --cached --quiet || git commit -q -m "$title"
   git push -q -u origin "$branch"
@@ -99,7 +120,7 @@ main() {
   git switch -q main
   git pull -q --ff-only origin main
   git branch -q -D "$branch"
-  git push -q origin --delete "$branch" || echo "Could not delete the remote branch $branch." >&2
+  git branch -q -d -r "origin/$branch" 2>/dev/null || true # GitHub deletes the remote branch itself
 
   echo "Merged: $title (#$number). Run the Deploy workflow when you want it live."
 }
