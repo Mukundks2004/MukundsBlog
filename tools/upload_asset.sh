@@ -15,10 +15,6 @@ if [[ ${1:-} == "--force" ]]; then
   shift
 fi
 
-if [[ -n ${UPLOAD_FILE:-} ]]; then
-  set -- "$@" "$UPLOAD_FILE"
-fi
-
 # Fail if usage is incorrect
 if (($# < 2)); then
   echo "$usage" >&2
