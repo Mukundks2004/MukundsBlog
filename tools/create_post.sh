@@ -3,6 +3,9 @@
 # Don't fail silently
 set -eu
 
+# Everything lives in main() so bash reads the whole file before switching branches changes it
+main() {
+
 root="$(cd "$(dirname "$0")/.." && pwd)"
 template="$root/_drafts/YYYY-MM-DD-dash-separated-title.md"
 
@@ -34,6 +37,25 @@ if [[ -e $post ]]; then
   exit 1
 fi
 
+# Start the post on its own branch, off the latest main
+cd "$root"
+branch="add/$slug"
+current="$(git branch --show-current)"
+
+if git show-ref -q --verify "refs/heads/$branch"; then
+  echo "Branch already exists. To carry on with it: git switch $branch" >&2
+  exit 1
+fi
+
+# Changes made on main can come along, but changes on another branch belong to that branch
+if [[ $current != main && -n $(git status --porcelain) ]]; then
+  echo "You have unshipped changes on $current. Ship or commit them first." >&2
+  exit 1
+fi
+
+git fetch -q origin main || echo "Could not fetch, so branching from the last known main." >&2
+git switch -q -c "$branch" --no-track origin/main
+
 # Escape quotes and slashes to make it safe
 escaped="$(printf '%s' "$title" | sed 's/\\/\\\\/g; s/"/\\"/g')"
 
@@ -47,4 +69,7 @@ TITLE_LINE="title: \"$escaped\"" DATE_LINE="date: $now" awk '
   { print }
 ' "$template" >"$post"
 
-echo "Created $post"
+echo "Created $post on branch $branch"
+}
+
+main "$@"
