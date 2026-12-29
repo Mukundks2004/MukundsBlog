@@ -2,7 +2,7 @@
 title: "Keep Your Rituals!"
 date: 2026-11-28 12:00:00 +1100
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [running,ritual,friends,friendships,friendship,roi,reflective]
 image:
     path: "https://img.mukunds.blog/posts/2026/11/keep-your-rituals/image.jpg"

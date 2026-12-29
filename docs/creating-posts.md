@@ -30,11 +30,12 @@ You can also replicate these steps manually:
    title: Title
    date: 2024-12-18 17:00:00 +1100
 
-   categories: [Misc]
+   categories: [Thoughts]
    tags: [misc]
    image: # Optional, exclude if unused
      path: "https://img.mukunds.blog/common/placeholder.jpg"
    math: true # Optional for latex, exclude if no maths
+   mermaid: true # Optional for mermaid, exclude if no mermaid
    ---
    ```
 

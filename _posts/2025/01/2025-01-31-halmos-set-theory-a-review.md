@@ -2,7 +2,7 @@
 title: "Halmos' Set Theory: a Review"
 date: 2025-01-31 13:30:00 +1100
 
-categories: [Books Film and Music]
+categories: [Reviews]
 tags: [maths,review,set-theory,book,halmos,pedagogy,sets,logic]
 image:
     path: https://img.mukunds.blog/posts/2025/01/halmos-set-theory-a-review/abstract.jpg

@@ -2,7 +2,7 @@
 title: Lessons Learnt At Roseworthy
 date: 2025-03-31 14:20:00 +1030
 
-categories: [University]
+categories: [Thoughts]
 tags: [robotics,university,rover,adelaide,short-story,reflection,recount,chat-gpt]
 image:
     path: https://img.mukunds.blog/posts/2025/03/lessons-learnt-at-roseworthy/SQkULwx.png

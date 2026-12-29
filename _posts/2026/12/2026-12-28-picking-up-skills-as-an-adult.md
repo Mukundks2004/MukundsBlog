@@ -2,8 +2,8 @@
 title: "Picking Up Skills as an Adult"
 date: 2026-12-28 10:17:39 +1100
 
-categories: [Reflective]
-tags: [reflective]
+categories: [Thoughts]
+tags: [reflective,skills,adulting,goal,goals,piano,music]
 image:
   path: "https://img.mukunds.blog/posts/2026/12/picking-up-skills-as-an-adult/piano.jpg"
 ---

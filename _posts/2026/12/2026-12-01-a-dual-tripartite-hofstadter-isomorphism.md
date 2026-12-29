@@ -2,7 +2,7 @@
 title: A Dual-Tripartite Hofstadter Isomorphism
 date: 2026-12-01 00:00:00 +1100
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [isomorphism,geb,godel-escher-bach,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis,reflective]
 image:
     path: "https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/wobbly.jpg"

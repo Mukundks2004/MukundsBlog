@@ -25,11 +25,9 @@
 
 ## Categories
 
-- Uni
-- Cadet life
-- Me
 - Technical
-- Misc
+- Reviews
+- Thoughts
 
 ## Type Theory Series
 

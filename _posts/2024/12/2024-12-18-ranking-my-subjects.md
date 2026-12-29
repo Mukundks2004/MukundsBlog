@@ -2,7 +2,7 @@
 title: Ranking My Subjects
 date: 2024-12-18 17:00:00 +1100
 
-categories: [University]
+categories: [Thoughts]
 tags: [subjects,university,ranking,review,programming,maths,sql,python,java,networks,linux,software,algorithms,computers,dotnet,interaction-design,business-requirements-modelling,database,application-development,uts,computer-science,degree]
 image:
     path: https://img.mukunds.blog/posts/2024/12/ranking-my-subjects/study.jpg

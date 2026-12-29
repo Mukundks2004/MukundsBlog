@@ -2,7 +2,7 @@
 title: "The Irony of Friendship"
 date: 2026-10-20 1:30:00 +1100
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [friends,friendship,irony,paradox,social-commentary]
 image:
     path: "https://img.mukunds.blog/posts/2026/10/the-irony-of-friendship/image.jpg"

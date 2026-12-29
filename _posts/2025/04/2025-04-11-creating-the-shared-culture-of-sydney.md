@@ -2,7 +2,7 @@
 title: Creating the Shared Culture of Sydney
 date: 2025-04-11 16:00:00 +1000
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [society,culture,society-and-culture,sydney,maccas]
 image:
     path: https://img.mukunds.blog/posts/2025/04/creating-the-shared-culture-of-sydney/sydney.jpg
