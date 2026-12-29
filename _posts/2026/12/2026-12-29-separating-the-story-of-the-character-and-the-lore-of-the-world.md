@@ -12,7 +12,7 @@ mermaid: true
 > Spoilers ahead.
 {: .prompt-danger }
 
-I've spent dozens of hours playing through Rain World. During early development, the creators Joar Jakobsson and James Therrien decided they wanted the main selling point of the game, the flagship feature, to be that you are a small part of a larger ecosystem. The game is indifferent to whether you live or die.
+During early development of Rain World, the creators Joar Jakobsson and James Therrien decided they wanted the main selling point of the game, the flagship feature, to be that you are a small part of a larger ecosystem. The game is indifferent to whether you live or die.
 
 They invented many unique mechanisms to achieve this effect. The most famous of which is the complex ecosystem that keeps entities in the game alive and active offscreen. They don't despawn, but instead continue interacting with each other, remembering every interaction for the next time you meet.
 
