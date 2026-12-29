@@ -2,7 +2,7 @@
 title: My Experience in the IDeA Cadetship
 date: 2025-09-27 19:00:00 +1000
 
-categories: [University]
+categories: [Thoughts]
 tags: [university,uts,review,idea]
 image:
     path: https://img.mukunds.blog/posts/2025/09/my-experience-in-the-idea-cadetship/employee.webp

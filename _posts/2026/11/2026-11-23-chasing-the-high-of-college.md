@@ -2,7 +2,7 @@
 title: Chasing the High of College
 date: 2026-11-23 21:00:00 +1100
 
-categories: [University]
+categories: [Thoughts]
 tags: [reflection,uni,university,college,college-life,happiness,goals,life,advice,life-advice,fulfillment,philosophy,psychology,young,young-person]
 image:
     path: "https://img.mukunds.blog/posts/2026/11/chasing-the-high-of-college/fea-campus-social-life1.jpg"

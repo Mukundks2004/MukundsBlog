@@ -2,7 +2,7 @@
 title: Weekend At Inverell
 date: 2024-12-17 19:00:00 +1100
 
-categories: [Short Stories]
+categories: [Thoughts]
 tags: [travel,inverell,short-story,funny,fiction,train,transport,drugs,drug,sandwich,coach,landscape,woy-woy]
 image:
     path: https://img.mukunds.blog/posts/2024/12/weekend-at-inverell/8Kf9anz.jpeg

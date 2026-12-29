@@ -2,7 +2,7 @@
 title: Nightmare Tree
 date: 2024-12-14 23:00:00 +1100
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [philosophy,ramble,tree,painting,eerie,reflection,xkcd]
 image:
     path: https://img.mukunds.blog/posts/2024/12/nightmare-tree/apocalypse.jpg

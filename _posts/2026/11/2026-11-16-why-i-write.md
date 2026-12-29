@@ -2,7 +2,7 @@
 title: Why I Write
 date: 2026-11-16 23:00:00 +800
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [reflective,george-orwell,orwell,write,history,writing,blogging,blog,meta,philosophy,philosophy-of-writing,advanced-english,english,hsc,reflective]
 image:
     path: "https://img.mukunds.blog/posts/2026/11/why-i-write/aaron-burden-64849.jpg"

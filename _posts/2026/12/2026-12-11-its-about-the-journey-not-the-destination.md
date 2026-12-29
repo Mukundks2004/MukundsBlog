@@ -2,7 +2,7 @@
 title: "It's About the Journey, Not the Destination"
 date: 2026-12-11 00:00:00 +1100
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [reflective,journey,destination,experience,rover,running,adelaide,cars,robotics,rswift,soccer,philosophy,life,uni,university]
 image:
   path: "https://img.mukunds.blog/posts/2026/12/its-about-the-journey-not-the-destination/vintage_compass.webp"

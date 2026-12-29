@@ -2,7 +2,7 @@
 title: On Design and Normativity
 date: 2025-09-12 12:30:00 +1000
 
-categories: [Reflective]
+categories: [Thoughts]
 tags: [society,programming,python]
 image:
     path: https://img.mukunds.blog/posts/2025/09/on-design-and-normativity/ZNdwYOK.jpeg
