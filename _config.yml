@@ -95,14 +95,14 @@ theme_mode: # [light | dark]
 # will be added to all media resources (site avatar, posts' images, audio and video files) paths starting with '/'
 #
 # e.g. 'https://cdn.com'
-cdn:
+cdn: "https://img.mukunds.blog"
 
 # the avatar on sidebar, support local or CORS resources
-avatar: "https://img.mukunds.blog/common/avatar.jpg"
+avatar: "/common/avatar.jpg"
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: "https://img.mukunds.blog/common/cozy.avif"
+social_preview_image: "/common/cozy.avif"
 
 # boolean type, the global switch for TOC in posts.
 toc: true
