@@ -49,7 +49,6 @@ In terms of uni, all of a sudden deadlines become pretty trivial. A 5% quiz is j
 
 > Both the IDeA and CS degree at UTS change every year. After doing some quick googling I'm actually surprised by how much has changed across the years from 2023, to 2024, to 2025 and finally to 2026. You can find the latest information at [this site](https://coursehandbook.uts.edu.au/course/2026/c10476). My information is generally accurate.
 {: .prompt-info }
-
 > This section may heavily change from employer to employer, as different employers negotiate different 'deals' with the university based on the type of work cadets do.
 {: .prompt-info }
 

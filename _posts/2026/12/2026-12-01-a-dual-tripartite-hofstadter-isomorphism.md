@@ -20,8 +20,12 @@ The story begins in the car when you turn the radio on and change the station to
 
 *Cause baby, I could build a castle! Out of all the bricks they threw at me-e-e...*
 
+<!-- markdownlint-disable-next-line MD033 -->
 <br />
+
 {% include embed/audio.html src='/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/new_romantics_cut.mp3' type='audio/mpeg' %}
+
+<!-- markdownlint-disable-next-line MD033 -->
 <br />
 
 You empathise with Taylor because of an air about the line. It starts with a big claim to build suspense. She stretches that word 'castle' to give you time to mull it over, and then the tension is released- through a moment of vulnerability. She is sharing something many of us would be reluctant to admit, even if it is in a dramatic and unashamed way. The feeling of insurmountable opposition is *powered* by the gradual descent in the fifth bar of the chorus. This bar is simulating falling. The sound of the music and the effect it has on the listener is the first of the three equivalent systems in this isomorphism.
