@@ -47,7 +47,7 @@ In terms of uni, all of a sudden deadlines become pretty trivial. A 5% quiz is j
 
 ## A Far More Flexible Degree
 
-> Both the IDeA and CS degree at UTS change every year. After doing some quick googling I'm actually surprised by how much has changed across the years from 2023, to 2024, to 2025 and finally to 2026. You can find the latest information [here](https://coursehandbook.uts.edu.au/course/2026/c10476). My information is generally accurate.
+> Both the IDeA and CS degree at UTS change every year. After doing some quick googling I'm actually surprised by how much has changed across the years from 2023, to 2024, to 2025 and finally to 2026. You can find the latest information at [this site](https://coursehandbook.uts.edu.au/course/2026/c10476). My information is generally accurate.
 {: .prompt-info }
 
 > This section may heavily change from employer to employer, as different employers negotiate different 'deals' with the university based on the type of work cadets do.
@@ -91,6 +91,7 @@ At the time of writing I have, except for one subject, exclusively gotten HDs an
 ## Why You Should Apply
 
 You should apply for the cadetship if you:
+
 - Currently enjoy a field that is offered by the cadetship (currently just software development and cybersecurity I believe) and know you want to go into that field
 - Are eager to work a full work week, to climb the corporate ladder, or to kick start your career- and don't mind being busy or having deadlines or pressure all the time (these come from uni)
 - Want to make money/be financially independent
@@ -98,6 +99,7 @@ You should apply for the cadetship if you:
 ## Why You Should Not Apply
 
 You should not apply for the cadetship if you:
+
 - Value your time very highly or want to spend it doing young person things like travelling or partying
 - Can't see yourself working in this field, or working an office job in general- what's the point in all this if you don't even enjoy where you end up?
 - Are very experienced/confident in your abilities: the cadetship is a boost and if you don't need it you might be better off freelancing for a couple of years and getting a highly competitive place at a top tech company as a graduate

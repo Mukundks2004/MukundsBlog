@@ -26,6 +26,7 @@ Unlike my Lana Del Rey ranking, we'll start at the best and work our way down. W
 
 ## 1. Network Fundamentals
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: HTTP, OSI model, X Area Network**
 
 This one shocked my friends especially since I complained about it so much in the moment. I found the tutor annoying and he was a little bit too controlling for my liking as he would point at us to answer in front of the class or ask us to avoid going on our devices. Not an irredeemably quality, and I'm conservative with teaching styles myself, but his actual unfamiliarity with the subject and the way he kept alternating between strict and too friendly put me off. I also found the lecturer cold and dry, he would go through the slides in a monotone voice and when I missed a quiz he declined my request to have an extension (I know he's within his rights to do that but the only other time that's happened to me the teacher was sympathetic and that raised my standards). This put me in a bad mood every class. I deliberately picked the workshop my friends weren't in so I could continue sports on Wednesday evenings. Then I swapped back to Wednesday, but avoided the workshop with my friends so I could branch out more and meet new people. Instead I grouped myself with some familiar faces in the class. This turned out to be a terrible decision as both of them stopped attending class which meant I was on my own. With our friendly not-friendly tutor.
@@ -42,6 +43,7 @@ Despite being objectively not fun, and being taught pretty ordinarily (did I men
 
 ## 2. Application Development with .NET
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: AST, Docker, WPF**
 
 This one's also a bit odd. I think the subject has great sentimental value to me as I had to attend class alongside my entire cohort at the same set times twice a week. Twice a week? I forgot to mention I took this subject in the space of 5 weeks in the bonus winter semester that few students get to experience. The reason this subject ranks so well is because building the softwares for the assignments- especially the [second assignment](https://github.com/Mukundks2004/MultiCalculator) which is basically a free for all- was incredibly fun. My cohort partnered up with the cohort beneath us, and I got paired with fantastic students that I had actually previously tutored. The assignments were easy and we made something cool and we loved it. The [first assignment](https://github.com/Mukundks2004/HospitalManagementSystem) was pretty nice too, it was a simple CLI with a DB that could do CRUD operations. Although I do remember being annoyed that it wasn't specced right and that the sample I/O was inconsistent.
@@ -54,6 +56,7 @@ If I hadn't invested so much time in .NET, I would have called the subject inval
 
 ## 3. Database Fundamentals
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: SQL, ERD, Normalization**
 
 I found this subject hugely useful because I knew so little about SQL and it is far less approachable than programming. All it takes to learn programming is to install a compiler, maybe an IDE. I know so many that started with donwloading python3 and IDLE. But to actually meaningfully use SQL you have to set up a database which is much harder and for most people less visually rewarding than seeing working code. But SQL is critical! Especially when working on enterprise solutions, which is my job. SQL was a much needed skill and I still consider it a deficit in my own technical abilities, given I'm not in an SQL heavy team but I am in an SQL heavy company.
@@ -66,20 +69,23 @@ The assessments were kind of what you would expect. One was theoretical and had 
 
 ## 4. Web Systems
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Virtual Memory, The Internet, Unix Scripting**
 
 I'm putting this subject so high because of its *potential* to be super valuable to students based on their background. This subject just covered so many different things that it gives students a footing to choose what they want to do in their degree. For this reason I would recommend taking it EARLY. Similar to networking, it just puts all the right words in your head for you to go away and learn *for real*. The course included content from these areas:
+
 - Computer hardware, how memory physically works
 - Operating systems, the kernel, file systems + storage
-    - Linux and how to use it, this history of linux, linux scripting
+  - Linux and how to use it, this history of linux, linux scripting
 - The web, the internet, protocols, and email
-    - Programming in HTML and CSS plus basic aesthetics, accessibility
+  - Programming in HTML and CSS plus basic aesthetics, accessibility
 - Logic -> binary and truth tables
 
 Man, what a diverse combination! It really gives you a good feel for various computer-adjacent fields, including networking, linux, computer engineering, frontend design (sort of), and math (not really). It had an exam, which was actually fun to study for and sit! The exam was a skills test and was based around our ability to use linux commands to complete tasks like performing matches on files and copying the results to all other files that have a certain extension and whose names contain a given substring. There were some small canvas quizzes and an assignment where we had to design and build a webpage (rookie stuff I know. [Here's](https://mukundks2004.github.io/WebSysWebsite/) mine anyway). All in all, a great subject in terms of how much you will enjoy it. We also went out for pancakes after class, which I remember fondly.
 
 ## 5. Communications for IT Professionals
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: The Engineering Method, Stakeholder Analysis, Evaluating Sources**
 
 This one has a special place in my heart because class was so fun, and in the early days of uni your experiences are much more memorable. In terms of content it was pretty plain. But I learnt a lot from taking the subject about uni in general (granted, not specific to this subject). The structure of it helped a lot for me to do things like: find new friends, form groups, learn how to distribute workloads, learn how to take on responsibility, prepare for failure, and timeline with strangers. All stuff I'd done in HS but not with these stakes and not with strangers. The in-person presentation forces you to come to class and also meet with your groupmates outside, since when else are you gonna prepare? The massive 180 minute labs give you this awesome high as you leave, having conquered the unconquerable. The tutors were engaging (with an exception or two). There were 5-6 of them, taking turns teaching the entire class of 100+. This was a model that worked quite well.
@@ -94,6 +100,7 @@ The single room was split across 2 levels, surrounded by screens that would drop
 
 ## 6. Data Structures and Algorithms
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: The 'Heap' Data Structure, Time Complexity, C++**
 
 What do I remember about DSA? That it was significantly easier than I expected.
@@ -106,6 +113,7 @@ This subject gets a moderately high rating because I think it is important and i
 
 ## 7. Programming 2
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Java FX, Event-Driven Communication, Variable Bindings**
 
 I wrote the review for prog 1 first, so go read that (right below) and come back to this. I took prog 2 immediately after prog 1 and the fact that there is so much content overlap and that I took them so long ago means I can't really distinguish where prog 1 ended and prog 2 started. I remember there were quizzes (I forgot to do one of them), a CLI flight management application assignment and a [GUI version of the same](https://github.com/Mukundks2004/FlightAgency) with some minimal interactivity. I think this subject is quite similar by design to prog 1, content-wise there was less and the difficulty was comparable or maybe a step down. It was also taught in Java and Python.
@@ -114,6 +122,7 @@ This subject ranks higher than prog 1 because I attended more classes and enjoye
 
 ## 8. Programming 1
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Java, Generics, OO principles (SOLID, pillars of OO)**
 
 Not much to say, and I did it so long ago and have been learning programming so frequently since then that I hardly remember what was even covered. At the time, I definitely didn't know much. In fact, I wasn't even comfortable using classes. So I was an OO beginner taking an OO subject.
@@ -128,6 +137,7 @@ Altogether I put this subject somewhere in the middle, no strong feelings.
 
 ## 9. Discrete Math
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Equivalence Relations, Logic, Induction**
 
 The first maths subject on the list and it's in the bottom 5- did I make a mistake?
@@ -144,20 +154,19 @@ As a proud mathematician I can't advise anything but this: make the exams longer
 
 ## 10. Theory of Computer Science
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Chomsky's Hierarchy, Parsers, Turing Machines**
 
 I consider this subject Discrete's disappointing older brother. The content featured in this subject should have been included almost entirely in Discrete like in the UNSW/USYD courses. The subject should have been expanded to complexity theory and other more advanced conepts. The assignments look easy. I'm only 2 weeks into this subject, so I'll have to fill this out later.
 
 > Later has arrived. Looking over this previously shelved post, I want to leave a few more comments here. I've since finished this subject and I am still comfortable with thos ranking. Firstly this subject does have a practical, but still on the theoretic side of practice, use: constructing compilers and interpreters. A large portion of compiler theory depends on lexical analyzers ([assignment 1](https://github.com/Mukundks2004/LexicalParserJava)) and parsers ([assignment 2](https://github.com/Mukundks2004/SyntaxAnalyzer)) which are based on the theoretical computer science concepts of regular languages and grammars. This subject was ok, I didn't attend too many classes as I was just really busy over Summer when I was taking it. But the classes I did attend were dry (aside from the first which was run by Dr Luke Mathieson, who is awesome). The tutor I'm sure is a smart guy, but he gave the impression of being nothing more than a comp sci student who happened to have done well at this subject. Not someone truly passionate about math or academia, as a maths teacher should be. Sometimes he answered questions incorrectly or even admit openly that he didn't know the answer to tricky questions. Fair enough, but I was disappointed. Maybe my standards are just high.
-
 > In other unis a large amount of the content in ToCS is merged with discrete math. In USYD, they cover CF grammars in discrete. Their dedicated computability subjects go through a lot more. Compared to them- even compared to UTS subjects like web sys- progress is really slow, and it felt like we spent weeks just talking about regular languages/grammars/expressions. Combined with the Summer semester's shorter duration, we missed so much important stuff, barely scratching the surface of computability and neglecting complexity altogether. Neglecting complexity is probably my biggest complain about this subject. If you don't have time to teach it just release the content early, a recording from last year, and test us on it anyway. Summer students know what they are in for.
-
 > Everything was too handheld. While I used the notes that were provided about parsing and parsetables, I think it would have been more challenging and true to the subject if they were not provided. If you must share the resource, don't do it as an 11 page excerpt and instead do it as a full 300 pages of recommended reading. Even when it came to the assignments, assignment one was extremely simple regular expression parsing (5 states and a tiny report, it took an afternoon). For assignment two they put us in groups and gave us the grammar rather than make us build it ourselves- furthermore they already left factored it and removed left recursion, at which point what even is there left?? Three people on writing a parsetable was overkill. Finally, the exam was a bit too short and pretty obviously reused questions from previous exams. This was evidenced by the final question which asked almost word for word what [this](https://cs.stackexchange.com/questions/2832/is-a-push-down-automaton-with-two-stacks-equivalent-to-a-turing-machine) stack exchange question asked, and guess who answered it...
-
 > One last thing is that theory of computer science seems more of a nice to know subject rather than anything that will be seriously used in software development aside from some very niche language-construction applications. Even there, work has been done by the nerds to remove the "low-level" technical requisites (using tools such as LLVM and yacc) from the process of creating languages. This was done to free up your time as a software engineer to work on the more important high level things like making the language easy to learn and use. Additionally, the "maths" you study in this subject is as hand wavey as maths gets and I'm still not comfortable even calling it maths. It even gets its own dedicated stack exchance because many pure mathematicians won't go near it. As it misses both utility and exclusivity I have to put it far, far down.
 
 ## 11. Software Architecture
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: C4, SaaS, Secure Software Development Lifecycle**
 
 I am strongly of the opinion that the subjects that are of the most value are neither the easy ones (of course not), nor the most technical ones (you can learn that on your own), nor the hard ones (again, on your own) but a rare combination of practical and experience-oriented subjects that you just cannot learn to do "the right way" at home with a laptop. Soft Arch is one of those.
@@ -174,6 +183,7 @@ I also did not like how the final report was split between 6 people, imo it was 
 
 ## 12. Business Requirmenets Modelling
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: User Story, Use Case Diagram, Data Flow Diagrams**
 
 Funny story about BRM. Once I was talking to my work friends about the least useful subjects they did, and at some point we all unanimously agreed that we disliked BRM and started complaining about it loudly. My team lead caught the tail end of it from across the room. He was hearing "BRM this" and "BRM that", thought we were talking about how much we loved it! And then came over to participate! This is an industry veteran, having worked in tech longer than I've been alive. I have a lot of respect for his experiences, and couldn't believe we had opposing perspectives. His POV was that BRM teaches an important framework for modelling software as an abstract object. A framework he has always used and continues to use. Why then is it so far down?
@@ -192,6 +202,7 @@ As for subject delivery, it was dry and boring. The assessments were not my styl
 
 ## 13. Fundamentals of Interaction Design
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Three Things: Nielsen's Heuristics, Storyboarding, Usability Evaluations**
 
 They say that designers get paid a ton in the industry. They say that a lot of technically competent developers shy away from the creative and subjective aspects of the job, such as design, due to its difficulty. I say it's ridiculous that people need professional qualifications to decide that light blue is nicer to look at than dark blue.

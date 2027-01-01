@@ -27,6 +27,7 @@ public static class Sample
 {
   public static int Add(int x, int y) {; ; return x + y; ; } }
 ```
+
 *This kind of poor styling won't fly in Python.*
 
 ## Use cases
@@ -48,6 +49,7 @@ Society is opinionated because it is built with a certain type of person in mind
 Society has observable emergent opinions, since its opinions are built from those of the subsystems within it. But there are rules and nuances to get the most out of society, to "use it better", that nobody seems to have defined yet are undeniably there. People in positions of power don't like to admit that you need to be rich to get the most out of society- yet, I wouldn't be able to work the job I do now without parents that were well off enough to support me through school. People perpetuate 'The American Dream' yet we have cold, hard numbers- in this case social mobility indices- that directly refute it.
 
 Some other 'opinions' of society:
+
 - Many valuable/skilled people are invisible to systems such as academia or bureaucracy because to gain access you often have to translate yourself into a legible form, such as degrees, past jobs, or portfolios
 - Because people respond to signals, signalling confidence and competence sometimes matters more than skill, such as in a corporate environment
 - Human brains categorise for efficiency, so people tend to be seen as projections of the roles they represent (e.g. Engineer, Woman, Immigrant) rather than themselves

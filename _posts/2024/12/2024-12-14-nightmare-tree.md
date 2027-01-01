@@ -14,6 +14,7 @@ Most paintings don't make me feel anything, but this one did. Let me talk a litt
 
 I found this painting on Reddit. It was an entry in a collection of works by a Polish artist whose name I forgot. But I could never forget this. The collection wasn't all that unusual. I'm not sure if the genre has a name but it is characterized by lots of reds, a surrealist failure of verisimilitude, and a general dystopian vibe. There are never any people and it's always dark and scary. War or war imagery makes a frequent appearance. If we're lucky we are treated to some cosmic horror. If I'm able to so simply define such a huge class of art that the collection falls within, why is this picture special?
 
+<!-- markdownlint-disable-next-line MD026 -->
 ## Its Eerieness is Hypnotising...
 
 Pretty is definitely the wrong word for it, but it does a good job capturing the feeling I get when I look at it. Captivated, enraptured, entranced. Aesthetic, although the metric for pleasing is messed up. I love it and I stare at it for many minutes at a time, sustained off the energy it gives off like a fungus feeding on the radiation in a basement in Chernobyl.
@@ -56,7 +57,7 @@ Better than the void? Somehow it feels worse. Like giving you the bare minimum y
 
 ## The Soundtrack
 
-I imagine white noise plays forever and always, it never gets louder and you never acclimatise. It's enough to stop you from hearing the blood rushing in your ears. I like to think a deep rumbling accompanies the trebles, you get used to it quickly but it's not something you can't notice if you try. 
+I imagine white noise plays forever and always, it never gets louder and you never acclimatise. It's enough to stop you from hearing the blood rushing in your ears. I like to think a deep rumbling accompanies the trebles, you get used to it quickly but it's not something you can't notice if you try.
 
 And a feeling deep in your gut tells you that there are no living creatures on this world. Nothing to hunt you, and nothing to hunt. There's nothing to interact with, let alone one you could use to kill yourself and escape.
 
