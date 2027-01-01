@@ -9,9 +9,8 @@ image:
 math: true
 ---
 
-> All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/arithmetic-first-principles)
+> All the code snippets in this article are compiled into a [fully working proof](https://github.com/Mukundks2004/arithmetic-first-principles)
 {: .prompt-info }
-
 > You can read Part I [here]({% post_url 2025/09/2025-09-13-type-theory-part-i-introduction-to-type-theory %})
 {: .prompt-info }
 
@@ -26,7 +25,6 @@ We'll be assuming the [Peano axioms](https://en.wikipedia.org/wiki/Peano_axioms)
 ![Peano Axioms](/posts/2025/09/type-theory-part-ii-proving-natural-addition-commutes-from-first-principles/Wh0pWOS.png)
 
 Only the first 5 axioms are real Peano axioms. Equality precedes the axioms and is built into ZFC itself. This means the orthodox definition of equality does not require that 'objects' in an equivalence relation be naturals, and there is typically no need to introduce this definition when discussing the Peano axioms. In these cases, there is a fourth equality axiom introduced specifically for the naturals stating that they are closed under equality. Since we are 'skipping' sets and only constructing naturals (via types) it is appropriate to axiomise equality. Natural addition is usually constructed by the mathematician for their own needs; it is not inherently part of the Peano axioms. Since we are assuming addition exists to prove commutativity we will axiomize the [standard definition](https://en.wikipedia.org/wiki/Peano_axioms#:~:text=order%20theory%20below.-,Defining%20arithmetic%20operations%20and%20relations,-%5Bedit%5D).
-
 
 To define a new data type, the naturals, we use the `inductive` keyword.
 
@@ -64,7 +62,7 @@ Our first theorems have no substance- we are just giving definitionally equal te
 
 ![two plus two equals four as a theorem](/posts/2025/09/type-theory-part-ii-proving-natural-addition-commutes-from-first-principles/zeC3KP6.png)
 
-`add_zero` is otherwise a function that accepts a parameter `a` of type `MyNat` and returns a value of type `myAdd a .zero = a`. Look at how the proposition is formulated. The `lhs` inside the proposition appears to calls the function `myAdd` on an unknown input `a` whose type is `MyNat`. However, this function call does not ever run since we are only concerned with type checking, which occurs at runtime. In this context `myAdd` does not refer to the concrete subroutine but an abstract named hypothetical transformation on `a`- the term `a` will never exist, all we want is the type of `a`. This can be thought of logically as a hypothetical, or an 'if-then'. 'If' `a` is provided 'then' the following proposition must hold. This is the motivation behind the arrow syntax in FP, to be consistent with logical implication. 
+`add_zero` is otherwise a function that accepts a parameter `a` of type `MyNat` and returns a value of type `myAdd a .zero = a`. Look at how the proposition is formulated. The `lhs` inside the proposition appears to calls the function `myAdd` on an unknown input `a` whose type is `MyNat`. However, this function call does not ever run since we are only concerned with type checking, which occurs at runtime. In this context `myAdd` does not refer to the concrete subroutine but an abstract named hypothetical transformation on `a`- the term `a` will never exist, all we want is the type of `a`. This can be thought of logically as a hypothetical, or an 'if-then'. 'If' `a` is provided 'then' the following proposition must hold. This is the motivation behind the arrow syntax in FP, to be consistent with logical implication.
 
 Remember the only tool we have so far for constructing proofs of equality is `Refl`, known as `rfl` in lean. Remember that `rfl` takes a term `x` implicitly and constructs a term of the type `x = x`. We didn't provide this term- it is implicit and the lean4 elaborator (part of the compiler) simply guessed that it should use `a` as `x` and return an `a = a`. Lean remembers the definition for `myAdd` which says that `myAdd a MyNat.zero` is definitionally equal to `a`. So it is able to use that rule to reduce the required type from `myAdd a .zero = a` to `a = a` which is constructed by invoking `rfl`. This process of changing the required type is known as manipulating the 'goal' and is a central part of proofs. In this case the manipulation was trivial and applied automatically but in the next example there will be manual steps. We can manipulate goals in all kinds of complex ways such as splitting them up into cases, proving things via contradiction, introducing hypotheticals etc. Techniques for doing so are called 'tactics'- we just used the `rfl` tactic. For the theorem `add_succ` lean does something similar, this time using the `myAdd` definition for `a, MyNat.succ b`. Every time we invoke `rfl` we are using the 6th axiom- we are assuming $$a = a$$ is logically true to show that `a = a` is inhabited.
 
@@ -137,4 +135,4 @@ theorem add_assoc (a b c : MyNat) : myAdd (myAdd a b) c = myAdd a (myAdd b c) :=
 
 ## Ending Note
 
-This article was a ton of fun to write. I wrote it at the same time as Part I and decided at the last minute to cut them up since they sort of fell into two halves naturally. I've been studying type theory in an academic context for about a year now and I've recently starting proving my software specifications with lean, so I felt comfortable writing about it all without dedicated research. If you have any suggestions about which direction to take this series in next, submit a PR with your request [here](https://github.com/Mukundks2004/MukundsBlog). For now I'll give type theory a break and move on to some more artsy subjects.
+This article was a ton of fun to write. I wrote it at the same time as Part I and decided at the last minute to cut them up since they sort of fell into two halves naturally. I've been studying type theory in an academic context for about a year now and I've recently starting proving my software specifications with lean, so I felt comfortable writing about it all without dedicated research. If you have any suggestions about which direction to take this series in next, submit a PR with your request to [this repo](https://github.com/Mukundks2004/MukundsBlog). For now I'll give type theory a break and move on to some more artsy subjects.
