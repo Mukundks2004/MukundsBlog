@@ -1,0 +1,81 @@
+{%- comment -%}
+  Usage: {% include timeline.html name="YYYY/MM/folder-name" order="newest" %}
+  `order` is optional. See docs/timelines.md
+{%- endcomment -%}
+{%- assign tl_name = include.name | timeline_check -%}
+{%- assign tl_months = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' -%}
+{%- assign tl_docs = site.timelines | sort: 'path' -%}
+{%- assign tl_entries = '' | split: '' -%}
+{%- for tl_doc in tl_docs -%}
+  {%- assign tl_segments = tl_doc.relative_path | split: '/' -%}
+  {%- capture tl_folder -%}{{ tl_segments[1] }}/{{ tl_segments[2] }}/{{ tl_segments[3] }}{%- endcapture -%}
+  {%- if tl_folder != tl_name -%}{%- continue -%}{%- endif -%}
+  {%- if tl_segments[4] == 'index.md' -%}
+    {%- assign tl_index = tl_doc -%}
+  {%- else -%}
+    {%- assign tl_entries = tl_entries | push: tl_doc -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign tl_precision = tl_index.precision | default: 'day' -%}
+{%- assign tl_order = include.order | default: tl_index.order | default: 'oldest' -%}
+{%- if tl_order == 'newest' -%}{%- assign tl_entries = tl_entries | reverse -%}{%- endif -%}
+{%- assign tl_last_group = '' %}
+<link rel="stylesheet" href="{{ '/assets/css/timeline.css' | relative_url }}">
+<div class="timeline timeline-{{ tl_precision }}">
+{%- if tl_index.heading %}
+<div class="timeline-heading">{{ tl_index.heading | escape }}</div>
+{%- endif %}
+{%- assign tl_intro = tl_index.content | strip -%}
+{%- if tl_intro != '' %}
+<div class="timeline-intro">
+{{ tl_intro | liquify | markdownify }}
+</div>
+{%- endif %}
+<ol class="timeline-list">
+{%- for tl_entry in tl_entries -%}
+  {%- assign tl_file = tl_entry.relative_path | split: '/' | last | remove: '.md' -%}
+  {%- assign tl_parts = tl_file | split: '-' -%}
+  {%- assign tl_year = tl_parts[0] -%}
+  {%- assign tl_group = '' -%}
+  {%- if tl_precision == 'year' -%}
+    {%- assign tl_date = tl_year | plus: 0 -%}
+    {%- assign tl_datetime = tl_year -%}
+  {%- else -%}
+    {%- assign tl_month_index = tl_parts[1] | plus: 0 | minus: 1 -%}
+    {%- assign tl_day = tl_parts[2] | plus: 0 -%}
+    {%- capture tl_day_month -%}{{ tl_day }} {{ tl_months[tl_month_index] }}{%- endcapture -%}
+    {%- capture tl_datetime -%}{{ tl_year }}-{{ tl_parts[1] }}-{{ tl_parts[2] }}{%- endcapture -%}
+    {%- if tl_precision == 'day' -%}
+      {%- assign tl_date = tl_day_month -%}
+      {%- assign tl_group = tl_year | plus: 0 -%}
+    {%- else -%}
+      {%- capture tl_date -%}{{ tl_parts[3] | slice: 0, 2 }}:{{ tl_parts[3] | slice: 2, 2 }}{%- endcapture -%}
+      {%- capture tl_datetime -%}{{ tl_datetime }}T{{ tl_date }}{%- endcapture -%}
+      {%- capture tl_group -%}{{ tl_day_month }} <span class="timeline-group-year">{{ tl_year | plus: 0 }}</span>{%- endcapture -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if tl_group != '' and tl_group != tl_last_group %}
+<li class="timeline-group"><div class="timeline-group-label">{{ tl_group }}</div></li>
+    {%- assign tl_last_group = tl_group -%}
+  {%- endif -%}
+  {%- comment -%}
+    Headings inside entries are kept out of the post's table of contents.
+    Rendered Markdown must stay unindented, or it turns into code blocks.
+  {%- endcomment -%}
+  {%- assign tl_body = tl_entry.content | liquify | markdownify
+    | replace: '<h1 id=', '<h1 data-toc-skip id='
+    | replace: '<h2 id=', '<h2 data-toc-skip id='
+    | replace: '<h3 id=', '<h3 data-toc-skip id='
+    | replace: '<h4 id=', '<h4 data-toc-skip id=' %}
+<li class="timeline-entry">
+<time class="timeline-date" datetime="{{ tl_datetime }}">{{ tl_entry.label | default: tl_date }}</time>
+<div class="timeline-body">
+{%- if tl_entry.heading %}
+<div class="timeline-entry-heading">{{ tl_entry.heading | escape }}</div>
+{%- endif %}
+{{ tl_body }}
+</div>
+</li>
+{%- endfor %}
+</ol>
+</div>
