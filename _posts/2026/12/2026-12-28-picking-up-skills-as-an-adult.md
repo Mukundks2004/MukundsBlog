@@ -5,7 +5,7 @@ date: 2026-12-28 10:17:39 +1100
 categories: [Thoughts]
 tags: [reflective,skills,adulting,goal,goals,piano,music]
 image:
-  path: "https://img.mukunds.blog/posts/2026/12/picking-up-skills-as-an-adult/piano.jpg"
+  path: "/posts/2026/12/picking-up-skills-as-an-adult/piano.jpg"
 ---
 
 One of those things that you have a superficial understanding of as a kid, but don't really grasp, is how easy it is to just learn things.
