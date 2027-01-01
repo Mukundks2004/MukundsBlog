@@ -9,12 +9,10 @@ image:
 math: true
 ---
 
-> All the code snippets in this article are compiled into a fully working proof accessible [here](https://github.com/Mukundks2004/leftpad)
+> All the code snippets in this article are compiled into a fully working proof accessible at [this repo](https://github.com/Mukundks2004/leftpad)
 {: .prompt-info }
-
-> You can read Part II [here](https://mukunds.blog/posts/type-theory-part-ii-proving-natural-addition-commutes-from-first-principles/)
+> You can read Part II in [this post]({% post_url 2025/09/2025-09-20-type-theory-part-ii-proving-natural-addition-commutes-from-first-principles %})
 {: .prompt-info }
-
 
 Our previous ventures into type theory were all self-motivated and highly theoretical. In this entry in the series we'll explore the utility of type theory in the real world. First we'll talk about requirements and what it means for an engineered product to be [verified](https://en.wikipedia.org/wiki/Formal_verification). We'll go on to write a [formal specification](https://en.wikipedia.org/wiki/Formal_specification) for a simple software and implement it. Finally, we'll perform [software verification](https://en.wikipedia.org/wiki/Software_verification) using the specification via [type theoretic methods](https://en.wikipedia.org/wiki/Formal_methods), thereby guaranteeing the software's [correctness](https://en.wikipedia.org/wiki/Correctness_(computer_science)).
 
@@ -45,6 +43,7 @@ Since then, leftpad has been built into js itself under a new name. [You can rea
 ### The Specification
 
 Three things are required of a program to be leftpad. Using the variables above:
+
 1. The length of the output is the maximum of $$n$$ and the length of $$L$$
 2. The output ends with $$L$$
 3. Denote the length of $$L$$ by '$$k$$'. The output starts with $$n - k$$ copies of $$x$$, where $$-$$ is [natural subtraction](https://en.wikipedia.org/wiki/Monus#Natural_numbers).
@@ -222,17 +221,17 @@ theorem Leftpad.leftpad_suffix {α : Type} [MyEq α] (n : MyNat) (x : α) (xs : 
   rw [Leftpad.leftpad_rep_def, MyList.suffix_append]
 ```
 
-
 ## Applications
+
 Formally verifying software requirements as we have done is useful whenever there are non-negotiable needs that software must perform according to the spec. The more important the code is, the more useful formal methods like the above become- because there is a need to **guarantee** that the software is correct. Here are some real world examples of critical systems that have been verified- not all of them have been verified with type theory, but TT is the most expressive of the verification methods (tied with HOL) and easier to use than HOL when your proofs are oriented around programs involving data structures and are not just mathematical statements.
+
 - [CompCert](https://www.absint.com/compcert/) is a formally verified optimizing C compiler. It was proven using [Rocq](https://en.wikipedia.org/wiki/Rocq) (a type theory based language). Stated on the website: "Its intended use is compiling safety-critical and mission-critical software written in C and meeting high levels of assurance."
 - [sel4](https://sel4.systems/Verification/) is a formally verified OS kernel. It was proven using [Isabelle](https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)) (a HOL-based language). Stated on the website: "Its uniqueness lies in the formal mathematical proof that it behaves precisely as specified and enforces strong security boundaries for applications"
 - NASA's [FRET](https://en.wikipedia.org/wiki/FRET_%28software%29) requirements engineering tool is built on the dependently typed language [PVS](https://en.wikipedia.org/wiki/Prototype_Verification_System)
-- Intel and ARM model hardware such as processors as [FSMs](https://en.wikipedia.org/wiki/Finite-state_machine) or [RTL abstractions](https://en.wikipedia.org/wiki/Register-transfer_level) and formally verify them as detailed [here](https://www.researchgate.net/publication/305253125_End-to-End_Verification_of_Processors_with_ISA-Formal)
+- Intel and ARM model hardware such as processors as [FSMs](https://en.wikipedia.org/wiki/Finite-state_machine) or [RTL abstractions](https://en.wikipedia.org/wiki/Register-transfer_level) and formally verify them as detailed in [this paper](https://www.researchgate.net/publication/305253125_End-to-End_Verification_of_Processors_with_ISA-Formal)
 
 ## Recap
 
 In this article we showed the practical applications of type theory. We used slightly more advanced lean language features to create (the infrastructure around and then) a non-trivial, practical program. Then we encoded the specification for this program in lean and proved that the spec was obeyed, verifying that our program was correct.
 
 What a journey! Although it was entertaining, and different, it was far too applied for me. In the next installment we'll tackle some advanced and seemingly unrelated pure maths concepts that we can surprisingly marry with type theory and use to both further the bleeding edge and redefine foundations.
-

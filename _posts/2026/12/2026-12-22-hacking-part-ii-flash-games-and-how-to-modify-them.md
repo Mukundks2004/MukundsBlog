@@ -9,7 +9,7 @@ image:
 math: true
 ---
 
-> You can read Part I [here](https://mukunds.blog/posts/hacking-part-i-a-short-history-of-nsmbwii-hacking/)
+> You can read Part I [here]({% post_url 2026/12/2026-12-21-hacking-part-i-a-short-history-of-nsmbwii-hacking %})
 {: .prompt-info }
 
 In the previous post in this series we gave an introduction to hacking, a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry, I want to walk through what hacking can actually look like with a more approachable (but still non-trivial) example.
@@ -25,7 +25,9 @@ Gun Mayhem is a flash game. Before we can get into the specifics of GM, we need 
 Most browser-based games that you played on Cool Math Games, Newgrounds, Armor Games, Miniclip, and Friv.com, were flash games. These days flash games are no longer produced, but for a long time they ruled the internet- so the process to create flash games is incredibly well-documented. In order:
 
 1. Draw art and animate it in a Flash authoring tool. Flash multimedia are based on [vector art](https://en.wikipedia.org/wiki/Vector_graphics), so vector drawings and animations are integral to flash games. This is also which is why many games made in Flash look so crisp even today.
-  - The original Flash tool was called 'Macromedia Flash' and was popular in the late 90s/early 00s. This was then rebranded to Adobe Flash Professional when Adobe acquired Macromedia in 2005, and, finally, was rebranded again to [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate) in 2015. 
+
+   The original Flash tool was called 'Macromedia Flash' and was popular in the late 90s/early 00s. This was then rebranded to Adobe Flash Professional when Adobe acquired Macromedia in 2005, and, finally, was rebranded again to [Adobe Animate](https://en.wikipedia.org/wiki/Adobe_Animate) in 2015.
+
 1. Attach ActionScript (a basic scripting language) to your art for game logic. This is also done inside the Flash tool.
 1. Compile it into a `.swf`, a binary file that contains all the game assets and code.
 1. Embed the `.swf` in a web page.
@@ -227,8 +229,6 @@ I did the same for the file `scripts\scripts\DefineSprite_1984\frame_1\DoAction.
 ![Editing the Code](/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/code.png)
 *99% of the Edits are as Simple as Adding Cases for Players 5 - 8*
 
-
 ## Presenting: Gun Armageddon
 
 {% include embed/video.html src='/posts/2026/12/hacking-part-ii-flash-games-and-how-to-modify-them/8_player_select.mp4' %}
-

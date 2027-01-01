@@ -10,7 +10,7 @@ At the time of writing, it looks like this:
 ![Page](https://img.mukunds.blog/readme/blog-page.png)
 
 - [Getting Started](docs/getting-started.md)
-- [Creating Posts](docs/creating-posts.md)
+- [Posts 101](docs/posts-101.md)
 - [Merging](docs/merging.md)
 - [Deploying](docs/deploying.md)
 - [Hosting Images](docs/hosting-images.md)

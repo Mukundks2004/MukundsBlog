@@ -28,7 +28,7 @@ The effort is so, so low:
 
 And the return is pretty damn high:
 
-- I hang out with Josh, who I don't spend a lot of time with outside of work. We catch up, vent, tell funny stories. Friend stuff. All without feeling like sacrificing time, which is important when time is at a premium. 
+- I hang out with Josh, who I don't spend a lot of time with outside of work. We catch up, vent, tell funny stories. Friend stuff. All without feeling like sacrificing time, which is important when time is at a premium.
 - Running is healthy. 1 hour of running, 8 - 12 km, is my daily exercise.
 - It is the only hour in the day when I'm away from my phone.
 

@@ -8,11 +8,11 @@ image:
     path: "/posts/2026/10/the-irony-of-friendship/image.jpg"
 ---
 
-What does it take to make a good friend? 
+What does it take to make a good friend?
 
 By that I mean someone outside your family that you know well, enjoy spending time with, and can count on for help and support.
 
-I once watched an interview with Emma Watson that had a segment where she was asked about being "friends" with her costars (you can see the interview [here](https://www.youtube.com/shorts/YPeJb2xQuTc)- the video I found that clips the exact quote is a youtube short). Her response was that, although actors want to be friends and there is marketing and PR pressure to play up their friendship, the truth is that becoming friends takes energy and input that the cast simply cannot provide.
+I once watched an interview with Emma Watson that had a segment where she was asked about being "friends" with her costars (you can see a clip of the interview by [clicking here](https://www.youtube.com/shorts/YPeJb2xQuTc)- the video I found that clips the exact quote is a youtube short). Her response was that, although actors want to be friends and there is marketing and PR pressure to play up their friendship, the truth is that becoming friends takes energy and input that the cast simply cannot provide.
 
 Emma's exact words were that it takes **time**, **trust**, and **presence**. Three investments that must be made and maintained, for which the return is genuine friendship.
 
@@ -24,7 +24,7 @@ And then Richard slowly began (paraphased): "In life there are very few times yo
 
 ## Reflecting on My Own Experiences
 
-And for a while this was the model I maintained. Until now, after reexamining it with my additional life experience. Right now my closest friends are the ones I made in school. My next closest friends I made playing sports, badminton, that I started in year 8 at the age of 13. My next closest friends I made at [work/uni (one group)](https://mukunds.blog/posts/my-experience-in-the-idea-cadetship/). And, somewhat separate from these three groups, is the friend network I made at [my own summer school in Pecs](https://mukunds.blog/posts/an-open-letter-to-the-pecs-summer-school/). They're separate because, while I want to think of the pecsi guys as close friends, the nature of our friendships was very honeymoon-esque and maintaining them now has some... logistical difficulties. I can never invite any of them to a birthday party or offer to help them move houses.
+And for a while this was the model I maintained. Until now, after reexamining it with my additional life experience. Right now my closest friends are the ones I made in school. My next closest friends I made playing sports, badminton, that I started in year 8 at the age of 13. My next closest friends I made at [work/uni (one group)]({% post_url 2025/09/2025-09-27-my-experience-in-the-idea-cadetship %}). And, somewhat separate from these three groups, is the friend network I made at [my own summer school in Pecs]({% post_url 2026/10/2026-10-20-an-open-letter-to-the-pecs-summer-school %}). They're separate because, while I want to think of the pecsi guys as close friends, the nature of our friendships was very honeymoon-esque and maintaining them now has some... logistical difficulties. I can never invite any of them to a birthday party or offer to help them move houses.
 
 But that aside, what do all of these categories of friends have in common?
 

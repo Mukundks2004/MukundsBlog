@@ -34,11 +34,12 @@ You have a perfectly timed 10 minute wait until your train leaves, the single tr
 
 *Have you got the tickets?*
 
+<!-- markdownlint-disable-next-line MD036 -->
 *Tickets? We have our Opals*
 
 *No you idiot, we're going intercity and we need tickets for the intercity trains!*
 
-Your stomach drops. I am smiling. You whip out google on your phone, desperately scrolling to find the intercity trains website. Don't tell me all this planning was for nothing. You find the website! With 8 minutes to go, you start speed reading. 
+Your stomach drops. I am smiling. You whip out google on your phone, desperately scrolling to find the intercity trains website. Don't tell me all this planning was for nothing. You find the website! With 8 minutes to go, you start speed reading.
 
 It turns out intercity trains require tickets and a prior booking, and they won't even let you on without one. You scroll and tap and scroll and tap, your heart racing. After 60 seconds of panic you are greeted by the comforting orange of the transport website. You arrive at the platform you'll soon be boarding from, but you are barred from entry without a ticket! C... E... N..., as you punch in the letters the familiar Central station shows up on the left of the screen. Now the right side. I... N... V..., and the Inverell coach stop reveals itself. Coach stop? No-one told you Inverell isn't connected by rail? Well too late now! With mere minutes to go, you set the dates and make the purchase. Luckily for you, there's not many options to choose from. *$100 for economy or $130 for first class? Is this a train ride or a flight?? I'll be in debt for weeks. Okay, now the return trip. 6:30 am or 1:30 pm? I can't get up at 6, but the alternative is a 17 hour trip where a sleeper carriage is $300 bucks, and it'll be hours waiting at the interchange?!* The conductor yells. There's no time. You make the purchase, now 450 dollars poorer.
 
@@ -66,7 +67,7 @@ The locals are friendly, and not racist. This is a welcome change from Sydney. I
 
 ## Morning In Inverell
 
-You feel brilliant, you're here on your own far away from home and clearly self suffient enough to have found accommodation and food. Once again, you're welcome. The air is different here. Is it cleaner? As you walk downstairs, the innkeeper offers you breakfast and your grin is so big you can feel the sides of your mouth splitting. 
+You feel brilliant, you're here on your own far away from home and clearly self suffient enough to have found accommodation and food. Once again, you're welcome. The air is different here. Is it cleaner? As you walk downstairs, the innkeeper offers you breakfast and your grin is so big you can feel the sides of your mouth splitting.
 
 Munching through cornflakes, you go back and forth talking about your lives and how the big city is kinda different to the country, but kind of the same. It doesn't help that everyone's been to Sydney and you almost feel a little protective when they complain about the traffic there or the train problems, the cost of living or how everyone is glued to their phones. Maybe the criticism hits a little close to home. But they're right about the phones, because up here everyone is busy *working* and even the teens don't seem to acknowledge the rectangle of magic sitting in their pockets.
 
@@ -84,7 +85,7 @@ Not that you are conscious enough to appreciate it, but the coach takes you past
 
 They say 30 kilometres into a 42 kilometre marathon, something terrifying happens. When your legs and heart are tired beyond belief, your brain then decides it would have you die than endure another minute. They call it the wall.
 
-You have just hit your wall. But just like a marathon runner, you will persevere! It takes every last piece of willpower you have to crawl towards Grafton station, where you can see the train stationary- it is about to depart. *Heaving* your body through the open door, you collapse on the first seat you find. You did it, and your fate is in the conductor's hands now. 
+You have just hit your wall. But just like a marathon runner, you will persevere! It takes every last piece of willpower you have to crawl towards Grafton station, where you can see the train stationary- it is about to depart. *Heaving* your body through the open door, you collapse on the first seat you find. You did it, and your fate is in the conductor's hands now.
 
 The next you open your eyes, your watch reads 6:55 am Monday morning, and you're sitting in the train that's stationary at Central- set to leave for some distant town in five minutes.
 

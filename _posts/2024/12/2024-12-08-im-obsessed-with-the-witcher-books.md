@@ -102,7 +102,6 @@ Another recurring theme that deserves a shoutout is the notion of characters per
 
 [^footnote2]: To me, the finality of this claim mirrors the moment from the *Bone* saga when Thorn, utterly defeated, beaten, starving, and watching the stars turn red, ends the chapter by telling no one in particular that "Ghost circles are descending around the city". Both quotes are ominous and referencing fantastical elements, but one is supposedly a "good" or "natural" ending and one is not. Interestingly, in the immediate next page we get a shot of Mim, the dragon that stretches around the world and loosely plays the role of God, holding her tail in her mouth. Like the Ouroboros.
 
-
 ## Sapkowski is Brutal
 
 > This part is a bit of a rant about the story and less of a praise, because it made me really upset
