@@ -45,7 +45,8 @@ class Poodle : Dog {}
 
 This creates the poset `{(Poodle, Dog), (Poodle, Canine), (Poodle, Animal), (Dog, Canine), (Dog, Animal), (Canine, Animal)}`.
 
-We know that $$Poodle \le Dog$$ for example, because we can compile: 
+We know that $$Poodle \le Dog$$ for example, because we can compile:
+
 ```cs
 Poodle a = new Poodle();
 Dog b = a;
@@ -63,20 +64,25 @@ In other words, does the transformation of the poset $$P$$ by the functor `List`
 In this case no. Although `Poodle` $$\le$$ `Dog`, `List<Poodle>` $$\nleq$$ `List<Dog`. Logically, this is because if we did assign `a` to `List<Dog> b`, we would be able to perform `b.Add(new Doberman());` and add a doberman to what is literally a list of poodles masquerading as a list of dobermans. Adding a doberman to a list of poodles violates type safety.
 
 What is an example of a type constructor that is covariant? The `IEnumerable<T>` interface. This code compiles:
+
 ```cs
 IEnumerable<Poodle> a = new List<Poodle>();
 IEnumerable<Dog> b = a;
 ```
+
 Exercise for the reader: explain, with code examples, why this code compiles.
 
 What is an example of a type constructor that is contravariant? The `Action<T>` delegate. This code compiles:
+
 ```cs
 Action<Dog> a = (x) => {};
 Action<Poodle> b = a;
 ```
+
 Exercise for the reader: explain, with code examples, why this code compiles.
 
-We can annotate generics as covariant or contravariant using the `in` (covariant) and `out` (contravariant) modifiers in the declaration. 
+We can annotate generics as covariant or contravariant using the `in` (covariant) and `out` (contravariant) modifiers in the declaration.
+
 ```cs
 public interface IProducer<out T>
 {

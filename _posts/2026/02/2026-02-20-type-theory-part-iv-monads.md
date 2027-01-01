@@ -55,7 +55,7 @@ A monad is a kind of type. It is any type that implements the monadic interface.
 
 Since all effectful/contextful computations are modelled using types, every kind of computation has a corresponding monad.
 
-## A Single Monad in C#
+## A Single Monad in C\#
 
 This is the trivial monad.
 
