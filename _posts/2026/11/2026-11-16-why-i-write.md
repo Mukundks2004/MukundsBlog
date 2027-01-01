@@ -18,6 +18,7 @@ In my Year 12 Advanced English class we studied George Orwell's text, [*Why I Wr
 I'm disappointed that I didn't understand these points on my first reading. Coming back years later, I largely agree with Orwell! I've distilled his essay down to the following mnemonic.
 
 The three motives are to:
+
 1. Show (what you've made) - point #1
 2. Save (an idea) - point #3
 3. Send (a message) - point #4
