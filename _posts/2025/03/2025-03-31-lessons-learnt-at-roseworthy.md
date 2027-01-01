@@ -32,6 +32,7 @@ I sprint after her. I turn around and see the others close behind us, but not cl
 
 20 minutes into the 60 minute drive back to the accommo, music is blasting, we're zooming on the motorway, laughing squished between the cargo and life is good. Then we get a call from the other car and just like that, silence. You could feel the air go ice cold. We all knew what the call was about. Drunk dude got sick in the car and when we had a look at it later it was EVERYWHERE. I don't think I've ever laughed so hard in my life, although I was pretty sleep deprived. I don't know how much it costed to have the hire car cleaned (also we bumped the car the next morning and had to replace the wheel too but that's another thing) but it must have been hefty. No-one wants to have that conversation but I can think of no better person to handle it than the TL, she's just a natural at dealing with people. Is there a moral to this story? Uni trips are fun. Don't turn them down.
 
+<!-- markdownlint-disable-next-line MD026 -->
 ## Operations are Important\!
 
 The software lead for the team is a truly brilliant guy and I have learnt a lot from him. The most important thing is how important operations are, and how great it is to have them correct and efficient. I say operations to mean things like: bumping in, conducting a field test, setting up the base station, testing drive control. Everything, EVERYTHING must be recorded. You must take photos. If there is quantitative data, it must be recorded. There must be qualitative audio and video logs of us reflecting on the event afterwards. Even the videos of us interacting with the staff, us being briefed, maybe the most pedantic was us recording ourselves when we entered the tent for the first time, to see how we went about the initial scouting and setup process. And for all this data, there must be backups. If there is even a single spare hand and something is not recorded, it is the end of the world for this guy. Weeks later when you are debriefing, no matter what information you want you know you have multiple copies. And you see the payoff, and realise that he was right!
@@ -74,7 +75,7 @@ As a maths guy, I can't help but gush over how much maths there is in everything
 - Standard dynamics to describe forces acting on components of the rover, and moments acting on the rover like torque, first moments of area, second moment of inertia, etc.
 - Using Lie groups such as SO(3) and SE(3) to model smooth movements of the manipulator in space.
 - Analysing the bandwidth based of the frequency space a signal occupies using the Fourier Transform.
-    - The design of stable feedback systems in radio recievers uses the Laplace Transform.
+  - The design of stable feedback systems in radio recievers uses the Laplace Transform.
 - Image and edge detection in computer vision uses a discrete convolution- which is different but related to the convolution theorem in signal processing.
 - Programming IK is a whole thing on its own.
 - Transforms from joint to joint in a manipulator- are all just rigid body transforms (rotation and translation). These are mathematically affine transformations given by 4 by 4 homogenous transformation matrices.
@@ -157,7 +158,7 @@ Maybe those subteams aren't real, but with a team that big you can start to see 
 - Our Uni is kind of broke, says my team. But to me they're still a uni, and they spent about $1500 on just my accommo, flights and food.
 - UTS specifically is really careful and bureaucratic around tech, they won't let us custom manufacture our own drivers for example (while other teams can), and they won't let us custom build our own batteries (while other teams can), and they won't let us drive to Adelaide unless we fill out a bunch of forms and agree to all these rules (while other teams can)
 - Anyone can learn anything, especially young people (don't feel "locked in" to your degree, have a look around)
-    - On this note -> the transition from software to embedded is a particularly easy one, and basically my entire team at work has transitioned from embedded to software
+  - On this note -> the transition from software to embedded is a particularly easy one, and basically my entire team at work has transitioned from embedded to software
 - Try to decide where you are going to physically assemble the parts before you land
 - Make sure everyone- everyone- in the team has read the ARC rules, especially the task descriptions
 - Have a plan beforehand for who is in the base station and who is on the field, and if the rover is finished early (well, ideally this should be done during development, not just once the rover is finished) establish a plan for how the task time will be split. This should be tested for reasonableness during each DFT.
