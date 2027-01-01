@@ -4,7 +4,7 @@ If you want images, or other binary files, in your post, **do not commit them to
 
 ![R2](https://img.mukunds.blog/readme/R2.png)
 
-Images, videos, etc. for a post should go under `posts/YYYY/MM/{post-slug}/`. 
+Images, videos, etc. for a post should go under `posts/YYYY/MM/{post-slug}/`.
 
 ## Getting the URL
 
