@@ -1,4 +1,4 @@
-# Creating Posts
+# Posts 101
 
 ## Method 1: Task
 
@@ -41,3 +41,19 @@ You can also replicate these steps manually:
 
 1. Edit the newly created file
 1. After you are satisifed with your changes, commit and push to remote.
+
+## Linking to the Blog
+
+For links to posts, use Jekyll's `post_url` tag with the post's path under `_posts`, without the `.md` extension:
+
+```markdown
+[Read the post]({% post_url 2025/09/2025-09-12-on-design-and-normativity %})
+```
+
+Jekyll generates a link using the configured base path and permalink, without hardcoding the domain. Keep post filenames and their paths under `_posts` stable so references continue to resolve.
+
+For other pages, use `relative_url` so the configured base path is included:
+
+```markdown
+[About]({{ '/about/' | relative_url }})
+```
