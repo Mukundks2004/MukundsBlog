@@ -66,7 +66,7 @@ The following is a timeline of major milestones in the NSMBWii hacking community
 - 2017: A youtube channel called '[MayroSMM](https://www.youtube.com/@MayroSMM/featured)' begins amassing followers. They begin posting videos of Mario Maker (released 2015) level completions.
 - 2017: I get my first laptop in January, and start high school.
 - 2018: I create my first Discord account.
-- 2018: NSMBWii hacking communities begin adopting discord. The '[Horizon](https://horizon.miraheze.org/wiki/Main_Page)' NSMBWii Wiki and Discord server are set up, alongside many others. 
+- 2018: NSMBWii hacking communities begin adopting discord. The '[Horizon](https://horizon.miraheze.org/wiki/Main_Page)' NSMBWii Wiki and Discord server are set up, alongside many others.
 - Late 2018: I hack my Wii following instructions on the Newer SMBWii website. I install the [Homebrew channel](https://wiibrew.org/wiki/Homebrew_Channel), Newer SMBWii, and, in 2019, CTGP Revolution. I need my mum to drive me to the reject shop to get an SD card to make it work.
 
 ![Homebrew](/posts/2026/12/hacking-part-i-a-short-history-of-nsmbwii-hacking/homebrew.jpg)
