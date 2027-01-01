@@ -62,7 +62,7 @@ Requisites:
   1. Copy `bin\libcurl-x64.dll` into your Ruby `bin` folder, e.g. `C:\Ruby34-x64\bin`.
   1. Rename the copy to `libcurl.dll`.
 
-### Setup
+### Native Setup
 
 ```sh
 git clone git@github.com:Mukundks2004/MukundsBlog.git
@@ -84,13 +84,13 @@ gh --version
 bundle exec ruby -e "require 'ethon'; puts Ethon::Curl.version"    # prints a libcurl version if Ruby can load it
 ```
 
-### To Serve the Site
+### To Serve the Site Natively
 
 Run this in Git Bash:
 
 - `./tools/run.sh`
 
-### To Build the Site
+### To Build the Site Natively
 
 Run this in Git Bash:
 
