@@ -22,7 +22,7 @@ I picked up chess in year 11, in lockdown. It was a given that for those 4 month
 
 For badminton this was my dad whacking the shuttle with me in the backyard for hours at a time, from before I can even remember. And then 4 years of classes twice a week. And 2 more years where my IG feed was nothing but clips from BWF.
 
-I get programming for free since it is my day job. 9 - 5, with career incentives to learn more. Before I got here, it was dozens of hours of projects. I locked myself in my room over term 3 holidays- 3 weeks straight, including my birthday- and all I did was program (I uploaded that project [here](https://github.com/Mukundks2004/Pseudomon)).
+I get programming for free since it is my day job. 9 - 5, with career incentives to learn more. Before I got here, it was dozens of hours of projects. I locked myself in my room over term 3 holidays- 3 weeks straight, including my birthday- and all I did was program (I uploaded that project to [this repo](https://github.com/Mukundks2004/Pseudomon)).
 
 As for driving, it was difficult learning with no momentum when I got my Ls in year 10. Now it is so integrated into my life that if I wanted to improve a technique like one handed reverse parallel parking, it would be as simple as taking a couple minutes to try it when I go to the shops later today.
 
