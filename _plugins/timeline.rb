@@ -22,7 +22,17 @@ module Timeline
     raise Jekyll::Errors::FatalException, "Timeline: #{message}"
   end
 
+  # Jekyll treats Markdown without front matter as a static file, not an entry
+  def self.check_front_matter(site)
+    files = site.collections['timelines']&.files || []
+    skipped = files.find { |file| %w[.md .markdown].include?(file.extname.downcase) }
+    return unless skipped
+
+    fail!("#{skipped.relative_path} needs front matter: start it with two '---' lines")
+  end
+
   def self.validate(site)
+    check_front_matter(site)
     docs = site.collections['timelines']&.docs || []
 
     docs.group_by { |doc| File.dirname(doc.relative_path) }.each do |folder, files|

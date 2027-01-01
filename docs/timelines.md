@@ -45,10 +45,10 @@ Other info:
 - Pad with zeros, e.g. `0871`, `03`, `0905`
 - BC is not supported.
 - Times are 24 hour.
-- All entries need frontmatter, even if empty. Without them, the entry is left out of the timeline without any error.
+- All entries need frontmatter, even if empty. Without them, the build fails. This applies to `index.md` too.
 - `heading` adds a bold title above the text.
 - `label` replaces the date shown. The filename still sets the order.
-- The build fails with a message if a timeline name is wrong, a timeline is outside a year and month folder, `index.md` is missing or a filename doesn't match the precision.
+- The build fails with a message if a timeline name is wrong, a timeline is outside a year and month folder, `index.md` is missing, a file has no front matter or a filename doesn't match the precision.
 - Footnote numbers restart in each entry, so avoid footnotes in timelines.
 - Editing only a timeline doesn't change the post's "Updated" date.
 
