@@ -8,11 +8,11 @@ image:
     path: "/posts/2026/10/the-irony-of-friendship/image.jpg"
 ---
 
-What does it take to make a good friend? 
+What does it take to make a good friend?
 
 By that I mean someone outside your family that you know well, enjoy spending time with, and can count on for help and support.
 
-I once watched an interview with Emma Watson that had a segment where she was asked about being "friends" with her costars (you can see the interview [here](https://www.youtube.com/shorts/YPeJb2xQuTc)- the video I found that clips the exact quote is a youtube short). Her response was that, although actors want to be friends and there is marketing and PR pressure to play up their friendship, the truth is that becoming friends takes energy and input that the cast simply cannot provide.
+I once watched an interview with Emma Watson that had a segment where she was asked about being "friends" with her costars (you can see a clip of the interview by [clicking here](https://www.youtube.com/shorts/YPeJb2xQuTc)- the video I found that clips the exact quote is a youtube short). Her response was that, although actors want to be friends and there is marketing and PR pressure to play up their friendship, the truth is that becoming friends takes energy and input that the cast simply cannot provide.
 
 Emma's exact words were that it takes **time**, **trust**, and **presence**. Three investments that must be made and maintained, for which the return is genuine friendship.
 
