@@ -1,0 +1,7 @@
+{%- capture audio_url -%}
+  {% include media-url.html src=include.src subpath=page.media_subpath %}
+{%- endcapture -%}
+<audio controls preload="metadata">
+  <source src="{{ audio_url | escape }}" type="{{ include.type | escape }}">
+  Your browser does not support the audio element.
+</audio>

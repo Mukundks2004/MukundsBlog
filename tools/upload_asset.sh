@@ -5,7 +5,6 @@
 set -eu
 
 bucket="blog-images"
-base_url="https://img.mukunds.blog"
 usage='Usage: bash tools/upload_asset.sh {--force} {slug or title} {file} {file2}'
 
 # Set 'force' variable if flag is set
@@ -32,6 +31,12 @@ root="$(cd "$(dirname "$0")/.." && pwd)"
 source "$root/tools/slugify.sh"
 slug="$(slugify "$post")"
 env_file="$root/.r2.env"
+base_url="$(ruby -ryaml -e 'puts YAML.safe_load_file(ARGV[0], aliases: true).fetch("cdn")' "$root/_config.yml")"
+base_url="${base_url%/}"
+if [[ ! $base_url =~ ^https?://[^/]+ ]]; then
+  echo "Set cdn to the public asset URL in $root/_config.yml." >&2
+  exit 1
+fi
 
 if [[ ! -f $env_file ]]; then
   echo "Missing $env_file. Copy .r2.env.example to .r2.env and fill it in." >&2
@@ -116,7 +121,7 @@ for file in "$@"; do
   # If this file is already in the bucket then skip it
   status="$(curl -s -o /dev/null -I -w '%{http_code}' "$url?check=$RANDOM$RANDOM" || true)"
   if ((!force)) && [[ $status == 200 ]]; then
-    echo "Already uploaded, skipping (use --force to replace): $url" >&2
+    echo "Already uploaded, skipping (use --force to replace): /$key" >&2
     continue
   fi
 
@@ -129,5 +134,5 @@ for file in "$@"; do
       --header "Content-Type: $type" \
       --upload-file "$file" \
       "$endpoint/$bucket/$key"
-  echo "$url"
+  echo "/$key"
 done

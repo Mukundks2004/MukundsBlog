@@ -2,7 +2,7 @@
 layout: compress
 ---
 
-{% assign favicon_path = "https://img.mukunds.blog/favicons" %}
+{%- capture favicon_path -%}{% include media-url.html src='/favicons' %}{%- endcapture -%}
 
 {
   "name": "{{ site.title }}",

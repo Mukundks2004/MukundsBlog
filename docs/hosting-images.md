@@ -47,13 +47,13 @@ Requisites:
     bash tools/upload_asset.sh "{post name}" {path-to-image} {path-to-other-image}
     ```
 
-    2. Or Windows:
+    1. Or Windows:
 
     ```powershell
     & "C:\Program Files\Git\bin\bash.exe" tools/upload_asset.sh "{post name}" "$HOME\Downloads\demo.mp4"
     ```
 
-After the task/script runs, the terminal will print the path of the asset. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the url with `https://img.mukunds.blog/posts/{YYYY}/{MM}/{slug}/{filename}`.
+After the task/script runs, the terminal will print the asset path. Select and right click or `Ctrl + C` to copy it. If you accidentally close the terminal, you can reconstruct the path as `/posts/{YYYY}/{MM}/{slug}/{filename}`.
 
 ### Manual Upload
 
@@ -62,25 +62,37 @@ This is not recommended because you might accidentally put it in the wrong direc
 1. Log into the [Cloudflare dashboard](https://dash.cloudflare.com/)
 1. Navigate to the bucket
 1. Upload the asset directly.
-1. You can then click on the asset in the dash to get the url.
+1. Use the object key prefixed with `/` as the asset path.
 
 ![Getting URL from Cloudflare](https://img.mukunds.blog/readme/url.png)
 
 ## Usage
 
-Once you have uploaded the image and have the url, usage is as follows for images (which is 99% of assets).
+Once you have uploaded the image, use its 'root relative' path in posts. On build, all these paths are prefixed with `cdn` from `_config.yml` and turned into full urls.
 
 In frontmatter:
 
 ```yaml
 image:
-  path: "url"
+  path: "/posts/YYYY/MM/post-slug/image.jpg"
 ```
 
 Or markdown:
 
 ```markdown
-![Name for Accessibility](url)
+![Name for Accessibility](/posts/YYYY/MM/post-slug/image.jpg)
 ```
 
-For other file types, such as videos, or files to download, there is no existing guide on how to present the asset in the post.
+For videos and audio, use the media includes so their paths are also resolved against `cdn`.
+
+Video:
+
+```liquid
+{% include embed/video.html src='/posts/YYYY/MM/post-slug/video.mp4' %}
+```
+
+For audio, specify the MIME type (usually `audio/mpeg` for MP3 or `audio/wav` for WAV).
+
+```liquid
+{% include embed/audio.html src='/posts/YYYY/MM/post-slug/audio.mp3' type='audio/mpeg' %}
+```

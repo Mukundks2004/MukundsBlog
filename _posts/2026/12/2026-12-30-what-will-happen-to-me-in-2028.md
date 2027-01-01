@@ -5,7 +5,7 @@ date: 2026-12-30 09:34:59 +1100
 categories: [Thoughts]
 tags: [reflective,aging,university]
 image:
-  path: "https://img.mukunds.blog/posts/2026/12/what-will-happen-to-me-in-2028/maze.jpg"
+  path: "/posts/2026/12/what-will-happen-to-me-in-2028/maze.jpg"
 ---
 
 It is finally my turn on the crazy ride that is finding direction after school.
@@ -22,7 +22,7 @@ Also known as 'You're only 22 once!' and 'Don't waste your youth!'.
 
 There's this new internet meme that when you turn 23 they add you to the soup or rip your legs off or do something horrible to you. The implicature being that people at 22 don't want to age because of the reasons above. Fitting into the template of college is so easy.
 
-![When you turn 23](https://img.mukunds.blog/posts/2026/12/what-will-happen-to-me-in-2028/when-you-turn.png)
+![When you turn 23](/posts/2026/12/what-will-happen-to-me-in-2028/when-you-turn.png)
 *What Happens to You When You Turn 23?*
 
 But personally I never connected with the number 23 for that.

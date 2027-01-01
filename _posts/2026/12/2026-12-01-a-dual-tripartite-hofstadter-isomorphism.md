@@ -5,7 +5,7 @@ date: 2026-12-01 00:00:00 +1100
 categories: [Thoughts]
 tags: [isomorphism,geb,godel-escher-bach,douglas-hofstadter,hofstadter,music,dance,sheet-music,contemporary-dance,id,ego,superego,freud,psychology,meta,taylor,taylor-swift,new-romantics,music-analysis,analysis,reflective]
 image:
-    path: "https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/wobbly.jpg"
+    path: "/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/wobbly.jpg"
 math: true
 ---
 
@@ -21,17 +21,14 @@ The story begins in the car when you turn the radio on and change the station to
 *Cause baby, I could build a castle! Out of all the bricks they threw at me-e-e...*
 
 <br />
-<audio controls preload="metadata">
-  <source src="https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/new_romantics_cut.mp3" type="audio/mpeg" />
-  Your browser does not support the audio element.
-</audio>
+{% include embed/audio.html src='/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/new_romantics_cut.mp3' type='audio/mpeg' %}
 <br />
 
 You empathise with Taylor because of an air about the line. It starts with a big claim to build suspense. She stretches that word 'castle' to give you time to mull it over, and then the tension is released- through a moment of vulnerability. She is sharing something many of us would be reluctant to admit, even if it is in a dramatic and unashamed way. The feeling of insurmountable opposition is *powered* by the gradual descent in the fifth bar of the chorus. This bar is simulating falling. The sound of the music and the effect it has on the listener is the first of the three equivalent systems in this isomorphism.
 
 It took me a few listens and a bit of focus to identify 'gradual descent' as the source of emotion. And full disclosure, I had to use a tool to do it: music notation. Even after my 22 years listening to music, it blows my mind that there is a concrete way to translate between a feeling, in this case a 'descent', and a symbolic representation. The notation reads **D D D B B A A G G F# E**.
 
-![Staff Notation](https://img.mukunds.blog/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/sheet.png)
+![Staff Notation](/posts/2026/12/a-dual-tripartite-hofstadter-isomorphism/sheet.png)
 *Staff Notation of Cascade, Excluding the Anacrusis*
 
 You can SEE the *cascade* as the notes move down the staff, which I think is the word that best describes this bar. Every note in the sheet music plays the same role as every toned word in the lyrics, hence the 'information preserving transformation'. This examinable, rigorous mathematical representation of music is the second of the systems.

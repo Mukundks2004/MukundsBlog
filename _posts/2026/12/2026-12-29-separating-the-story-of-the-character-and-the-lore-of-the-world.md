@@ -5,7 +5,7 @@ date: 2026-12-29 11:39:05 +1100
 categories: [Thoughts]
 tags: [reflective,rain-world,geb,system,game,video-game,slugcat,chess,feynman,physics,lore]
 image:
-  path: "https://img.mukunds.blog/posts/2026/12/separating-the-story-of-the-character-and-the-lore-of-the-world/rainworld.jpg"
+  path: "/posts/2026/12/separating-the-story-of-the-character-and-the-lore-of-the-world/rainworld.jpg"
 mermaid: true
 ---
 
