@@ -9,7 +9,7 @@ image:
 math: true
 ---
 
-> You can read Part I [here](https://mukunds.blog/posts/hacking-part-i-a-short-history-of-nsmbwii-hacking/)
+> You can read Part I [here]({% post_url 2026/12/2026-12-21-hacking-part-i-a-short-history-of-nsmbwii-hacking %})
 {: .prompt-info }
 
 In the previous post in this series we gave an introduction to hacking, a bit of the philosophy behind it, and two examples of hacking communities and what they've accomplished. In this entry, I want to walk through what hacking can actually look like with a more approachable (but still non-trivial) example.

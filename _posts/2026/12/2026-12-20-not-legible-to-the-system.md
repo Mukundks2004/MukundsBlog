@@ -8,7 +8,7 @@ image:
   path: "/posts/2026/12/not-legible-to-the-system/money.avif"
 ---
 
-In a previous post titled '[On Design and Normativity](https://mukunds.blog/posts/on-design-and-normativity/)', I discussed the idea of society having been (intentionally and unintentionally) designed to provide an advantage to people that conform in different ways. For many people, parts of themselves that they had no say in, such as age, height, sex, ethnicity, attractiveness, and sexual orientation, define their entire lives. Normativity can have very serious implications! Its effects are felt at all levels, and in all places.
+In a previous post titled '[On Design and Normativity]({% post_url 2025/09/2025-09-12-on-design-and-normativity %})', I discussed the idea of society having been (intentionally and unintentionally) designed to provide an advantage to people that conform in different ways. For many people, parts of themselves that they had no say in, such as age, height, sex, ethnicity, attractiveness, and sexual orientation, define their entire lives. Normativity can have very serious implications! Its effects are felt at all levels, and in all places.
 
 I'm looking at master's programs right now, specifically in mathematics. I've always loved problem solving and the actual art of studying mathematics rigorously. But these programs, especially the ones starting immediately, seem to be inaccessible to me.
 
