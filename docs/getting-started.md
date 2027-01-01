@@ -2,7 +2,7 @@
 
 Getting started takes only 5 - 10 minutes. You can run the blog, using both dev containers or native development, on both Windows and Linux.
 
-Note that whatever your method of choice is, using VS Code to make changes is preferable because this enables you to use 'tasks' to do things like create posts and merge changes. Tasks are only possible to run in VS Code, but they all have underlying scripts that you can run directly.
+Note that whether you use containers (that require VS Code) or native development (that doesn't), using VS Code to make changes is preferable because this enables you to use 'tasks' to do things like create posts and merge changes. Tasks are only possible to run in VS Code, but they all have underlying scripts that you can run directly.
 
 ## Method 1: Dev Containers
 
