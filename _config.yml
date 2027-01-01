@@ -171,6 +171,8 @@ kramdown:
       start_line: 1
 
 collections:
+  timelines:
+    output: false
   tabs:
     output: true
     sort_by: order

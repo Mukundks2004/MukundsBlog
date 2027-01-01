@@ -1,0 +1,137 @@
+/* Styles for _includes/timeline.html, matching the theme's archives page */
+
+.timeline {
+  --tl-date-width: 4.5rem;
+  --tl-gutter: 2.5rem;
+  --tl-line: calc(var(--tl-date-width) + var(--tl-gutter) / 2);
+
+  margin: 2rem 0;
+}
+
+.timeline-heading {
+  margin-bottom: 1rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.content .timeline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.content .timeline-list > li {
+  display: grid;
+  grid-template-columns: var(--tl-date-width) minmax(0, 1fr);
+  column-gap: var(--tl-gutter);
+  position: relative;
+  margin: 0;
+}
+
+/* The vertical line, which stretches with each row */
+.timeline-list > li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--tl-line) - 2px);
+  width: 4px;
+  background-color: var(--timeline-color);
+}
+
+.timeline-list > li:first-child::before {
+  top: 0.8rem;
+}
+
+.timeline-list > li:last-child::before {
+  bottom: auto;
+  height: 0.8rem;
+}
+
+.timeline-list > li:only-child::before {
+  display: none;
+}
+
+/* The dot on the line */
+.timeline-list > li::after {
+  content: '';
+  position: absolute;
+  top: 0.55rem;
+  left: calc(var(--tl-line) - 4px);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--timeline-node-bg);
+  box-shadow: 0 0 3px 0 #c2c6cc;
+}
+
+.timeline-list > li.timeline-group::after {
+  top: 0.5rem;
+  left: calc(var(--tl-line) - 6px);
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  border: 3px solid var(--timeline-node-bg);
+  background-color: var(--timeline-year-dot-color);
+}
+
+.timeline-date {
+  text-align: right;
+  font-size: 0.95rem;
+  color: var(--text-muted-color);
+}
+
+.timeline-year .timeline-date {
+  font-size: 1.1rem;
+}
+
+.timeline-group-label {
+  padding-bottom: 0.75rem;
+  text-align: right;
+  font-size: 1.4rem;
+  line-height: 1.6rem;
+}
+
+.timeline-group-year {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-muted-color);
+}
+
+.timeline-body {
+  padding-bottom: 1.75rem;
+}
+
+.timeline-entry-heading {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.timeline-body > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 575px) {
+  .timeline {
+    --tl-date-width: 3.25rem;
+    --tl-gutter: 1.5rem;
+  }
+
+  .timeline-date {
+    font-size: 0.8rem;
+  }
+
+  .timeline-year .timeline-date {
+    font-size: 0.95rem;
+  }
+
+  .timeline-group-label {
+    font-size: 1.1rem;
+  }
+}
+
+/* Keeps the first line level with its date, even when it is a heading */
+.content .timeline-body > :first-child {
+  margin-top: 0;
+}
